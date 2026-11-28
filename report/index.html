@@ -66,7 +66,7 @@ table.grid{border-collapse:separate;border-spacing:4px;min-width:760px;width:100
 .agility .cell{background:color-mix(in oklab,var(--av) var(--p),var(--surface))}
 .agility .cell.none{background:var(--empty)}
 .cell .grade{font-family:var(--body);font-size:20px;font-weight:600;line-height:1.1}
-.legend[hidden],.lede[hidden]{display:none}
+[data-view][hidden]{display:none}
 
 /* detail */
 .detail{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px)}
@@ -156,11 +156,19 @@ footer{font-family:var(--mono);font-size:11px;color:var(--muted);border-top:1px 
 
 <div class="wrap">
   <header>
-    <p class="eyebrow">ISO 3888-2 · KM77 maniobra de esquiva</p>
-    <h1>무스 테스트 등급표</h1>
+    <p class="eyebrow" data-view="stab">ISO 3888-2 · KM77 maniobra de esquiva</p>
+    <p class="eyebrow" data-view="agi" hidden>오토뷰 로드테스트 핸들링 · Quattroruote 마른 노면 선회 중 차선 변경</p>
+    <h1 data-view="stab">무스 테스트 등급표</h1>
+    <h1 data-view="agi" hidden>핸들링 민첩성 등급표</h1>
     <p class="lede" data-view="stab">휠베이스 6단계 × 지상고 4단계, 총 24개 등급마다 KM77 무스 테스트(회피 기동)를 가장 빠른 진입 속도로 통과한 차를 1위로 뽑았어요. 78km/h 이상을 기록한 차만 비교했어요. 칸 색이 진할수록 속도가 높아요. 칸을 누르면 해당 등급의 상위 차량과 제원이 보여요.</p>
     <p class="lede" data-view="agi" hidden>민첩성 보기는 핸들을 돌렸을 때 차가 얼마나 바로 따라오는지를 봐요. 칸마다 오토뷰 로드테스트의 핸들링 등급이 가장 높은 차 1대를 대표로 두고(좋음 이상만), Quattroruote 마른 노면 선회 중 차선 변경이 102km/h 이상인 차 중 그 칸에서 가장 빠른 차를 함께 보여 줘요. 칸 색이 진할수록 핸들링 등급이 높아요.</p>
-    <div class="facts">
+    <div class="facts" data-view="agi" hidden>
+      <span><b id="agiCells">–</b>오토뷰 핸들링 1위가 있는 등급</span>
+      <span><b id="agiTop">–</b>핸들링 '훌륭함' 등급</span>
+      <span><b id="agiQa">–</b>4R 마른 노면 102km/h 이상 등급</span>
+      <span><b>2026-11-16</b>마지막 갱신</span>
+    </div>
+    <div class="facts" data-view="stab">
       <span><b>92</b>78km/h 이상 차량</span>
       <span><b>19/24</b>1위가 있는 등급</span>
       <span><b>83 km/h</b>KM77 최고 기록대</span>
@@ -386,6 +394,14 @@ document.querySelectorAll('.views button').forEach(b => b.addEventListener('clic
   try { localStorage.setItem('moose-view', view); } catch {}
   render(); show(si, sj);
 }));
+// agility header numbers (the stability ones come from the build)
+(() => {
+  const all = DATA.cells.flat(), n = all.length;
+  const picks = all.map(c => bestAv(c.av || [])[0]).filter(Boolean);
+  document.getElementById('agiCells').textContent = `${picks.length}/${n}`;
+  document.getElementById('agiTop').textContent = `${picks.filter(a => a.handling === '훌륭함').length}칸`;
+  document.getElementById('agiQa').textContent = `${all.filter(c => (c.qa || []).length).length}칸`;
+})();
 render();
 show(3, 0);
 // owner-only link to the Autoview input page: local preview, or a browser that saved the admin key there
