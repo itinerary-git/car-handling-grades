@@ -64,7 +64,7 @@
 ## 수집 주의
 - KM77: robots.txt가 막은 `/buscador/*`, `/coches/mediciones-propias/` 목록 경로는 쓰지 않는다. 차량별 페이지만, 요청 간 250–400ms 간격.
 - Git Bash에서 `/coches/...` 인자를 넘길 땐 `MSYS_NO_PATHCONV=1` (update.mjs가 알아서 설정).
-- Teknikens Värld는 약관상 데이터 수집 금지로 적어 두었지만, 2026-11-15 사용자가 이를 알고도 예외로 YouTube 재생목록 "Moose test videos" 영상 결과를 등록하라고 지시했다(아래 "Teknikens Värld 입력"). teknikensvarld.se 사이트 자체는 여전히 수집하지 않는다. Consumer Reports / Quattroruote / 오토뷰 / MotorTrend 사이트는 AI 크롤러를 막으므로 직접 가져오지 않고 검색 결과 요약만 쓴다. auto motor und sport(auto-motor-und-sport.de)는 robots.txt에 자동 수집 금지·TDM 권리 유보(§44b UrhG)를 명시해서 수집하지 않는다(2026-11-28 확인). YouTube는 `/watch` 페이지 메타데이터(제목·설명)만, 자막(`/timedtext`)은 쓰지 않는다.
+- Teknikens Värld는 약관상 데이터 수집 금지로 적어 두었지만, 2026-11-15 사용자가 이를 알고도 예외로 YouTube 재생목록 "Moose test videos" 영상 결과를 등록하라고 지시했다(아래 "Teknikens Värld 입력"). teknikensvarld.se 사이트 자체는 여전히 수집하지 않는다. Consumer Reports / Quattroruote / 오토뷰 / MotorTrend 사이트는 AI 크롤러를 막으므로 직접 가져오지 않고 검색 결과 요약만 쓴다. auto motor und sport(auto-motor-und-sport.de)는 robots.txt에 자동 수집 금지·TDM 권리 유보(§44b UrhG)를 명시해서 Claude가 스크립트·Chrome으로 직접 수집하지 않는다(2026-11-28 확인). 예외(사용자 지시 2026-11-29): 사용자가 자기 로그인으로 Edge 확장 GrabTxt(`W:\개발\GrabTxt`)를 돌려 받은 기사 본문은 `data/raw/refs/`(gitignore·배포 제외, `index.json` + `auto-motor-und-sport.de/*.md`)에 두고 Claude가 참고 자료로 읽어도 된다. 거기서 얻은 측정값·제원 같은 사실만 출처 URL과 함께 데이터에 넣고, 원문은 공개 페이지·커밋에 옮기거나 직접 인용하지 않는다(보라색 등 다른 표시 규칙은 그대로). YouTube는 `/watch` 페이지 메타데이터(제목·설명)만, 자막(`/timedtext`)은 쓰지 않는다.
 
 ## 파일
 - `data/km77_measurements.json` 수집 원본, `data/km77_cars.json` 제원 추가, `data/km77_dedup.json` 버전별 1건, `data/grades.json` 등급 계산 결과
