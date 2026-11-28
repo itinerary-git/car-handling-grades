@@ -91,6 +91,12 @@ const cells = grid.map((row, i) =>
         const best = Math.max(0, ...inCell.map((q) => q.kmh));
         return inCell.filter((q) => q.kmh === best).map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id }));
       })(),
+      // agility view (user rule 2026-11-29): Quattroruote dry lane change in a curve, 102 km/h or more, the cell's fastest only (ties all)
+      qa: (() => {
+        const inCell = qrMeasured.filter((q) => q.dry_kmh >= QR_MIN.dry && wbBin(q.wb) === i && gcBin(q.gc) === j);
+        const best = Math.max(0, ...inCell.map((q) => q.dry_kmh));
+        return inCell.filter((q) => q.dry_kmh === best).map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id }));
+      })(),
       winners: c.filter((r) => r.moose_kmh === top).map((r) => short(r.name)),
       top: top ?? null,
       list: c.slice(0, 6).map((r) => ({
@@ -135,6 +141,7 @@ const body = tpl
   .replace('/*DATA*/null', JSON.stringify({ WB, GC, cells }))
   .replaceAll('{{TOTAL}}', total)
   .replaceAll('{{FILLED}}', filled)
+  .replaceAll('{{CELLS}}', WB.length * GC.length) // number of grades (was a hard-coded 30)
   .replaceAll('{{UPDATED}}', updated)
   .replace('{{CHANGELOG}}', changelog || '<li>기록 없음</li>');
 fs.writeFileSync(new URL('report/index.html', root), body);
