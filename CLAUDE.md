@@ -3,7 +3,8 @@
 휠베이스 6단계 × 지상고 4단계, 24개 등급별로 KM77 무스 테스트(maniobra de esquiva) 1위 차량을 보여주는 정적 웹페이지. Vercel에 `public/`을 배포한다.
 
 ## 규칙 (사용자가 정한 것)
-- 순위 기준: KM77 무스 테스트 통과 속도. **77km/h 이하는 제외** (`scripts/build_page.mjs`의 `MIN_KMH = 78`).
+- 순위 기준: KM77 무스 테스트 통과 속도. **77km/h 이하는 제외** (`scripts/build_page.mjs`의 `MIN_KMH = 78`). 같은 속도면 공차중량(KM77 `weight_kg`)이 가벼운 차를 위에, 무게를 모르면 맨 아래(`grade.mjs` `byRank`, 사용자 지시 2026-11-28).
+- 칸 상세의 KM77 차에는 KM77이 그 시험에 쓴 타이어(모델·규격)와 공차중량을 표시한다. 타이어는 `scripts/fetch_tires.mjs`가 차량별 시험 페이지(`…/mediciones-propias`)의 "Neumáticos" 줄에서 읽어 `data/km77_tires.json`에 넣는다(읽은 페이지는 건너뜀, update.mjs가 호출, 나누는 규칙을 고치면 `--resplit`, 사용자 지시 2026-11-28).
 - 등급 경계: 아래 값 포함. 휠베이스 <2600 / 2600–2699 / … / ≥3000, 지상고 <150 / 150–174 / 175–199 / ≥200 (공식 자료가 적어 5단계에서 4단계로 줄였다: ~149와 200~은 유지하고 그 사이 3칸을 2칸으로 합침, 2026-11-01).
 - 보라색: Quattroruote · 오토뷰가 그 등급 1위와 비교해 "비슷하다 / 더 좋다"고 한 차 → `data/peer_mentions.json`. 직접 인용 금지, 검색 결과 요약만. 방향이 반대(1위가 더 좋음)거나 세대가 다르거나 출처가 두 사이트가 아니면 넣지 않는다. Consumer Reports는 객관적인 측정 기록이 없어서 표시 자료(보라색 포함)에는 쓰지 않고, 휠베이스·지상고 등 제원을 찾는 용도로만 쓴다(사용자 지시 2026-11-15).
 - 호박색: KM77 값은 없지만 Quattroruote 공개 YouTube 안정성 시험(재생목록 "Prove di stabilità")에서 평가가 좋아 비슷하거나 나을 것으로 예상한 차 → `data/qr_expected.json` (차 자신의 제원 등급 칸, `confidence` 필수). 같은 세대를 KM77이 77km/h 이하로 측정했으면 KM77 값을 우선해 넣지 않는다. 기준점: Opel Astra L = Quattroruote 젖은 노면 88km/h·4성 ↔ KM77 76km/h.
@@ -61,10 +62,11 @@
 ## 수집 주의
 - KM77: robots.txt가 막은 `/buscador/*`, `/coches/mediciones-propias/` 목록 경로는 쓰지 않는다. 차량별 페이지만, 요청 간 250–400ms 간격.
 - Git Bash에서 `/coches/...` 인자를 넘길 땐 `MSYS_NO_PATHCONV=1` (update.mjs가 알아서 설정).
-- Teknikens Värld는 약관상 데이터 수집 금지로 적어 두었지만, 2026-11-15 사용자가 이를 알고도 예외로 YouTube 재생목록 "Moose test videos" 영상 결과를 등록하라고 지시했다(아래 "Teknikens Värld 입력"). teknikensvarld.se 사이트 자체는 여전히 수집하지 않는다. Consumer Reports / Quattroruote / 오토뷰 / MotorTrend 사이트는 AI 크롤러를 막으므로 직접 가져오지 않고 검색 결과 요약만 쓴다. YouTube는 `/watch` 페이지 메타데이터(제목·설명)만, 자막(`/timedtext`)은 쓰지 않는다.
+- Teknikens Värld는 약관상 데이터 수집 금지로 적어 두었지만, 2026-11-15 사용자가 이를 알고도 예외로 YouTube 재생목록 "Moose test videos" 영상 결과를 등록하라고 지시했다(아래 "Teknikens Värld 입력"). teknikensvarld.se 사이트 자체는 여전히 수집하지 않는다. Consumer Reports / Quattroruote / 오토뷰 / MotorTrend 사이트는 AI 크롤러를 막으므로 직접 가져오지 않고 검색 결과 요약만 쓴다. auto motor und sport(auto-motor-und-sport.de)는 robots.txt에 자동 수집 금지·TDM 권리 유보(§44b UrhG)를 명시해서 수집하지 않는다(2026-11-28 확인). YouTube는 `/watch` 페이지 메타데이터(제목·설명)만, 자막(`/timedtext`)은 쓰지 않는다.
 
 ## 파일
 - `data/km77_measurements.json` 수집 원본, `data/km77_cars.json` 제원 추가, `data/km77_dedup.json` 버전별 1건, `data/grades.json` 등급 계산 결과
+- `data/km77_tires.json` KM77 시험 타이어(시험 페이지별 `raw`·`size`·`model`)
 - `data/state.json` 증분 갱신 상태, `data/changelog.json` 갱신 기록, `data/published.json` 직전 공개 스냅샷
 - `data/tv_meta.jsonl` Teknikens Värld 영상 메타, `data/tv_ratings.json` 속도, `data/tv_cars.json` 제원, `scripts/tv_lib.mjs` 합치기, `scripts/tv_list.mjs` 새 영상 찾기
 - `data/qr_stab_meta.jsonl` Quattroruote 시험 영상 메타, `data/qr_ratings.json` 입력한 속도, `data/qr_cars.json` 그 차 제원, `scripts/qr_lib.mjs` 합치기, `scripts/qr_list.mjs` 새 영상 찾기

@@ -98,6 +98,8 @@ const cells = grid.map((row, i) =>
         kmh: r.moose_kmh,
         wb: r.wheelbase_mm,
         gc: r.ground_clearance_mm,
+        kg: r.weight_kg,
+        tires: r.tires ? { size: r.tires.size, model: r.tires.model } : null,
         est: r.gc_source === 'km77' ? '' : r.gc_source.startsWith('verified') ? 'v' : 'e',
         url: r.km77,
       })),

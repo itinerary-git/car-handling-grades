@@ -5,6 +5,7 @@ import fs from 'node:fs';
 const rd = (p) => JSON.parse(fs.readFileSync(new URL(p, import.meta.url), 'utf8'));
 const cars = rd('../data/km77_dedup.json');
 const manual = rd('../data/gc_manual.json');
+const tires = fs.existsSync(new URL('../data/km77_tires.json', import.meta.url)) ? rd('../data/km77_tires.json') : {};
 const extra = fs.existsSync(new URL('../data/extra_cars.json', import.meta.url)) ? rd('../data/extra_cars.json') : [];
 
 export const WB = ['~2599', '2600~2699', '2700~2799', '2800~2899', '2900~2999', '3000~'];
@@ -26,12 +27,16 @@ for (const c of [...cars, ...extra]) {
     wheelbase_mm: wb,
     ground_clearance_mm: gc,
     gc_source: useManual ? m.gc_source : c.gc_source || (c.ground_clearance_mm ? 'km77' : m.gc_source),
+    weight_kg: c.weight_kg || m.weight_kg || null,
+    tires: (c.k && tires[c.k]) || c.tires || null,
     km77: c.k ? 'https://www.km77.com' + c.k : c.source,
     wb: wbBin(wb),
     gc: gcBin(gc),
   });
 }
-const grid = WB.map((_, i) => GC.map((_, j) => rows.filter((r) => r.wb === i && r.gc === j).sort((a, b) => b.moose_kmh - a.moose_kmh)));
+// same speed: lighter car first, unknown weight last (user rule 2026-11-28)
+const byRank = (a, b) => b.moose_kmh - a.moose_kmh || (a.weight_kg || Infinity) - (b.weight_kg || Infinity);
+const grid = WB.map((_, i) => GC.map((_, j) => rows.filter((r) => r.wb === i && r.gc === j).sort(byRank)));
 fs.writeFileSync(new URL('../data/grades.json', import.meta.url), JSON.stringify({ WB, GC, grid }, null, 1));
 
 if (process.argv.includes("--print")) for (let i = 0; i < 6; i++) for (let j = 0; j < 4; j++) {

@@ -96,6 +96,8 @@ if (newSeeds.length) {
 execFileSync('node', ['scripts/crawl_versions.mjs', '2015'], { cwd: root, stdio: 'inherit' });
 execFileSync('node', ['scripts/merge_versions.mjs'], { cwd: root, stdio: 'inherit' });
 execFileSync('node', ['scripts/enrich_specs.mjs'], { cwd: root, stdio: 'inherit' });
+// tyres KM77 used in each moose test (shown in the cell detail)
+execFileSync('node', ['scripts/fetch_tires.mjs'], { cwd: root, stdio: 'inherit' });
 const after = rd('data/km77_measurements.json', {});
 const cars = rd('data/km77_cars.json', {});
 const manual = rd('data/gc_manual.json', {});

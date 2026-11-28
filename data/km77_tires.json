@@ -1,0 +1,1987 @@
+{
+ "/coches/tesla/model-y/2021/mediciones-propias": {
+  "raw": "255/40 R20 XL 101W / 255/40 R20 XL 101W Michelin Pilot EV",
+  "size": "255/40 R20 XL 101W / 255/40 R20 XL 101W",
+  "model": "Michelin Pilot EV"
+ },
+ "/coches/porsche/911/2019/mediciones-propias": {
+  "raw": "245/35 R20 95Y NA0 XL / 305/30 R21 104Y NA0 XL Goodyear Eagle F1 Asymmetric 3",
+  "size": "245/35 R20 95Y NA0 XL / 305/30 R21 104Y NA0 XL",
+  "model": "Goodyear Eagle F1 Asymmetric 3"
+ },
+ "/coches/seat/leon/2020/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Potenza S005 XL GTI",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Bridgestone Potenza S005 XL GTI"
+ },
+ "/coches/volkswagen/polo/2017/mediciones-propias": {
+  "raw": "195/55 R16 91V / 195/55 R16 91V Falken Ziex ZE914",
+  "size": "195/55 R16 91V / 195/55 R16 91V",
+  "model": "Falken Ziex ZE914"
+ },
+ "/coches/porsche/cayenne/2018/mediciones-propias": {
+  "raw": "275/45 ZR20 110Y / 305/40 ZR20 112Y Pirelli PZero",
+  "size": "275/45 ZR20 110Y / 305/40 ZR20 112Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/land-rover/range-rover-sport/2023/mediciones-propias": {
+  "raw": "285/40 R23 111Y / 285/40 R23 111Y Pirelli Scorpion Zero All Season M+S (LR)",
+  "size": "285/40 R23 111Y / 285/40 R23 111Y",
+  "model": "Pirelli Scorpion Zero All Season M+S (LR)"
+ },
+ "/coches/alfa-romeo/stelvio/2017/mediciones-propias": {
+  "raw": "255/45 R20 105V / 255/45 R20 105V Michelin Latitude Sport 3",
+  "size": "255/45 R20 105V / 255/45 R20 105V",
+  "model": "Michelin Latitude Sport 3"
+ },
+ "/coches/mercedes/amg-gt/2015/mediciones-propias": {
+  "raw": "265/35 R19 100W / 325/30 R20 106W Michelin Pilot Sport Cup2",
+  "size": "265/35 R19 100W / 325/30 R20 106W",
+  "model": "Michelin Pilot Sport Cup2"
+ },
+ "/coches/bmw/serie-2/2017/mediciones-propias": {
+  "raw": "245/35 R19 93Y / 265/35 R19 98Y Michelin Pilot Super Sport",
+  "size": "245/35 R19 93Y / 265/35 R19 98Y",
+  "model": "Michelin Pilot Super Sport"
+ },
+ "/coches/bmw/serie-1/2017/mediciones-propias": {
+  "raw": "225/45 R17 91W / 225/45 R17 91W Bridgestone Potenza S001 RFT",
+  "size": "225/45 R17 91W / 225/45 R17 91W",
+  "model": "Bridgestone Potenza S001 RFT"
+ },
+ "/coches/peugeot/308/2017/mediciones-propias": {
+  "raw": "225/40 R18 92W / 225/40 R18 92W Michelin Pilot Sport 3",
+  "size": "225/40 R18 92W / 225/40 R18 92W",
+  "model": "Michelin Pilot Sport 3"
+ },
+ "/coches/audi/a3/2020/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005 A0",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Bridgestone Turanza T005 A0"
+ },
+ "/coches/opel/astra/2020/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/opel/astra/2022/mediciones-propias": {
+  "raw": "225/45 R17 94V / 225/45 R17 94V Michelin Primacy 4 S1",
+  "size": "225/45 R17 94V / 225/45 R17 94V",
+  "model": "Michelin Primacy 4 S1"
+ },
+ "/coches/kia/cee-d/2018/mediciones-propias": {
+  "raw": "225/45 R17 91W / 225/45 R17 91W Michelin Primacy 3",
+  "size": "225/45 R17 91W / 225/45 R17 91W",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/citroen/c4-cactus/2018/mediciones-propias": {
+  "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear EfficientGrip",
+  "size": "205/50 R17 89V / 205/50 R17 89V",
+  "model": "GoodYear EfficientGrip"
+ },
+ "/coches/honda/civic/2017/mediciones-propias": {
+  "raw": "235/45 R17 94W / 235/45 R17 94W Michelin Primacy 3",
+  "size": "235/45 R17 94W / 235/45 R17 94W",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/toyota/corolla/2019/mediciones-propias": {
+  "raw": "225/45 R17 91W / 225/45 R17 91W Falken Ziex ZE914 B Ecorun",
+  "size": "225/45 R17 91W / 225/45 R17 91W",
+  "model": "Falken Ziex ZE914 B Ecorun"
+ },
+ "/coches/ford/focus/2022/mediciones-propias": {
+  "raw": "215/50 R17 95V XL / 215/50 R17 95V XL Continental EcoContact 6",
+  "size": "215/50 R17 95V XL / 215/50 R17 95V XL",
+  "model": "Continental EcoContact 6"
+ },
+ "/coches/ford/focus/2018/mediciones-propias": {
+  "raw": "235/40 R18 95 W / 235/40 R18 95 W Michelin Pilot Sport 4",
+  "size": "235/40 R18 95 W / 235/40 R18 95 W",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/subaru/impreza/2017/mediciones-propias": {
+  "raw": "205/50 R17 89V / 205/50 R17 89V Bridgestone Turanza T001",
+  "size": "205/50 R17 89V / 205/50 R17 89V",
+  "model": "Bridgestone Turanza T001"
+ },
+ "/coches/hyundai/i30/2018/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Michelin Pilot Sport 4",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/hyundai/i30/2017/mediciones-propias": {
+  "raw": "235/35 R19 91Y / 235/35 R19 91Y Pirelli PZero",
+  "size": "235/35 R19 91Y / 235/35 R19 91Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/nissan/leaf/2018/mediciones-propias": {
+  "raw": "215/50 R17 91W / 215/50 R17 91W Dunlop Enasave EC 300",
+  "size": "215/50 R17 91W / 215/50 R17 91W",
+  "model": "Dunlop Enasave EC 300"
+ },
+ "/coches/seat/leon/2017/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Potenza S001",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Bridgestone Potenza S001"
+ },
+ "/coches/skoda/scala/2019/mediciones-propias": {
+  "raw": "205/45 R18 90V / 205/45 R18 90V Goodyear Eagle F1",
+  "size": "205/45 R18 90V / 205/45 R18 90V",
+  "model": "Goodyear Eagle F1"
+ },
+ "/coches/mercedes/cla/2020/mediciones-propias": {
+  "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Turanza T005",
+  "size": "225/40 R19 93W / 225/40 R19 93W",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/peugeot/508/2019/mediciones-propias": {
+  "raw": "235/40 R19 96Y / 235/40 R19 96Y Michelin PIlot Sport 4",
+  "size": "235/40 R19 96Y / 235/40 R19 96Y",
+  "model": "Michelin PIlot Sport 4"
+ },
+ "/coches/toyota/corolla/2023/mediciones-propias": {
+  "raw": "225/40 R18 92W / 225/40 R18 92W Falken Ziex ZE914B Ecorun",
+  "size": "225/40 R18 92W / 225/40 R18 92W",
+  "model": "Falken Ziex ZE914B Ecorun"
+ },
+ "/coches/kia/cee-d/2019/mediciones-propias": {
+  "raw": "225/45 R17 91W / 225/45 R17 91W Michelin Primacy 3",
+  "size": "225/45 R17 91W / 225/45 R17 91W",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/skoda/scout/2017/mediciones-propias": {
+  "raw": "225/45 R18 95W / 225/45 R18 95W GoodYear EfficientGrip Performance",
+  "size": "225/45 R18 95W / 225/45 R18 95W",
+  "model": "GoodYear EfficientGrip Performance"
+ },
+ "/coches/audi/a7/2018/mediciones-propias": {
+  "raw": "255/40 R20 101Y / 255/40 R20 101Y Pirelli PZero",
+  "size": "255/40 R20 101Y / 255/40 R20 101Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/audi/a6/2018/mediciones-propias": {
+  "raw": "255/40 R20 101Y / 255/40 R20 101Y Pirelli PZero",
+  "size": "255/40 R20 101Y / 255/40 R20 101Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mercedes/cls/2018/mediciones-propias": {
+  "raw": "245/35 R20 95Y / 275/30 R20 97Y Pirelli PZero",
+  "size": "245/35 R20 95Y / 275/30 R20 97Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mercedes/eqe/2022/mediciones-propias": {
+  "raw": "255/40 R20 101Y XL / 255/40 R20 101Y XL Pirelli PZero MO-S",
+  "size": "255/40 R20 101Y XL / 255/40 R20 101Y XL",
+  "model": "Pirelli PZero MO-S"
+ },
+ "/coches/lexus/ls/2021/mediciones-propias": {
+  "raw": "245/45 R20 99Y / 245/45 R20 99Y Dunlop SP Sport Maxx 050 DST",
+  "size": "245/45 R20 99Y / 245/45 R20 99Y",
+  "model": "Dunlop SP Sport Maxx 050 DST"
+ },
+ "/coches/volkswagen/polo/2018/mediciones-propias": {
+  "raw": "195/55 R16 91V / 195/55 R16 91V Falken Ziex ZE914",
+  "size": "195/55 R16 91V / 195/55 R16 91V",
+  "model": "Falken Ziex ZE914"
+ },
+ "/coches/peugeot/208/2015/mediciones-propias": {
+  "raw": "205/45 R17 88V / - Michelin Pilot Exalto",
+  "size": "205/45 R17 88V",
+  "model": "Michelin Pilot Exalto"
+ },
+ "/coches/citroen/c3/2017/mediciones-propias": {
+  "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear EfficientGrip",
+  "size": "205/50 R17 89V / 205/50 R17 89V",
+  "model": "GoodYear EfficientGrip"
+ },
+ "/coches/citroen/c3/2013/mediciones-propias": {
+  "raw": "205/45 R17 88V / - Michelin Pilot Sport 3",
+  "size": "205/45 R17 88V",
+  "model": "Michelin Pilot Sport 3"
+ },
+ "/coches/renault/clio/2016/mediciones-propias": {
+  "raw": "205/45 R17 88V / 205/45 R17 88V Michelin Primacy 3",
+  "size": "205/45 R17 88V / 205/45 R17 88V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/opel/corsa/2020/mediciones-propias": {
+  "raw": "195/55 R16 87H / 195/55 R16 87H Michelin Primacy 4",
+  "size": "195/55 R16 87H / 195/55 R16 87H",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/skoda/fabia/2019/mediciones-propias": {
+  "raw": "215/45 R16 86H / 215/45 R16 86H Kumho Ecsta HS51",
+  "size": "215/45 R16 86H / 215/45 R16 86H",
+  "model": "Kumho Ecsta HS51"
+ },
+ "/coches/seat/ibiza/2017/mediciones-propias": {
+  "raw": "195/55 R16 91V / 195/55 R16 91V Bridgestone Turanza T001",
+  "size": "195/55 R16 91V / 195/55 R16 91V",
+  "model": "Bridgestone Turanza T001"
+ },
+ "/coches/ford/ka2/2016/mediciones-propias": {
+  "raw": "195/55 R15 85V / 195/55 R15 85V Continental ContiEcoContact 5",
+  "size": "195/55 R15 85V / 195/55 R15 85V",
+  "model": "Continental ContiEcoContact 5"
+ },
+ "/coches/nissan/micra/2017/mediciones-propias": {
+  "raw": "205/45 R17 84V / 205/45 R17 84V Bridgestone Turanza T005",
+  "size": "205/45 R17 84V / 205/45 R17 84V",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/dacia/sandero/2017/mediciones-propias": {
+  "raw": "205/55 R16 / 205/55 R16 Michelin Energy Saver",
+  "size": "205/55 R16 / 205/55 R16",
+  "model": "Michelin Energy Saver"
+ },
+ "/coches/dacia/sandero/2021/mediciones-propias": {
+  "raw": "205/60 R16 92H / 205/60 R16 92H Hankook Ventus Prime 3",
+  "size": "205/60 R16 92H / 205/60 R16 92H",
+  "model": "Hankook Ventus Prime 3"
+ },
+ "/coches/toyota/yaris/2017/mediciones-propias": {
+  "raw": "175/65 R15 84H / 175/65 R15 84H Bridgestone Ecopia EP25",
+  "size": "175/65 R15 84H / 175/65 R15 84H",
+  "model": "Bridgestone Ecopia EP25"
+ },
+ "/coches/renault/megane/2022/mediciones-propias": {
+  "raw": "215/45 R20 95T / 215/45 R20 95T Goodyear EfficientGrip Performance Electric Drive Technology (marcaje Renault)",
+  "size": "215/45 R20 95T / 215/45 R20 95T",
+  "model": "Goodyear EfficientGrip Performance Electric Drive Technology (marcaje Renault)"
+ },
+ "/coches/audi/e-tron/2019/mediciones-propias": {
+  "raw": "255/50 R20 109H / 255/50 R20 109H Bridgestone Alenza 001 A0",
+  "size": "255/50 R20 109H / 255/50 R20 109H",
+  "model": "Bridgestone Alenza 001 A0"
+ },
+ "/coches/jaguar/f-pace/2021/mediciones-propias": {
+  "raw": "255/50 R20 109 W / 255/50 R20 109 W Pirelli PZero LR",
+  "size": "255/50 R20 109 W / 255/50 R20 109 W",
+  "model": "Pirelli PZero LR"
+ },
+ "/coches/jaguar/i-pace/2018/mediciones-propias": {
+  "raw": "245/50 R20 105V / 245/50 R20 105V Goodyear Eagle F1 Asymmetric 3 SUV",
+  "size": "245/50 R20 105V / 245/50 R20 105V",
+  "model": "Goodyear Eagle F1 Asymmetric 3 SUV"
+ },
+ "/coches/lynk-co/01/2017/mediciones-propias": {
+  "raw": "235/45 R20 100V XL / 235/45 R20 100V XL Continental ContiEcoContact 6",
+  "size": "235/45 R20 100V XL / 235/45 R20 100V XL",
+  "model": "Continental ContiEcoContact 6"
+ },
+ "/coches/peugeot/3008/2021/mediciones-propias": {
+  "raw": "205/55 R19 97V / 205/55 R19 97V Michelin Primacy 3",
+  "size": "205/55 R19 97V / 205/55 R19 97V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/leapmotor/c10/2024/mediciones-propias": {
+  "raw": "245/45 R20 105V / 245/45 R20 105V Dunlop e.Sport Maxx",
+  "size": "245/45 R20 105V / 245/45 R20 105V",
+  "model": "Dunlop e.Sport Maxx"
+ },
+ "/coches/toyota/c-hr/2020/mediciones-propias": {
+  "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 3",
+  "size": "225/50 R18 95V / 225/50 R18 95V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/mazda/cx-60/2022/mediciones-propias": {
+  "raw": "235/50 R20 100W / 235/50 R20 100W Toyo Proxes Sport",
+  "size": "235/50 R20 100W / 235/50 R20 100W",
+  "model": "Toyo Proxes Sport"
+ },
+ "/coches/peugeot/3008/2024/mediciones-propias": {
+  "raw": "235/50 R20 104V / 235/50 R20 104V Michelin e.Primacy",
+  "size": "235/50 R20 104V / 235/50 R20 104V",
+  "model": "Michelin e.Primacy"
+ },
+ "/coches/mazda/cx-30/2020/mediciones-propias": {
+  "raw": "215/55 R18 95H / 215/55 R18 95H Bridgestone Turanza T005A",
+  "size": "215/55 R18 95H / 215/55 R18 95H",
+  "model": "Bridgestone Turanza T005A"
+ },
+ "/coches/mercedes/eqa/2021/mediciones-propias": {
+  "raw": "235/50 R19 130T / 235/50 R19 130T Bridgestone Turanza T005",
+  "size": "235/50 R19 130T / 235/50 R19 130T",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/renault/espace/2023/mediciones-propias": {
+  "raw": "235/40 R20 100V / 235/40 R20 100V Michelin Primacy 4 S1",
+  "size": "235/40 R20 100V / 235/40 R20 100V",
+  "model": "Michelin Primacy 4 S1"
+ },
+ "/coches/mercedes/gla/2023/mediciones-propias": {
+  "raw": "235/45 R20 96W / 235/45 R20 96W Bridgestone Alenza 001",
+  "size": "235/45 R20 96W / 235/45 R20 96W",
+  "model": "Bridgestone Alenza 001"
+ },
+ "/coches/hyundai/ioniq-5/2021/mediciones-propias": {
+  "raw": "235/55 R19 105W / 235/55 R19 105W Michelin Primacy 4",
+  "size": "235/55 R19 105W / 235/55 R19 105W",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/volkswagen/id4/2021/mediciones-propias": {
+  "raw": "235/45 R21 101T / 255/40 R21 102T Bridgestone Turanza Eco",
+  "size": "235/45 R21 101T / 255/40 R21 102T",
+  "model": "Bridgestone Turanza Eco"
+ },
+ "/coches/lexus/nx/2022/mediciones-propias": {
+  "raw": "235/50 R20 100V / 235/50 R20 100V Bridgestone Alenza 001RTF",
+  "size": "235/50 R20 100V / 235/50 R20 100V",
+  "model": "Bridgestone Alenza 001RTF"
+ },
+ "/coches/audi/q5/2025/mediciones-propias": {
+  "raw": "255/40 R21 102Y / 255/40 R21 102Y Pirelli PZero",
+  "size": "255/40 R21 102Y / 255/40 R21 102Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/renault/rafale/2024/mediciones-propias": {
+  "raw": "245/45 R20 99V / 245/45 R20 99V Bridgestone Turanza 6 Enliten",
+  "size": "245/45 R20 99V / 245/45 R20 99V",
+  "model": "Bridgestone Turanza 6 Enliten"
+ },
+ "/coches/nissan/qashqai/2021/mediciones-propias": {
+  "raw": "235/45 R20 100V XL / 235/45 R20 100V XL Michelin Primacy 4 S1",
+  "size": "235/45 R20 100V XL / 235/45 R20 100V XL",
+  "model": "Michelin Primacy 4 S1"
+ },
+ "/coches/byd/seal-u/2024/mediciones-propias": {
+  "raw": "235/50 R19 99V / 235/50 R19 99V Michelin e·Primacy",
+  "size": "235/50 R19 99V / 235/50 R19 99V",
+  "model": "Michelin e·Primacy"
+ },
+ "/coches/subaru/solterra/2023/mediciones-propias": {
+  "raw": "235/60 R18 103H / 235/60 R18 103H Yokohama Advan V61",
+  "size": "235/60 R18 103H / 235/60 R18 103H",
+  "model": "Yokohama Advan V61"
+ },
+ "/coches/renault/scenic/2024/mediciones-propias": {
+  "raw": "235/45 R20 100H / 235/45 R20 100H Michelin E Primacy R",
+  "size": "235/45 R20 100H / 235/45 R20 100H",
+  "model": "Michelin E Primacy R"
+ },
+ "/coches/kia/sorento/2020/mediciones-propias": {
+  "raw": "235/55 R19 105V XL / 235/55 R19 105V XL Continental PremiumContact 6",
+  "size": "235/55 R19 105V XL / 235/55 R19 105V XL",
+  "model": "Continental PremiumContact 6"
+ },
+ "/coches/volkswagen/tayron/2025/mediciones-propias": {
+  "raw": "255/40 R20 101V / 255/40 R20 101V Pirelli Scorpion",
+  "size": "255/40 R20 101V / 255/40 R20 101V",
+  "model": "Pirelli Scorpion"
+ },
+ "/coches/kia/sportage/2022/mediciones-propias": {
+  "raw": "235/50 R19 103V XL / 235/50 R19 103V XL Continental PremiumContact 6",
+  "size": "235/50 R19 103V XL / 235/50 R19 103V XL",
+  "model": "Continental PremiumContact 6"
+ },
+ "/coches/aiways/u5/2021/mediciones-propias": {
+  "raw": "235/50 R19 99V / 235/50 R19 99V Cooper Discoverer HTT",
+  "size": "235/50 R19 99V / 235/50 R19 99V",
+  "model": "Cooper Discoverer HTT"
+ },
+ "/coches/hyundai/tucson/2021/mediciones-propias": {
+  "raw": "235/50 R19 103V / 235/50 R19 103V Michelin Primacy 4",
+  "size": "235/50 R19 103V / 235/50 R19 103V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/bmw/x3/2025/mediciones-propias": {
+  "raw": "255/40 R21 102Y / 285/35 R21 105Y GoodYear Eagle F1",
+  "size": "255/40 R21 102Y / 285/35 R21 105Y",
+  "model": "GoodYear Eagle F1"
+ },
+ "/coches/nissan/x-trail/2023/mediciones-propias": {
+  "raw": "255/45 R20 105 V / 255/45 R20 105 V Michelin CrossClimate 2 SUV",
+  "size": "255/45 R20 105 V / 255/45 R20 105 V",
+  "model": "Michelin CrossClimate 2 SUV"
+ },
+ "/coches/bmw/x3/2022/mediciones-propias": {
+  "raw": "245/45 R20 103W / 275/40 R20 106W Pirelli PZero",
+  "size": "245/45 R20 103W / 275/40 R20 106W",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mg/zs/2025/mediciones-propias": {
+  "raw": "215/50 R18 96V / 215/50 R18 96V Giti GitiComfort 225 v1",
+  "size": "215/50 R18 96V / 215/50 R18 96V",
+  "model": "Giti GitiComfort 225 v1"
+ },
+ "/coches/citroen/c5-aircross/2019/mediciones-propias": {
+  "raw": "235/55 R18 100Y / 235/55 R18 100Y Michelin Primacy 3 ST",
+  "size": "235/55 R18 100Y / 235/55 R18 100Y",
+  "model": "Michelin Primacy 3 ST"
+ },
+ "/coches/kia/niro/2016/mediciones-propias": {
+  "raw": "215/55 R17 94W / 215/55 R17 94W Michelin Primacy 3",
+  "size": "215/55 R17 94W / 215/55 R17 94W",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/ford/edge/2016/mediciones-propias": {
+  "raw": "255/45 R20 105W / 255/45 R20 105W Pirelli Scorpion Verde",
+  "size": "255/45 R20 105W / 255/45 R20 105W",
+  "model": "Pirelli Scorpion Verde"
+ },
+ "/coches/mercedes/glc-coupe/2017/mediciones-propias": {
+  "raw": "235/50R19 101Y / 255/50R19 103Y Hankook Ventus S1 EVO2 SUV MO",
+  "size": "235/50R19 101Y / 255/50R19 103Y",
+  "model": "Hankook Ventus S1 EVO2 SUV MO"
+ },
+ "/coches/skoda/kodiaq/2017/mediciones-propias": {
+  "raw": "235/45 R20 100V / 235/45 R20 100V Pirelli Scorpion Verde",
+  "size": "235/45 R20 100V / 235/45 R20 100V",
+  "model": "Pirelli Scorpion Verde"
+ },
+ "/coches/renault/koleos/2017/mediciones-propias": {
+  "raw": "225/55 R19 99V / 225/55 R19 99V Bridgestone Dueler H/P Sport",
+  "size": "225/55 R19 99V / 225/55 R19 99V",
+  "model": "Bridgestone Dueler H/P Sport"
+ },
+ "/coches/porsche/macan/2019/mediciones-propias": {
+  "raw": "265/40 R21 101Y / 295/35 R21 103Y Continental ContiSportContact 5P N0",
+  "size": "265/40 R21 101Y / 295/35 R21 103Y",
+  "model": "Continental ContiSportContact 5P N0"
+ },
+ "/coches/audi/q5/2017/mediciones-propias": {
+  "raw": "255/45 R20 101W / 255/45 R20 101W Pirelli Scorpion Verde",
+  "size": "255/45 R20 101W / 255/45 R20 101W",
+  "model": "Pirelli Scorpion Verde"
+ },
+ "/coches/kia/sorento/2018/mediciones-propias": {
+  "raw": "235/55 R19 101V / 235/55 R19 101V Hankook Ventus Prime2",
+  "size": "235/55 R19 101V / 235/55 R19 101V",
+  "model": "Hankook Ventus Prime2"
+ },
+ "/coches/volkswagen/tiguan/2018/mediciones-propias": {
+  "raw": "235/50 R19 99V / 235/50 R19 99V Hankook Ventus S1 EVO2 SUV",
+  "size": "235/50 R19 99V / 235/50 R19 99V",
+  "model": "Hankook Ventus S1 EVO2 SUV"
+ },
+ "/coches/kia/sportage/2018/mediciones-propias": {
+  "raw": "225/60 R17 91V / 225/60 R17 91V Continental PremiumContact 5",
+  "size": "225/60 R17 91V / 225/60 R17 91V",
+  "model": "Continental PremiumContact 5"
+ },
+ "/coches/volvo/xc60/2017/mediciones-propias": {
+  "raw": "255/45 R20 105V / 255/45 R20 105V Michelin Lattitude Sport 3",
+  "size": "255/45 R20 105V / 255/45 R20 105V",
+  "model": "Michelin Lattitude Sport 3"
+ },
+ "/coches/omoda/9/2025/mediciones-propias": {
+  "raw": "245/50 R20 102Y / 245/50 R20 102Y Michelin e·Primacy",
+  "size": "245/50 R20 102Y / 245/50 R20 102Y",
+  "model": "Michelin e·Primacy"
+ },
+ "/coches/land-rover/range-rover/2022/mediciones-propias": {
+  "raw": "285/45 R22 114Y / 285/45 R22 114Y Pirelli Scorpion Zero All Season M+S (LR)",
+  "size": "285/45 R22 114Y / 285/45 R22 114Y",
+  "model": "Pirelli Scorpion Zero All Season M+S (LR)"
+ },
+ "/coches/audi/e-tron/2020/mediciones-propias": {
+  "raw": "265/45 R21 108H XL / 265/45 R21 108H XL Continental ContiPremiumContact6",
+  "size": "265/45 R21 108H XL / 265/45 R21 108H XL",
+  "model": "Continental ContiPremiumContact6"
+ },
+ "/coches/audi/q6/2024/mediciones-propias": {
+  "raw": "255/50 R20 109W / 285/45 R20 112W Pirelli PZero elect",
+  "size": "255/50 R20 109W / 285/45 R20 112W",
+  "model": "Pirelli PZero elect"
+ },
+ "/coches/jaguar/f-pace/2016/mediciones-propias": {
+  "raw": "265/40 R22 106Y / 265/40 R22 106Y Pirelli PZero",
+  "size": "265/40 R22 106Y / 265/40 R22 106Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/ford/mustang/2020/mediciones-propias": {
+  "raw": "225/55 R19 103V XL / 225/55 R19 103V XL Continental PremiumContact 6",
+  "size": "225/55 R19 103V XL / 225/55 R19 103V XL",
+  "model": "Continental PremiumContact 6"
+ },
+ "/coches/porsche/718/2016/mediciones-propias": {
+  "raw": "235/35 ZR 20 (88Y) / 265/35 ZR 20 (95Y) Pirelli PZero",
+  "size": "235/35 ZR 20 (88Y) / 265/35 ZR 20 (95Y)",
+  "model": "Pirelli PZero"
+ },
+ "/coches/toyota/gt-86/2017/mediciones-propias": {
+  "raw": "215/45 R17 / 215/45 R17 Michelin Primacy HP",
+  "size": "215/45 R17 / 215/45 R17",
+  "model": "Michelin Primacy HP"
+ },
+ "/coches/toyota/supra/2019/mediciones-propias": {
+  "raw": "255/35 ZR19 96Y / 275/35 ZR19 100Y Michelin Pilot Super Sport",
+  "size": "255/35 ZR19 96Y / 275/35 ZR19 100Y",
+  "model": "Michelin Pilot Super Sport"
+ },
+ "/coches/mercedes/clase-a/2016/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Continental ContiSportContact5",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Continental ContiSportContact5"
+ },
+ "/coches/opel/astra/2016/mediciones-propias": {
+  "raw": "225/45 R17 91V / 225/45 R17 91V Michelin Primacy 3",
+  "size": "225/45 R17 91V / 225/45 R17 91V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/renault/megane/2016/mediciones-propias": {
+  "raw": "225/40 R18 Y / - Continental ContiSportContact 5",
+  "size": "225/40 R18 Y",
+  "model": "Continental ContiSportContact 5"
+ },
+ "/coches/infiniti/q30/2016/mediciones-propias": {
+  "raw": "235/50 R18 / 235/50 R18 - -",
+  "size": "235/50 R18 / 235/50 R18",
+  "model": ""
+ },
+ "/coches/fiat/tipo/2016/mediciones-propias": {
+  "raw": "225/45 R17 91V / 225/45 R17 91V Continental ContiEcoContact 5",
+  "size": "225/45 R17 91V / 225/45 R17 91V",
+  "model": "Continental ContiEcoContact 5"
+ },
+ "/coches/ford/focus/2015/mediciones-propias": {
+  "raw": "235/35 R 19Y / 235/35 R 19Y Michelin Pilot Super Sport",
+  "size": "235/35 R 19Y / 235/35 R 19Y",
+  "model": "Michelin Pilot Super Sport"
+ },
+ "/coches/peugeot/208/2020/mediciones-propias": {
+  "raw": "205/45 R17 88V / 205/45 R17 88V Michelin Pilot Sport 4",
+  "size": "205/45 R17 88V / 205/45 R17 88V",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/renault/zoe/2020/mediciones-propias": {
+  "raw": "195/55 R16 91T / 195/55 R16 91T Michelin Primacy 4",
+  "size": "195/55 R16 91T / 195/55 R16 91T",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/polestar/2/2020/mediciones-propias": {
+  "raw": "245/40 R20 99V / 245/40 R20 99V Continental ContiSportContact6 XL PO",
+  "size": "245/40 R20 99V / 245/40 R20 99V",
+  "model": "Continental ContiSportContact6 XL PO"
+ },
+ "/coches/mercedes/clase-a/2023/mediciones-propias": {
+  "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Turanza T005",
+  "size": "225/40 R19 93W / 225/40 R19 93W",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/cupra/born/2021/mediciones-propias": {
+  "raw": "215/45 R20 95T / 215/45 R20 95T Bridgestone Turanza Eco Enliten",
+  "size": "215/45 R20 95T / 215/45 R20 95T",
+  "model": "Bridgestone Turanza Eco Enliten"
+ },
+ "/coches/byd/dolphin/2024/mediciones-propias": {
+  "raw": "205/50 R17 93W / 205/50 R17 93W Hankook Ventus Prime 4",
+  "size": "205/50 R17 93W / 205/50 R17 93W",
+  "model": "Hankook Ventus Prime 4"
+ },
+ "/coches/honda/civic/2023/mediciones-propias": {
+  "raw": "235/40 R18 95Y / 235/40 R18 95Y Michelin Pilot Sport 4",
+  "size": "235/40 R18 95Y / 235/40 R18 95Y",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/mg/mg4/2023/mediciones-propias": {
+  "raw": "215/50 R17 95V XL / 215/50 R17 95V XL Continental Premium Contact C",
+  "size": "215/50 R17 95V XL / 215/50 R17 95V XL",
+  "model": "Continental Premium Contact C"
+ },
+ "/coches/bmw/serie-2/2020/mediciones-propias": {
+  "raw": "225/45 R18 92Y / 225/45 R18 92Y Bridgestone Turanza T005",
+  "size": "225/45 R18 92Y / 225/45 R18 92Y",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/fiat/tipo/2021/mediciones-propias": {
+  "raw": "225/45 R17V XL / 225/45 R17V XL Continental ContiEcoContact 6",
+  "size": "225/45 R17V XL / 225/45 R17V XL",
+  "model": "Continental ContiEcoContact 6"
+ },
+ "/coches/volkswagen/golf/2024/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/cupra/leon/2020/mediciones-propias": {
+  "raw": "235/35 R19 91Y / 235/35 R19 91Y Bridgestone Potenza S005",
+  "size": "235/35 R19 91Y / 235/35 R19 91Y",
+  "model": "Bridgestone Potenza S005"
+ },
+ "/coches/audi/a4/2020/mediciones-propias": {
+  "raw": "245/40 R19 98Y XL / 245/40 R19 98Y XL Continental ContiSportContact 6",
+  "size": "245/40 R19 98Y XL / 245/40 R19 98Y XL",
+  "model": "Continental ContiSportContact 6"
+ },
+ "/coches/skoda/octavia/2020/mediciones-propias": {
+  "raw": "225/45 R18 91Y / 225/45 R18 91Y Bridgestone Turanza T005",
+  "size": "225/45 R18 91Y / 225/45 R18 91Y",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/audi/a1/2019/mediciones-propias": {
+  "raw": "215/40 R18 89Y / 215/40 R18 89Y Michelin Pilot Sport 4",
+  "size": "215/40 R18 89Y / 215/40 R18 89Y",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/bmw/serie-4/2017/mediciones-propias": {
+  "raw": "225/40 R19 89Y / 255/35 R19 92Y Bridgestone Potenza S001",
+  "size": "225/40 R19 89Y / 255/35 R19 92Y",
+  "model": "Bridgestone Potenza S001"
+ },
+ "/coches/mercedes/cla/2019/mediciones-propias": {
+  "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Turanza T005",
+  "size": "225/40 R19 93W / 225/40 R19 93W",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/alfa-romeo/giulia/2016/mediciones-propias": {
+  "raw": "245/35 R19 93Y / 285/30 R19 98Y Pirelli PZero Corsa",
+  "size": "245/35 R19 93Y / 285/30 R19 98Y",
+  "model": "Pirelli PZero Corsa"
+ },
+ "/coches/tesla/model-3/2018/mediciones-propias": {
+  "raw": "235/45 R18 98Y / 235/45 R18 98Y Michelin Pilot Sport 4 Acoustic T0",
+  "size": "235/45 R18 98Y / 235/45 R18 98Y",
+  "model": "Michelin Pilot Sport 4 Acoustic T0"
+ },
+ "/coches/bmw/serie-3-gran-turismo/2016/mediciones-propias": {
+  "raw": "225/45 R19 92W / 255/40 R19 96W Continental ContiSportContact 5 SSR",
+  "size": "225/45 R19 92W / 255/40 R19 96W",
+  "model": "Continental ContiSportContact 5 SSR"
+ },
+ "/coches/kia/ev6/2021/mediciones-propias": {
+  "raw": "225/45 R20 H XL / 225/45 R20 H XL Continental ContiPremiumContact 6",
+  "size": "225/45 R20 H XL / 225/45 R20 H XL",
+  "model": "Continental ContiPremiumContact 6"
+ },
+ "/coches/volkswagen/arteon/2017/mediciones-propias": {
+  "raw": "245/40 R19 94W / 245/40 R19 94W Pirelli PZero",
+  "size": "245/40 R19 94W / 245/40 R19 94W",
+  "model": "Pirelli PZero"
+ },
+ "/coches/bmw/serie-5/2017/mediciones-propias": {
+  "raw": "245/40 R19 98Y / 275/35 R19 100Y Michelin Primacy 3",
+  "size": "245/40 R19 98Y / 275/35 R19 100Y",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/toyota/camry/2021/mediciones-propias": {
+  "raw": "235/45 R18 94Y / 235/45 R18 94Y Dunlop SP Sport Maxx 050",
+  "size": "235/45 R18 94Y / 235/45 R18 94Y",
+  "model": "Dunlop SP Sport Maxx 050"
+ },
+ "/coches/mercedes/clase-c/2021/mediciones-propias": {
+  "raw": "225/45 R18 95Y XL / 255/40 R18 99Y XL Goodyear Eagle F1 Asymmetric 5 MO",
+  "size": "225/45 R18 95Y XL / 255/40 R18 99Y XL",
+  "model": "Goodyear Eagle F1 Asymmetric 5 MO"
+ },
+ "/coches/mercedes/clase-e/2017/mediciones-propias": {
+  "raw": "245/45 R19 102Y / 245/45 R19 102Y - -",
+  "size": "245/45 R19 102Y / 245/45 R19 102Y",
+  "model": ""
+ },
+ "/coches/opel/insignia/2018/mediciones-propias": {
+  "raw": "235/50 R18 97W / 235/50 R18 97W Continental ContiSportContact 5",
+  "size": "235/50 R18 97W / 235/50 R18 97W",
+  "model": "Continental ContiSportContact 5"
+ },
+ "/coches/kia/ev4/2025/mediciones-propias": {
+  "raw": "215/50 R19 97V / 215/50 R19 97V Michelin Primacy 5 Energy",
+  "size": "215/50 R19 97V / 215/50 R19 97V",
+  "model": "Michelin Primacy 5 Energy"
+ },
+ "/coches/volkswagen/passat/2024/mediciones-propias": {
+  "raw": "235/40 R19 96W / 235/40 R19 96W Goodyear Eagle F1 Asymmetric 6",
+  "size": "235/40 R19 96W / 235/40 R19 96W",
+  "model": "Goodyear Eagle F1 Asymmetric 6"
+ },
+ "/coches/bmw/serie-3/2020/mediciones-propias": {
+  "raw": "225/40 R19 93Y / 255/35 R19 96Y Michelin Pilot Sport 4 RFT",
+  "size": "225/40 R19 93Y / 255/35 R19 96Y",
+  "model": "Michelin Pilot Sport 4 RFT"
+ },
+ "/coches/bmw/i4/2022/mediciones-propias": {
+  "raw": "245/40 R19 98Y / 255/40 R19 100Y Hankook Ventus S1 evo3",
+  "size": "245/40 R19 98Y / 255/40 R19 100Y",
+  "model": "Hankook Ventus S1 evo3"
+ },
+ "/coches/volvo/v90/2017/mediciones-propias": {
+  "raw": "245/45 R20 103W / 245/45 R20 103W Pirelli PZero",
+  "size": "245/45 R20 103W / 245/45 R20 103W",
+  "model": "Pirelli PZero"
+ },
+ "/coches/kia/stinger/2018/mediciones-propias": {
+  "raw": "225/40 R19 93Y / 255/35 R19 96Y Michelin Pilot Super Sport",
+  "size": "225/40 R19 93Y / 255/35 R19 96Y",
+  "model": "Michelin Pilot Super Sport"
+ },
+ "/coches/tesla/model-3/2024/mediciones-propias": {
+  "raw": "235/40 R19 96W / 235/40 R19 96W Hankook iON evo T0",
+  "size": "235/40 R19 96W / 235/40 R19 96W",
+  "model": "Hankook iON evo T0"
+ },
+ "/coches/volkswagen/id7/2024/mediciones-propias": {
+  "raw": "235/45 R20 100T / 255/40 R20 101T Pirelli Cinturato P7 Elect",
+  "size": "235/45 R20 100T / 255/40 R20 101T",
+  "model": "Pirelli Cinturato P7 Elect"
+ },
+ "/coches/suzuki/swift/2017/mediciones-propias": {
+  "raw": "185/55 R16 83V / 185/55 R16 83V Bridgestone Ecopia EP150",
+  "size": "185/55 R16 83V / 185/55 R16 83V",
+  "model": "Bridgestone Ecopia EP150"
+ },
+ "/coches/peugeot/208/2024/mediciones-propias": {
+  "raw": "205/45 R17 88H / 205/45 R17 88H Michelin Primacy 4",
+  "size": "205/45 R17 88H / 205/45 R17 88H",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/mini/mini/2021/mediciones-propias": {
+  "raw": "205/40 R18 86W / 205/40 R18 86W Pirelli PZero RSC (Run flat)",
+  "size": "205/40 R18 86W / 205/40 R18 86W",
+  "model": "Pirelli PZero RSC (Run flat)"
+ },
+ "/coches/honda/e/2020/mediciones-propias": {
+  "raw": "225/45 R17 94Y / 225/45 R17 94Y Michelin Pilot Sport 4",
+  "size": "225/45 R17 94Y / 225/45 R17 94Y",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/ford/fiesta/2022/mediciones-propias": {
+  "raw": "205/45 R17 V XL / 205/45 R17 V XL Continental EcoContact 6",
+  "size": "205/45 R17 V XL / 205/45 R17 V XL",
+  "model": "Continental EcoContact 6"
+ },
+ "/coches/citroen/c3/2024/mediciones-propias": {
+  "raw": "205/50 R17 93V / 205/50 R17 93V GoodYear EfficientGrip",
+  "size": "205/50 R17 93V / 205/50 R17 93V",
+  "model": "GoodYear EfficientGrip"
+ },
+ "/coches/toyota/yaris/2020/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Michelin Pilot Sport 4S",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Michelin Pilot Sport 4S"
+ },
+ "/coches/skoda/fabia/2022/mediciones-propias": {
+  "raw": "185/65 R15 88H / 185/65 R15 88H Continental ContiEcoContact 6",
+  "size": "185/65 R15 88H / 185/65 R15 88H",
+  "model": "Continental ContiEcoContact 6"
+ },
+ "/coches/volkswagen/polo/2021/mediciones-propias": {
+  "raw": "195/55 R16 91V / 195/55 R16 91V Bridgestone Turanza Eco",
+  "size": "195/55 R16 91V / 195/55 R16 91V",
+  "model": "Bridgestone Turanza Eco"
+ },
+ "/coches/seat/ibiza/2021/mediciones-propias": {
+  "raw": "215/45 R17 91W / 215/45 R17 91W Michelin Primacy 3",
+  "size": "215/45 R17 91W / 215/45 R17 91W",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/opel/corsa/2024/mediciones-propias": {
+  "raw": "205/45 R17 88H / 205/45 R17 88H Michelin Primacy 4",
+  "size": "205/45 R17 88H / 205/45 R17 88H",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/fiat/grande-panda/2025/mediciones-propias": {
+  "raw": "205/50 R17 93V / 205/50 R17 93V Goodyear EfficientGrip Performance 2",
+  "size": "205/50 R17 93V / 205/50 R17 93V",
+  "model": "Goodyear EfficientGrip Performance 2"
+ },
+ "/coches/mg/mg3/2024/mediciones-propias": {
+  "raw": "195/55 R16 87H / 195/55 R16 87H Kumho Solus HS63",
+  "size": "195/55 R16 87H / 195/55 R16 87H",
+  "model": "Kumho Solus HS63"
+ },
+ "/coches/cupra/ateca/2019/mediciones-propias": {
+  "raw": "245/40 R19 / 245/40 R19 Pirelli PZero",
+  "size": "245/40 R19 / 245/40 R19",
+  "model": "Pirelli PZero"
+ },
+ "/coches/bmw/ix1/2023/mediciones-propias": {
+  "raw": "245/45 R19 102Y / 245/45 R19 102Y Hankook Ventus S1 evo3 (homologación BMW)",
+  "size": "245/45 R19 102Y / 245/45 R19 102Y",
+  "model": "Hankook Ventus S1 evo3 (homologación BMW)"
+ },
+ "/coches/bmw/ix2/2024/mediciones-propias": {
+  "raw": "245/40 R20 99Y / 245/40 R20 99Y Pirelli PZero",
+  "size": "245/40 R20 99Y / 245/40 R20 99Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mg/hs/2025/mediciones-propias": {
+  "raw": "255/55 R19 99V / 255/55 R19 99V Bridgestone Alenza 001",
+  "size": "255/55 R19 99V / 255/55 R19 99V",
+  "model": "Bridgestone Alenza 001"
+ },
+ "/coches/omoda/5/2022/mediciones-propias": {
+  "raw": "215/55 R18 99V / 215/55 R18 99V Michelin Primacy 4",
+  "size": "215/55 R18 99V / 215/55 R18 99V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/peugeot/5008/2017/mediciones-propias": {
+  "raw": "225/55 R18 98V / 225/55 R18 98V Michelin Primacy3",
+  "size": "225/55 R18 98V / 225/55 R18 98V",
+  "model": "Michelin Primacy3"
+ },
+ "/coches/dacia/duster/2022/mediciones-propias": {
+  "raw": "215/60 R17 96H / 215/60 R17 96H Continental EcoContact 6",
+  "size": "215/60 R17 96H / 215/60 R17 96H",
+  "model": "Continental EcoContact 6"
+ },
+ "/coches/mini/mini-countryman/2024/mediciones-propias": {
+  "raw": "225/55 R18 Y XL / 225/55 R18 Y XL Continental EcoContact 6Q",
+  "size": "225/55 R18 Y XL / 225/55 R18 Y XL",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/peugeot/2008/2023/mediciones-propias": {
+  "raw": "215/60 R17 96H / 215/60 R17 96H Continental EcoContact 6Q",
+  "size": "215/60 R17 96H / 215/60 R17 96H",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/subaru/forester/2019/mediciones-propias": {
+  "raw": "225/60 R17 99V / 225/60 R17 99V Bridgestone Dueler H/P Sport",
+  "size": "225/60 R17 99V / 225/60 R17 99V",
+  "model": "Bridgestone Dueler H/P Sport"
+ },
+ "/coches/mercedes/glb/2020/mediciones-propias": {
+  "raw": "235/50 R19 99W / 235/50 R19 99W Pirelli PZero",
+  "size": "235/50 R19 99W / 235/50 R19 99W",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mercedes/gla/2017/mediciones-propias": {
+  "raw": "235/50 R18 97V / 235/50 R18 97V Continental ContiSportContact 5 SUV",
+  "size": "235/50 R18 97V / 235/50 R18 97V",
+  "model": "Continental ContiSportContact 5 SUV"
+ },
+ "/coches/skoda/kamiq/2024/mediciones-propias": {
+  "raw": "215/45 R18 89V / 215/45 R18 89V Goodyear Eagle F1 Asymmetric 3",
+  "size": "215/45 R18 89V / 215/45 R18 89V",
+  "model": "Goodyear Eagle F1 Asymmetric 3"
+ },
+ "/coches/skoda/karoq/2022/mediciones-propias": {
+  "raw": "225/40 R19 / 225/40 R19 - -",
+  "size": "225/40 R19 / 225/40 R19",
+  "model": ""
+ },
+ "/coches/skoda/karoq/2017/mediciones-propias": {
+  "raw": "225/45 R19 92W / 225/45 R19 92W Bridgestone Dueler H/P",
+  "size": "225/45 R19 92W / 225/45 R19 92W",
+  "model": "Bridgestone Dueler H/P"
+ },
+ "/coches/honda/hr-v/2019/mediciones-propias": {
+  "raw": "215/60 R16 95H / 215/60 R16 95H Michelin Energy Saver",
+  "size": "215/60 R16 95H / 215/60 R16 95H",
+  "model": "Michelin Energy Saver"
+ },
+ "/coches/ford/puma/2020/mediciones-propias": {
+  "raw": "225/40 R19 93V / 225/40 R19 93V Goodyear Eagle F1 Asymmetric 3",
+  "size": "225/40 R19 93V / 225/40 R19 93V",
+  "model": "Goodyear Eagle F1 Asymmetric 3"
+ },
+ "/coches/volkswagen/tiguan/2021/mediciones-propias": {
+  "raw": "255/45 R19 100V / 255/45 R19 100V Pirelli Scorpion",
+  "size": "255/45 R19 100V / 255/45 R19 100V",
+  "model": "Pirelli Scorpion"
+ },
+ "/coches/bmw/x2/2018/mediciones-propias": {
+  "raw": "225/45 R19 92W / 225/45 R19 92W Pirelli Cinturato P7",
+  "size": "225/45 R19 92W / 225/45 R19 92W",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/bmw/x2/2024/mediciones-propias": {
+  "raw": "245/40 R20 99Y / 245/40 R20 99Y Pirelli PZero",
+  "size": "245/40 R20 99Y / 245/40 R20 99Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mini/mini-countryman/2021/mediciones-propias": {
+  "raw": "225/50 R18 99W / 225/50 R18 99W Pirelli Cinturato P7",
+  "size": "225/50 R18 99W / 225/50 R18 99W",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/kia/ev3/2025/mediciones-propias": {
+  "raw": "215/50 R19 97H / 215/50 R19 97H Hankook iON evo",
+  "size": "215/50 R19 97H / 215/50 R19 97H",
+  "model": "Hankook iON evo"
+ },
+ "/coches/subaru/xv/2018/mediciones-propias": {
+  "raw": "225/55R18 98 V / 225/55R18 98 V Bridgestone Dueler H/P Sport",
+  "size": "225/55R18 98 V / 225/55R18 98 V",
+  "model": "Bridgestone Dueler H/P Sport"
+ },
+ "/coches/skoda/kodiaq/2024/mediciones-propias": {
+  "raw": "235/45 R20 100V / 235/45 R20 100V Hankook Ventus EVO SUV",
+  "size": "235/45 R20 100V / 235/45 R20 100V",
+  "model": "Hankook Ventus EVO SUV"
+ },
+ "/coches/hyundai/kona/2018/mediciones-propias": {
+  "raw": "215/55 R17 94V / 215/55 R17 94V Nexen Nfera SU1",
+  "size": "215/55 R17 94V / 215/55 R17 94V",
+  "model": "Nexen Nfera SU1"
+ },
+ "/coches/ford/kuga/2017/mediciones-propias": {
+  "raw": "235/50 R18 101V / 235/50 R18 101V Continental ContiSportContact5",
+  "size": "235/50 R18 101V / 235/50 R18 101V",
+  "model": "Continental ContiSportContact5"
+ },
+ "/coches/audi/q2/2021/mediciones-propias": {
+  "raw": "225/40 R19 96Y / 225/40 R19 96Y Bridgestone Potenza S001",
+  "size": "225/40 R19 96Y / 225/40 R19 96Y",
+  "model": "Bridgestone Potenza S001"
+ },
+ "/coches/audi/q2/2016/mediciones-propias": {
+  "raw": "215/50 R18 92W / 215/50 R18 92W Michelin Primacy 3",
+  "size": "215/50 R18 92W / 215/50 R18 92W",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/ebro/s800/2025/mediciones-propias": {
+  "raw": "235/50R19 103V / 235/50R19 103V Kumho Ecsta PS71",
+  "size": "235/50R19 103V / 235/50R19 103V",
+  "model": "Kumho Ecsta PS71"
+ },
+ "/coches/volkswagen/tiguan/2016/mediciones-propias": {
+  "raw": "235/50 R19 / - Pirelli Scorpion Verde",
+  "size": "235/50 R19",
+  "model": "Pirelli Scorpion Verde"
+ },
+ "/coches/mitsubishi/asx/2024/mediciones-propias": {
+  "raw": "215/55 R18 95H / 215/55 R18 95H Continental EcoContact 6Q",
+  "size": "215/55 R18 95H / 215/55 R18 95H",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/jaecoo/7/2024/mediciones-propias": {
+  "raw": "235/50 R19 103W / 235/50 R19 103W Khumo Ecsta PS71",
+  "size": "235/50 R19 103W / 235/50 R19 103W",
+  "model": "Khumo Ecsta PS71"
+ },
+ "/coches/opel/frontera/2025/mediciones-propias": {
+  "raw": "215/60 R17 100V / 215/60 R17 100V Goodyear Vector 4Seasons Gen-3",
+  "size": "215/60 R17 100V / 215/60 R17 100V",
+  "model": "Goodyear Vector 4Seasons Gen-3"
+ },
+ "/coches/honda/hr-v/2025/mediciones-propias": {
+  "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 4",
+  "size": "225/50 R18 95V / 225/50 R18 95V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/honda/hr-v/2022/mediciones-propias": {
+  "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 4",
+  "size": "225/50 R18 95V / 225/50 R18 95V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/peugeot/2008/2020/mediciones-propias": {
+  "raw": "215/55 R18 99V / 215/55 R18 99V Michelin Primacy 4",
+  "size": "215/55 R18 99V / 215/55 R18 99V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/lexus/lbx/2024/mediciones-propias": {
+  "raw": "225/55 R18 98H / 225/55 R18 98H Yokohama Advan V61",
+  "size": "225/55 R18 98H / 225/55 R18 98H",
+  "model": "Yokohama Advan V61"
+ },
+ "/coches/ebro/s700/2025/mediciones-propias": {
+  "raw": "225/55 R19 99V / 225/55 R19 99V Kumho Ecsta PS71",
+  "size": "225/55 R19 99V / 225/55 R19 99V",
+  "model": "Kumho Ecsta PS71"
+ },
+ "/coches/volkswagen/t-roc/2026/mediciones-propias": {
+  "raw": "225/40 R20 94W / 225/40 R20 94W Bridgestone Turanza 6 Enliten",
+  "size": "225/40 R20 94W / 225/40 R20 94W",
+  "model": "Bridgestone Turanza 6 Enliten"
+ },
+ "/coches/toyota/yaris-cross/2021/mediciones-propias": {
+  "raw": "215/50 R18 92V / 215/50 R18 92V Goodyear EfficientGrip Performance 2",
+  "size": "215/50 R18 92V / 215/50 R18 92V",
+  "model": "Goodyear EfficientGrip Performance 2"
+ },
+ "/coches/mitsubishi/asx/2018/mediciones-propias": {
+  "raw": "225/55 R18 98V / 225/55 R18 98V Bridgestone Dueler H/P Sport",
+  "size": "225/55 R18 98V / 225/55 R18 98V",
+  "model": "Bridgestone Dueler H/P Sport"
+ },
+ "/coches/fiat/500x/2019/mediciones-propias": {
+  "raw": "225/45 R18 91V / 225/45 R18 91V Michelin Pilot Sport 3",
+  "size": "225/45 R18 91V / 225/45 R18 91V",
+  "model": "Michelin Pilot Sport 3"
+ },
+ "/coches/toyota/c-hr/2017/mediciones-propias": {
+  "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 3",
+  "size": "225/50 R18 95V / 225/50 R18 95V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/jeep/compass/2017/mediciones-propias": {
+  "raw": "225/55 R18 98V / 225/55 R18 98V Continental ContiCrossContact UHP",
+  "size": "225/55 R18 98V / 225/55 R18 98V",
+  "model": "Continental ContiCrossContact UHP"
+ },
+ "/coches/mazda/cx-3/2018/mediciones-propias": {
+  "raw": "215/50 R18 92V / 215/50 R18 92V Toyo Proxes R52",
+  "size": "215/50 R18 92V / 215/50 R18 92V",
+  "model": "Toyo Proxes R52"
+ },
+ "/coches/opel/grandland-x/2018/mediciones-propias": {
+  "raw": "225/55 R18 98V / 225/55 R18 98V Michelin Primacy 3",
+  "size": "225/55 R18 98V / 225/55 R18 98V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/renault/kadjar/2019/mediciones-propias": {
+  "raw": "215/60 R17 96H / 215/60 R17 96H Goodyear Vector 4Seasons Gen-2 M+S",
+  "size": "215/60 R17 96H / 215/60 R17 96H",
+  "model": "Goodyear Vector 4Seasons Gen-2 M+S"
+ },
+ "/coches/suzuki/s-cross/2017/mediciones-propias": {
+  "raw": "215/55 R17 V / 215/55 R17 V Continental ContiEcoContact 5",
+  "size": "215/55 R17 V / 215/55 R17 V",
+  "model": "Continental ContiEcoContact 5"
+ },
+ "/coches/kia/xceed/2020/mediciones-propias": {
+  "raw": "235/45 R18 94V / 235/45 R18 94V Continental ContiSportContact 5",
+  "size": "235/45 R18 94V / 235/45 R18 94V",
+  "model": "Continental ContiSportContact 5"
+ },
+ "/coches/hyundai/tucson/2019/mediciones-propias": {
+  "raw": "245/45 R19 98W / 245/45 R19 98W Continental ContiSportContact 5",
+  "size": "245/45 R19 98W / 245/45 R19 98W",
+  "model": "Continental ContiSportContact 5"
+ },
+ "/coches/mg/zs/2022/mediciones-propias": {
+  "raw": "215/55 R17 94V / 215/55 R17 94V Michelin Primacy 3 ST",
+  "size": "215/55 R17 94V / 215/55 R17 94V",
+  "model": "Michelin Primacy 3 ST"
+ },
+ "/coches/jeep/renegade/2019/mediciones-propias": {
+  "raw": "235/55 R17 99H / 235/55 R17 99H Goodyear Vector 4 Seasons M+S",
+  "size": "235/55 R17 99H / 235/55 R17 99H",
+  "model": "Goodyear Vector 4 Seasons M+S"
+ },
+ "/coches/ford/capri/2025/mediciones-propias": {
+  "raw": "235/45 R21H XL / 245/40 R21H XL Continental EcoContact 6q",
+  "size": "235/45 R21H XL / 245/40 R21H XL",
+  "model": "Continental EcoContact 6q"
+ },
+ "/coches/geely/e5/2024/mediciones-propias": {
+  "raw": "235/50 R19 99V / 235/50 R19 99V Goodyear EfficientGrip Performance SUV",
+  "size": "235/50 R19 99V / 235/50 R19 99V",
+  "model": "Goodyear EfficientGrip Performance SUV"
+ },
+ "/coches/mazda/cx-80/2025/mediciones-propias": {
+  "raw": "235/50 R20 104W / 235/50 R20 104W Toyo Proxes Sport",
+  "size": "235/50 R20 104W / 235/50 R20 104W",
+  "model": "Toyo Proxes Sport"
+ },
+ "/coches/mitsubishi/outlander/2025/mediciones-propias": {
+  "raw": "255/45 R20 101W / 255/45 R20 101W Bridgestone Alenza Enliten",
+  "size": "255/45 R20 101W / 255/45 R20 101W",
+  "model": "Bridgestone Alenza Enliten"
+ },
+ "/coches/lexus/rz/2022/mediciones-propias": {
+  "raw": "235/50 R20 104V XL / 255/45 R20 105W XL Dunlop SP Sport Maxx 060",
+  "size": "235/50 R20 104V XL / 255/45 R20 105W XL",
+  "model": "Dunlop SP Sport Maxx 060"
+ },
+ "/coches/dfsk/580/2019/mediciones-propias": {
+  "raw": "225/60 R17 99V / 225/60 R17 99V Pirelli Cinturato P7",
+  "size": "225/60 R17 99V / 225/60 R17 99V",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/nissan/x-trail/2017/mediciones-propias": {
+  "raw": "225/55 R19 99V / 225/55 R19 99V Goodyear EfficientGrip",
+  "size": "225/55 R19 99V / 225/55 R19 99V",
+  "model": "Goodyear EfficientGrip"
+ },
+ "/coches/seat/tarraco/2019/mediciones-propias": {
+  "raw": "235/45 R20 100V / 235/45 R20 100V Pirelli Scorpion Verde",
+  "size": "235/45 R20 100V / 235/45 R20 100V",
+  "model": "Pirelli Scorpion Verde"
+ },
+ "/coches/bmw/x5/2019/mediciones-propias": {
+  "raw": "275/35 R22 104Y / 315/30 R22 107Y Pirelli PZero",
+  "size": "275/35 R22 104Y / 315/30 R22 107Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mercedes/clase-glc/2016/mediciones-propias": {
+  "raw": "235/60 R18 103V / 235/60 R18 103V Yokohama Advan Sport V105 MO",
+  "size": "235/60 R18 103V / 235/60 R18 103V",
+  "model": "Yokohama Advan Sport V105 MO"
+ },
+ "/coches/peugeot/2008/2016/mediciones-propias": {
+  "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear Vector 4Seasons M+S",
+  "size": "205/50 R17 89V / 205/50 R17 89V",
+  "model": "GoodYear Vector 4Seasons M+S"
+ },
+ "/coches/seat/arona/2018/mediciones-propias": {
+  "raw": "215/45 R18 93W / 215/45 R18 93W Pirelli Cinturato P7",
+  "size": "215/45 R18 93W / 215/45 R18 93W",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/kia/stonic/2018/mediciones-propias": {
+  "raw": "205/55 R17 XL 95V / 205/55 R17 XL 95V Continental ContiPremiumContact5",
+  "size": "205/55 R17 XL 95V / 205/55 R17 XL 95V",
+  "model": "Continental ContiPremiumContact5"
+ },
+ "/coches/land-rover/discovery/2017/mediciones-propias": {
+  "raw": "275/55 R20 110W / 275/55 R20 110W Continental ContiCrossContac LX Sport",
+  "size": "275/55 R20 110W / 275/55 R20 110W",
+  "model": "Continental ContiCrossContac LX Sport"
+ },
+ "/coches/volvo/c40/2022/mediciones-propias": {
+  "raw": "235/45 R20 100V / 255/40 R20 101V Pirelli PZero Elect",
+  "size": "235/45 R20 100V / 255/40 R20 101V",
+  "model": "Pirelli PZero Elect"
+ },
+ "/coches/porsche/macan/2024/mediciones-propias": {
+  "raw": "255/40 R22 103Y / 295/35 R22 108Y Goodyear Eagle F1 SuperSport",
+  "size": "255/40 R22 103Y / 295/35 R22 108Y",
+  "model": "Goodyear Eagle F1 SuperSport"
+ },
+ "/coches/kia/ev9/2023/mediciones-propias": {
+  "raw": "285/45 R21 113V XL / 285/45 R21 113V XL Continental PremiumContact C",
+  "size": "285/45 R21 113V XL / 285/45 R21 113V XL",
+  "model": "Continental PremiumContact C"
+ },
+ "/coches/audi/q8/2019/mediciones-propias": {
+  "raw": "285/45 R21 113Y / 285/45 R21 113Y Hankook Ventus S1 evo3 SUV",
+  "size": "285/45 R21 113Y / 285/45 R21 113Y",
+  "model": "Hankook Ventus S1 evo3 SUV"
+ },
+ "/coches/mercedes/clase-e/2018/mediciones-propias": {
+  "raw": "245/35 R20 95Y / 275/30 R20 97Y Michelin Pilot Sport 3",
+  "size": "245/35 R20 95Y / 275/30 R20 97Y",
+  "model": "Michelin Pilot Sport 3"
+ },
+ "/coches/lexus/lc/2017/mediciones-propias": {
+  "raw": "245/40 R21 96Y / 275/35 R21 99Y Michelin Pilot Super Sport ZR",
+  "size": "245/40 R21 96Y / 275/35 R21 99Y",
+  "model": "Michelin Pilot Super Sport ZR"
+ },
+ "/coches/alpine/a110/2018/mediciones-propias": {
+  "raw": "215/40 R18 89Y XL / 245/40 R18 97Y XL Michelin Pilot Sport Cup 2",
+  "size": "215/40 R18 89Y XL / 245/40 R18 97Y XL",
+  "model": "Michelin Pilot Sport Cup 2"
+ },
+ "/coches/byd/seal/2024/mediciones-propias": {
+  "raw": "235/45 R19 V XL / 235/45 R19 V XL Continental EcoContact 6Q",
+  "size": "235/45 R19 V XL / 235/45 R19 V XL",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/mercedes/cla/2025/mediciones-propias": {
+  "raw": "225/40 R19 93W / 255/35 R19 99W HL Bridgestone Turanza 6 MO",
+  "size": "225/40 R19 93W / 255/35 R19 99W HL",
+  "model": "Bridgestone Turanza 6 MO"
+ },
+ "/coches/dacia/jogger/2022/mediciones-propias": {
+  "raw": "205/60 R16 92H / 205/60 R16 92H Continental EcoContact 6",
+  "size": "205/60 R16 92H / 205/60 R16 92H",
+  "model": "Continental EcoContact 6"
+ },
+ "/coches/peugeot/408/2023/mediciones-propias": {
+  "raw": "205/55 R19 97V / 205/55 R19 97V Michelin e-Primacy",
+  "size": "205/55 R19 97V / 205/55 R19 97V",
+  "model": "Michelin e-Primacy"
+ },
+ "/coches/mercedes/amg-gt/2019/mediciones-propias": {
+  "raw": "275/35 R21 103Y / 315/30 R21 105 Y Michelin PIlot Sport 4S",
+  "size": "275/35 R21 103Y / 315/30 R21 105 Y",
+  "model": "Michelin PIlot Sport 4S"
+ },
+ "/coches/audi/a5/2016/mediciones-propias": {
+  "raw": "255/35 R19 / 255/35 R19 Continental ContiSportContact 5P",
+  "size": "255/35 R19 / 255/35 R19",
+  "model": "Continental ContiSportContact 5P"
+ },
+ "/coches/byd/han/2023/mediciones-propias": {
+  "raw": "245/45 R19 102W / 245/45 R19 102W Michelin Pilot Sport 4",
+  "size": "245/45 R19 102W / 245/45 R19 102W",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/porsche/taycan/2020/mediciones-propias": {
+  "raw": "265/35 ZR21 101Y / 305/30 ZR21 104Y Pirelli PZero Elect NFO",
+  "size": "265/35 ZR21 101Y / 305/30 ZR21 104Y",
+  "model": "Pirelli PZero Elect NFO"
+ },
+ "/coches/porsche/panamera/2017/mediciones-propias": {
+  "raw": "275/40 R20 / 315/35 R20 Michelin Pilot Sport 4 NO",
+  "size": "275/40 R20 / 315/35 R20",
+  "model": "Michelin Pilot Sport 4 NO"
+ },
+ "/coches/audi/e-tron-gt/2021/mediciones-propias": {
+  "raw": "265/35 R21 101Y / 305/30 R21 104Y Goodyear Eagle F1 Asymmetric 5",
+  "size": "265/35 R21 101Y / 305/30 R21 104Y",
+  "model": "Goodyear Eagle F1 Asymmetric 5"
+ },
+ "/coches/mazda/6e/2025/mediciones-propias": {
+  "raw": "245/45 R19 102Y / 245/45 R19 102Y Michelin e.Primacy",
+  "size": "245/45 R19 102Y / 245/45 R19 102Y",
+  "model": "Michelin e.Primacy"
+ },
+ "/coches/hyundai/i10/2020/mediciones-propias": {
+  "raw": "195/45 R16 84V / 195/45 R16 84V Michelin Primacy 3",
+  "size": "195/45 R16 84V / 195/45 R16 84V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/hyundai/i10/2017/mediciones-propias": {
+  "raw": "175/65 R14 T XL / 175/65 R14 T XL Continental Conti Eco Contact",
+  "size": "175/65 R14 T XL / 175/65 R14 T XL",
+  "model": "Continental Conti Eco Contact"
+ },
+ "/coches/renault/5/2025/mediciones-propias": {
+  "raw": "195/55 R18 93H / 195/55 R18 93H Continental EcoContact 6Q",
+  "size": "195/55 R18 93H / 195/55 R18 93H",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/nissan/micra/2026/mediciones-propias": {
+  "raw": "195/55 R18 93V / 195/55 R18 93V Hankook iON evo",
+  "size": "195/55 R18 93V / 195/55 R18 93V",
+  "model": "Hankook iON evo"
+ },
+ "/coches/abarth/500/2023/mediciones-propias": {
+  "raw": "205/40 R18 86H / 205/40 R18 86H Bridgestone Potenza Sport Entilen",
+  "size": "205/40 R18 86H / 205/40 R18 86H",
+  "model": "Bridgestone Potenza Sport Entilen"
+ },
+ "/coches/mini/mini/2018/mediciones-propias": {
+  "raw": "205/45 R17 88W / 205/45 R17 88W Goodyear Eagle F1 Asymmetric 3 (espec.BMW)",
+  "size": "205/45 R17 88W / 205/45 R17 88W",
+  "model": "Goodyear Eagle F1 Asymmetric 3 (espec.BMW)"
+ },
+ "/coches/mini/mini/2024/mediciones-propias": {
+  "raw": "205/50 R17 93H / 205/50 R17 93H Hankook Ventus S1 EVO3 EV",
+  "size": "205/50 R17 93H / 205/50 R17 93H",
+  "model": "Hankook Ventus S1 EVO3 EV"
+ },
+ "/coches/jeep/avenger/2023/mediciones-propias": {
+  "raw": "215/55 R18 99V / 215/55 R18 99V Goodyear EfficientGrip Performance 2",
+  "size": "215/55 R18 99V / 215/55 R18 99V",
+  "model": "Goodyear EfficientGrip Performance 2"
+ },
+ "/coches/suzuki/vitara/2020/mediciones-propias": {
+  "raw": "215/55 R17 94V / 215/55 R17 94V Continental ContiEcoContact 5",
+  "size": "215/55 R17 94V / 215/55 R17 94V",
+  "model": "Continental ContiEcoContact 5"
+ },
+ "/coches/volkswagen/t-cross/2019/mediciones-propias": {
+  "raw": "205/60 R16 92H / 205/60 R16 92H Hankook Ventus Prime3 (K125)",
+  "size": "205/60 R16 92H / 205/60 R16 92H",
+  "model": "Hankook Ventus Prime3 (K125)"
+ },
+ "/coches/seat/arona/2021/mediciones-propias": {
+  "raw": "215/45 R18 89V / 215/45 R18 89V Pirelli Cinturato P7",
+  "size": "215/45 R18 89V / 215/45 R18 89V",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/renault/4/2025/mediciones-propias": {
+  "raw": "195/60 R18 96H / 195/60 R18 96H Goodyear Vector 4Seasons Gen-3",
+  "size": "195/60 R18 96H / 195/60 R18 96H",
+  "model": "Goodyear Vector 4Seasons Gen-3"
+ },
+ "/coches/nissan/juke/2014/mediciones-propias": {
+  "raw": "215/55 R17 / 215/55 R17 Michelin Primacy 3",
+  "size": "215/55 R17 / 215/55 R17",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/citroen/c3-aircross/2018/mediciones-propias": {
+  "raw": "215/50 R17 91H M+S / 215/50 R17 91H M+S Hankook Kinergy 4S",
+  "size": "215/50 R17 91H M+S / 215/50 R17 91H M+S",
+  "model": "Hankook Kinergy 4S"
+ },
+ "/coches/hyundai/bayon/2021/mediciones-propias": {
+  "raw": "195/55 R16 87H / 195/55 R16 87H Michelin Primacy 4",
+  "size": "195/55 R16 87H / 195/55 R16 87H",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/renault/captur/2017/mediciones-propias": {
+  "raw": "205/55 R17 91V / 205/55 R17 91V Goodyear EfficientGrip Performance",
+  "size": "205/55 R17 91V / 205/55 R17 91V",
+  "model": "Goodyear EfficientGrip Performance"
+ },
+ "/coches/smart/1/2023/mediciones-propias": {
+  "raw": "235/45 R19 99V XL / 235/45 R19 99V XL Continental EcoContact 6 Q",
+  "size": "235/45 R19 99V XL / 235/45 R19 99V XL",
+  "model": "Continental EcoContact 6 Q"
+ },
+ "/coches/mercedes/clase-e/2021/mediciones-propias": {
+  "raw": "245/40/19 98Y / 275/35/19 100 Y Pirelli PZero M0",
+  "size": "245/40/19 98Y / 275/35/19 100 Y",
+  "model": "Pirelli PZero M0"
+ },
+ "/coches/bmw/serie-8/2018/mediciones-propias": {
+  "raw": "245/35 R20 95Y / 275/30 R20 97Y Bridgestone Potenza S007",
+  "size": "245/35 R20 95Y / 275/30 R20 97Y",
+  "model": "Bridgestone Potenza S007"
+ },
+ "/coches/skoda/superb/2024/mediciones-propias": {
+  "raw": "235/40R19 96W / 235/40R19 96W Goodyear Eagle F1 Asymmetric 6",
+  "size": "235/40R19 96W / 235/40R19 96W",
+  "model": "Goodyear Eagle F1 Asymmetric 6"
+ },
+ "/coches/mercedes/amg-gt/2017/mediciones-propias": {
+  "raw": "265/35 ZR19 98Y / 305/30 ZR20 103Y Dunlop Sport Maxx Race",
+  "size": "265/35 ZR19 98Y / 305/30 ZR20 103Y",
+  "model": "Dunlop Sport Maxx Race"
+ },
+ "/coches/mercedes/eqs/2022/mediciones-propias": {
+  "raw": "265/40 R21 105H / 265/40 R21 105H Goodyear Eagle F1 Asymmetric 5 MO",
+  "size": "265/40 R21 105H / 265/40 R21 105H",
+  "model": "Goodyear Eagle F1 Asymmetric 5 MO"
+ },
+ "/coches/seat/mii/2020/mediciones-propias": {
+  "raw": "185/50 R16 81H / 185/50 R16 81H Continental EcoContact 5",
+  "size": "185/50 R16 81H / 185/50 R16 81H",
+  "model": "Continental EcoContact 5"
+ },
+ "/coches/renault/twingo/2015/mediciones-propias": {
+  "raw": "165/65 R15 / 185/60 R15 Dunlop Sport BluResponse",
+  "size": "165/65 R15 / 185/60 R15",
+  "model": "Dunlop Sport BluResponse"
+ },
+ "/coches/renault/twingo/2019/mediciones-propias": {
+  "raw": "205/45 R16 83H / 205/45 R16 83H Michelin Primacy 4",
+  "size": "205/45 R16 83H / 205/45 R16 83H",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/fiat/124-spider/2016/mediciones-propias": {
+  "raw": "205/45 R17 84W / 205/45 R17 84W Bridgestone Potenza S001",
+  "size": "205/45 R17 84W / 205/45 R17 84W",
+  "model": "Bridgestone Potenza S001"
+ },
+ "/coches/renault/scenic/2017/mediciones-propias": {
+  "raw": "195/55 R20 / 195/55 R20 Continental EcoContact",
+  "size": "195/55 R20 / 195/55 R20",
+  "model": "Continental EcoContact"
+ },
+ "/coches/honda/jazz/2018/mediciones-propias": {
+  "raw": "185/55 R16 83H / 185/55 R16 83H Dunlop SP Sport 2030",
+  "size": "185/55 R16 83H / 185/55 R16 83H",
+  "model": "Dunlop SP Sport 2030"
+ },
+ "/coches/honda/prelude/2026/mediciones-propias": {
+  "raw": "235/40 R19 96W XL / 235/40 R19 96W XL Continental ContiPremiumContact 6",
+  "size": "235/40 R19 96W XL / 235/40 R19 96W XL",
+  "model": "Continental ContiPremiumContact 6"
+ },
+ "/coches/audi/tt/2019/mediciones-propias": {
+  "raw": "245/35 R19 93Y / 245/35 R19 93Y Bridgestone Potenza S001 XL A0",
+  "size": "245/35 R19 93Y / 245/35 R19 93Y",
+  "model": "Bridgestone Potenza S001 XL A0"
+ },
+ "/coches/bmw/i3/2018/mediciones-propias": {
+  "raw": "175/55 R20 89T XL / 195/50 R20 93T XL Bridgestone Ecopia EP 500",
+  "size": "175/55 R20 89T XL / 195/50 R20 93T XL",
+  "model": "Bridgestone Ecopia EP 500"
+ },
+ "/coches/tesla/model-s/2021/mediciones-propias": {
+  "raw": "265/30 R21 101Y XL / 295/30 R21 102Y XL Michelin Pilot Sport 4S",
+  "size": "265/30 R21 101Y XL / 295/30 R21 102Y XL",
+  "model": "Michelin Pilot Sport 4S"
+ },
+ "/coches/mazda/cx-5/2026/mediciones-propias": {
+  "raw": "225/55 R19 99V / 225/55 R19 99V Bridgestone Alenza 001RTF",
+  "size": "225/55 R19 99V / 225/55 R19 99V",
+  "model": "Bridgestone Alenza 001RTF"
+ },
+ "/coches/tesla/model-y/2020/mediciones-propias": {
+  "raw": "255/40 R20 XL 101W / 255/40 R20 XL 101W Michelin Pilot EV",
+  "size": "255/40 R20 XL 101W / 255/40 R20 XL 101W",
+  "model": "Michelin Pilot EV"
+ },
+ "/coches/bmw/xm/2023/mediciones-propias": {
+  "raw": "HL 275/35 R23 108Y / HL 315/30 R23 111Y Pirelli PZero",
+  "size": "HL 275/35 R23 108Y / HL 315/30 R23 111Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/byd/seal-6/2024/mediciones-propias": {
+  "raw": "225/50 R18 95V / 225/50 R18 95V Continental EcoContact 6",
+  "size": "225/50 R18 95V / 225/50 R18 95V",
+  "model": "Continental EcoContact 6"
+ },
+ "/coches/citroen/spacetourer/2016/mediciones-propias": {
+  "raw": "225/55 R17 101 W / 225/55 R17 101 W Michelin Primacy 4",
+  "size": "225/55 R17 101 W / 225/55 R17 101 W",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/dacia/spring/2021/mediciones-propias": {
+  "raw": "165/70 R14 81H / 165/70 R14 81H Linglong GREEN-Maxx HP 050",
+  "size": "165/70 R14 81H / 165/70 R14 81H",
+  "model": "Linglong GREEN-Maxx HP 050"
+ },
+ "/coches/fiat/500/2021/mediciones-propias": {
+  "raw": "205/45 R17 88H / 205/45 R17 88H Continental ContiEcoContact6",
+  "size": "205/45 R17 88H / 205/45 R17 88H",
+  "model": "Continental ContiEcoContact6"
+ },
+ "/coches/fiat/500/2020/mediciones-propias": {
+  "raw": "205/45 R17 88H / 205/45 R17 88H Continental ContiEcoContact6",
+  "size": "205/45 R17 88H / 205/45 R17 88H",
+  "model": "Continental ContiEcoContact6"
+ },
+ "/coches/ford/mustang/2024/mediciones-propias": {
+  "raw": "255/40 R19 96Y / 275/40 R19 101Y Pirelli PZero",
+  "size": "255/40 R19 96Y / 275/40 R19 101Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/ford/tourneo-connect/2022/mediciones-propias": {
+  "raw": "215/55 R17 98H XL / 215/55 R17 98H XL Giti GitiSynergy H2",
+  "size": "215/55 R17 98H XL / 215/55 R17 98H XL",
+  "model": "Giti GitiSynergy H2"
+ },
+ "/coches/hyundai/inster/2025/mediciones-propias": {
+  "raw": "205/45 R17 88V / 205/45 R17 88V Kumho Ecsta HS52 EV",
+  "size": "205/45 R17 88V / 205/45 R17 88V",
+  "model": "Kumho Ecsta HS52 EV"
+ },
+ "/coches/honda/hr-v/2021/mediciones-propias": {
+  "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 4",
+  "size": "225/50 R18 95V / 225/50 R18 95V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/lexus/lbx/2025/mediciones-propias": {
+  "raw": "225/55 R18 98H / 225/55 R18 98H Yokohama Advan V61",
+  "size": "225/55 R18 98H / 225/55 R18 98H",
+  "model": "Yokohama Advan V61"
+ },
+ "/coches/nissan/x-trail/2022/mediciones-propias": {
+  "raw": "255/45 R20 105 V / 255/45 R20 105 V Michelin CrossClimate 2 SUV",
+  "size": "255/45 R20 105 V / 255/45 R20 105 V",
+  "model": "Michelin CrossClimate 2 SUV"
+ },
+ "/coches/porsche/911/2025/mediciones-propias": {
+  "raw": "255/35 R20 97Y / 325/30 R21 108Y Pirelli PZero R NA2",
+  "size": "255/35 R20 97Y / 325/30 R21 108Y",
+  "model": "Pirelli PZero R NA2"
+ },
+ "/coches/porsche/cayenne/2024/mediciones-propias": {
+  "raw": "285/40 ZR22 110Y / 315/35 ZR22 111Y Pirelli PZero NC0",
+  "size": "285/40 ZR22 110Y / 315/35 ZR22 111Y",
+  "model": "Pirelli PZero NC0"
+ },
+ "/coches/porsche/taycan/2021/mediciones-propias": {
+  "raw": "265/35 ZR21 101Y / 305/30 ZR21 104Y Goodyear Eagle F1 Asymmetric 3 XL NF0",
+  "size": "265/35 ZR21 101Y / 305/30 ZR21 104Y",
+  "model": "Goodyear Eagle F1 Asymmetric 3 XL NF0"
+ },
+ "/coches/renault/5/2024/mediciones-propias": {
+  "raw": "195/55 R18 93H / 195/55 R18 93H Continental EcoContact 6Q",
+  "size": "195/55 R18 93H / 195/55 R18 93H",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/renault/espace/2024/mediciones-propias": {
+  "raw": "235/40 R20 100V / 235/40 R20 100V Michelin Primacy 4 S1",
+  "size": "235/40 R20 100V / 235/40 R20 100V",
+  "model": "Michelin Primacy 4 S1"
+ },
+ "/coches/skoda/fabia/2021/mediciones-propias": {
+  "raw": "185/65 R15 88H / 185/65 R15 88H Continental ContiEcoContact 6",
+  "size": "185/65 R15 88H / 185/65 R15 88H",
+  "model": "Continental ContiEcoContact 6"
+ },
+ "/coches/skoda/fabia/2018/mediciones-propias": {
+  "raw": "215/45 R16 86H / 215/45 R16 86H Kumho Ecsta HS51",
+  "size": "215/45 R16 86H / 215/45 R16 86H",
+  "model": "Kumho Ecsta HS51"
+ },
+ "/coches/subaru/solterra/2022/mediciones-propias": {
+  "raw": "235/60 R18 103H / 235/60 R18 103H Yokohama Advan V61",
+  "size": "235/60 R18 103H / 235/60 R18 103H",
+  "model": "Yokohama Advan V61"
+ },
+ "/coches/toyota/aygo-x/2022/mediciones-propias": {
+  "raw": "175/65R17 87H / 175/65R17 87H Michelin e-Primacy",
+  "size": "175/65R17 87H / 175/65R17 87H",
+  "model": "Michelin e-Primacy"
+ },
+ "/coches/toyota/hilux/2016/mediciones-propias": {
+  "raw": "265/60 R18 110 H / 265/60 R18 110 H Bridgestone Dueler H/T",
+  "size": "265/60 R18 110 H / 265/60 R18 110 H",
+  "model": "Bridgestone Dueler H/T"
+ },
+ "/coches/volkswagen/id-buzz/2022/mediciones-propias": {
+  "raw": "235/50 R20 104T XL / 265/45 R20 108T XL Continental EcoContact 6 Q",
+  "size": "235/50 R20 104T XL / 265/45 R20 108T XL",
+  "model": "Continental EcoContact 6 Q"
+ },
+ "/coches/volkswagen/t7/2022/mediciones-propias": {
+  "raw": "235/50R18 101H / 235/50R18 101H Bridgestone Turanza T005",
+  "size": "235/50R18 101H / 235/50R18 101H",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/zeekr/x/2024/mediciones-propias": {
+  "raw": "235/50 R19 103V XL / 235/50 R19 103V XL Continental EcoContact 6Q",
+  "size": "235/50 R19 103V XL / 235/50 R19 103V XL",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/mercedes/clase-x/2018/mediciones-propias": {
+  "raw": "255/60R18 V XL / 255/60R18 V XL Continental ContiPremiumContact 6",
+  "size": "255/60R18 V XL / 255/60R18 V XL",
+  "model": "Continental ContiPremiumContact 6"
+ },
+ "/coches/leapmotor/t03/2024/mediciones-propias": {
+  "raw": "165/65 R15 81H / 165/65 R15 81H Westlake RP18e",
+  "size": "165/65 R15 81H / 165/65 R15 81H",
+  "model": "Westlake RP18e"
+ },
+ "/coches/mitsubishi/l200/2020/mediciones-propias": {
+  "raw": "265/60 R18 110H / 265/60 R18 110H Dunlop Grandtrek AT20",
+  "size": "265/60 R18 110H / 265/60 R18 110H",
+  "model": "Dunlop Grandtrek AT20"
+ },
+ "/coches/audi/a6/2018/estandar/estandar/a6-50-tdi-quattro/mediciones-propias": {
+  "raw": "255/40 R20 101Y PNCS / 255/40 R20 101Y PNCS Pirelli PZero",
+  "size": "255/40 R20 101Y PNCS / 255/40 R20 101Y PNCS",
+  "model": "Pirelli PZero"
+ },
+ "/coches/seat/leon/2020/sportstourer/estandar/leon-sportstourer-15-tsi-110-kw-150-cv-startstop-xcellence/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Potenza S005 GTI",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Bridgestone Potenza S005 GTI"
+ },
+ "/coches/bmw/serie-1/2020/5-puertas/estandar/118i/mediciones-propias": {
+  "raw": "225/40 R18 88Y / 225/40 R18 88Y Bridgestone Turanza T005",
+  "size": "225/40 R18 88Y / 225/40 R18 88Y",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/volkswagen/polo/2018/5-puertas/gti/polo-gti-20-tsi-147-kw-200-cv-dsg-6-vel/mediciones-propias": {
+  "raw": "215/45 R17 91W / 215/45 R17 91W Del: Goodyear Efficient Grip Performance / Tras: Michelin Primacy 3 XL",
+  "size": "215/45 R17 91W / 215/45 R17 91W",
+  "model": "Del: Goodyear Efficient Grip Performance / Tras: Michelin Primacy 3 XL"
+ },
+ "/coches/mercedes/clase-c/2018/coupe/amg/amg-c-63-s-coupe/mediciones-propias": {
+  "raw": "255/35 ZR19 96Y / 285/30 ZR19 98Y Michelin Pilot Sport Cup2 (del) / Pilot Super Sport (tras)",
+  "size": "255/35 ZR19 96Y / 285/30 ZR19 98Y",
+  "model": "Michelin Pilot Sport Cup2 (del) / Pilot Super Sport (tras)"
+ },
+ "/coches/porsche/911/2016/coupe/turbo-s/911-turbo-s-coupe/mediciones-propias": {
+  "raw": "245/35 R20 91Y / 305/30 R20 103Y Pirelli PZero",
+  "size": "245/35 R20 91Y / 305/30 R20 103Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/toyota/rav4/2019/estandar/luxury/rav4-hybrid-4x2-luxury/mediciones-propias": {
+  "raw": "225/60 R18 100H / 225/60 R18 100H Dunlop Grandtrek PT30",
+  "size": "225/60 R18 100H / 225/60 R18 100H",
+  "model": "Dunlop Grandtrek PT30"
+ },
+ "/coches/audi/a3/2020/sportback/rs-3/rs-3-sportback/mediciones-propias": {
+  "raw": "265/30 R19 93Y XL / 245/35 R19 93Y XL Pirelli PZero A0",
+  "size": "265/30 R19 93Y XL / 245/35 R19 93Y XL",
+  "model": "Pirelli PZero A0"
+ },
+ "/coches/audi/a3/2020/sportback/tfsie/a3-sportback-40-tfsie/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Pirelli Cinturato P7 A0",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Pirelli Cinturato P7 A0"
+ },
+ "/coches/mercedes/clase-a/2018/5-puertas/amg/amg-a-45-s/mediciones-propias": {
+  "raw": "245/35 ZR19 93Y MO1 / 245/35 ZR19 93Y MO1 Michelin Pilot Sport 4S",
+  "size": "245/35 ZR19 93Y MO1 / 245/35 ZR19 93Y MO1",
+  "model": "Michelin Pilot Sport 4S"
+ },
+ "/coches/mercedes/clase-a/2018/5-puertas/estandar/a-180-d-7g-dct/mediciones-propias": {
+  "raw": "225/45 R18 91W / 225/45 R18 91W Hankook Ventus S1 evo2 MO",
+  "size": "225/45 R18 91W / 225/45 R18 91W",
+  "model": "Hankook Ventus S1 evo2 MO"
+ },
+ "/coches/peugeot/208/2020/5-puertas/gt-line/208-gt-line-puretech-130-ss-eat8/mediciones-propias": {
+  "raw": "205/45 R17 88V / 205/45 R17 88V Michelin Pilot Sport 4",
+  "size": "205/45 R17 88V / 205/45 R17 88V",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/opel/astra/2022/sports-tourer/electric/astra-sports-tourer-electric-gs-115-kw-156-cv-54-kwh/mediciones-propias": {
+  "raw": "215/45 R19 93W / 215/45 R19 93W Michelin e-Primacy",
+  "size": "215/45 R19 93W / 215/45 R19 93W",
+  "model": "Michelin e-Primacy"
+ },
+ "/coches/audi/a3/2024/sportback/estandar/a3-sportback-s-line-35-tfsi-s-tronic/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Goodyear Eagle F1 Asymmetric 6",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Goodyear Eagle F1 Asymmetric 6"
+ },
+ "/coches/peugeot/308/2022/5-puertas/phev/308-5p-gt-pack-hybrid-225-eeat8/mediciones-propias": {
+  "raw": "225/40 R18 92Y / 225/40 R18 92Y Michelin Primacy 4 S1",
+  "size": "225/40 R18 92Y / 225/40 R18 92Y",
+  "model": "Michelin Primacy 4 S1"
+ },
+ "/coches/toyota/corolla/2019/touring-sports/advance/corolla-hybrid-touring-sports-180h-advance/mediciones-propias": {
+  "raw": "225/40 R18 92W / 225/40 R18 92W Falken Ziex ZE914 B Ecorun",
+  "size": "225/40 R18 92W / 225/40 R18 92W",
+  "model": "Falken Ziex ZE914 B Ecorun"
+ },
+ "/coches/honda/civic/2017/5-puertas/type-r/civic-type-r-20-vtec-turbo/mediciones-propias": {
+  "raw": "245/30 ZR 20 90Y / 245/30 ZR 20 90Y Continental ContiSportContact6",
+  "size": "245/30 ZR 20 90Y / 245/30 ZR 20 90Y",
+  "model": "Continental ContiSportContact6"
+ },
+ "/coches/honda/civic/2017/sedan/executive/civic-sedan-15-turbo-vtec-executive/mediciones-propias": {
+  "raw": "215/50 R17 91V / 215/50 R17 91V Bridgestone Turanza ER33",
+  "size": "215/50 R17 91V / 215/50 R17 91V",
+  "model": "Bridgestone Turanza ER33"
+ },
+ "/coches/ford/focus/2018/berlina/st/focus-berlina-st3-23-ecoboost-206-kw-280-cv/mediciones-propias": {
+  "raw": "235/35 R19 91Y XL / 235/35 R19 91Y XL Michelin Pilot Sport 4S",
+  "size": "235/35 R19 91Y XL / 235/35 R19 91Y XL",
+  "model": "Michelin Pilot Sport 4S"
+ },
+ "/coches/volkswagen/golf/2020/5-puertas/style/golf-style-15-tsi-110-kw-150-cv-dsg-7-vel/mediciones-propias": {
+  "raw": "225/45 R17 91W / 225/45 R17 91W Bridgestone Turanza T005",
+  "size": "225/45 R17 91W / 225/45 R17 91W",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/volkswagen/golf/2017/alltrack/estandar/golf-alltrack-20-tdi-135-kw-184-cv-bmt-dsg-6-vel/mediciones-propias": {
+  "raw": "225/45 R18 95W / 225/45 R18 95W Good Year EfficientGrip Performance",
+  "size": "225/45 R18 95W / 225/45 R18 95W",
+  "model": "Good Year EfficientGrip Performance"
+ },
+ "/coches/volkswagen/golf/2017/5-puertas/gti/golf-2017-5p-gti/mediciones-propias": {
+  "raw": "225/35 R19 88Y / 225/35 R19 88Y Pirelli PZero",
+  "size": "225/35 R19 88Y / 225/35 R19 88Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/nissan/leaf/2018/estandar/tekna/leaf-62-kwh-e-tekna/mediciones-propias": {
+  "raw": "215/50 R17 91V / 215/50 R17 91V Dunlop Enasave EC 300",
+  "size": "215/50 R17 91V / 215/50 R17 91V",
+  "model": "Dunlop Enasave EC 300"
+ },
+ "/coches/peugeot/508/2019/sw/gt/508-sw-gt-bluehdi-180-ss-eat82/mediciones-propias": {
+  "raw": "235/40 R19 96Y / 235/40 R19 96Y Michelin Pilot Sport4",
+  "size": "235/40 R19 96Y / 235/40 R19 96Y",
+  "model": "Michelin Pilot Sport4"
+ },
+ "/coches/seat/leon/2017/st/xcellence/leon-st-14-tsi-act-150-cv-startstop-dsg-7-vel/mediciones-propias": {
+  "raw": "225/45 R17 91W / 225/45 R17 91W Dunlop SP SportMaxx RT",
+  "size": "225/45 R17 91W / 225/45 R17 91W",
+  "model": "Dunlop SP SportMaxx RT"
+ },
+ "/coches/bmw/serie-3/2019/berlina/estandar/320d-xdrive-berlina-aut/mediciones-propias": {
+  "raw": "225/45 R18 95Y / 225/45 R18 95Y Michelin Pilot Sport 4",
+  "size": "225/45 R18 95Y / 225/45 R18 95Y",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/kia/cee-d/2019/tourer/tech/ceed-tourer-10-t-gdi-tech-88-kw-120-cv/mediciones-propias": {
+  "raw": "225/45 R17 91W / 225/45 R17 91W Michelin Primacy 3",
+  "size": "225/45 R17 91W / 225/45 R17 91W",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/bmw/serie-5/2017/touring/estandar/530d-touring/mediciones-propias": {
+  "raw": "245/40 R19 98Y / 275/35 R19 100Y Michelin Primacy 3",
+  "size": "245/40 R19 98Y / 275/35 R19 100Y",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/bmw/i5/2024/touring/estandar/i5-m60-xdrive-touring/mediciones-propias": {
+  "raw": "255/35 R21 101Y HL / 285/30 R21 103Y HL Continental EcoContact 6Q",
+  "size": "255/35 R21 101Y HL / 285/30 R21 103Y HL",
+  "model": "Continental EcoContact 6Q"
+ },
+ "/coches/renault/clio/2019/5-puertas/zen/clio-zen-blue-dci-63-kw-85-cv/mediciones-propias": {
+  "raw": "205/45 R17 88H XL / 205/45 R17 88H XL Continental EcoContact 6",
+  "size": "205/45 R17 88H XL / 205/45 R17 88H XL",
+  "model": "Continental EcoContact 6"
+ },
+ "/coches/mini/mini/2015/5-puertas/cooper-s/5-puertas-cooper-s/mediciones-propias": {
+  "raw": "205/45 R17 88Y / 205/45 R17 88Y Pirelli PZero",
+  "size": "205/45 R17 88Y / 205/45 R17 88Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/opel/corsa/2020/5-puertas/elegance/corsa-12-turbo-74-kw-100-cv-elegance/mediciones-propias": {
+  "raw": "205/45 R17 88H / 205/45 R17 88H Michelin Primacy 4",
+  "size": "205/45 R17 88H / 205/45 R17 88H",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/nissan/micra/2017/5-puertas/tekna/micra-ig-t-90-cv-ss-tekna/mediciones-propias": {
+  "raw": "205/45 R17 84V / 205/45 R17 84V Bridgestone Turanza T005",
+  "size": "205/45 R17 84V / 205/45 R17 84V",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/toyota/yaris/2017/5-puertas/gr-sport/yaris-5p-100h-gr-sport/mediciones-propias": {
+  "raw": "205/45 R17 84W / 205/45 R17 84W Bridgestone Potenza RE050A",
+  "size": "205/45 R17 84W / 205/45 R17 84W",
+  "model": "Bridgestone Potenza RE050A"
+ },
+ "/coches/ford/fiesta/2017/5-puertas/st/fiesta-5p-st/mediciones-propias": {
+  "raw": "205/40 ZR18 86Y / 205/40 ZR18 86Y Michelin Pilot Super Sport",
+  "size": "205/40 ZR18 86Y / 205/40 ZR18 86Y",
+  "model": "Michelin Pilot Super Sport"
+ },
+ "/coches/ford/fiesta/2017/active/plus/fiesta-active-15-tdci-88-kw-120-cv-ss/mediciones-propias": {
+  "raw": "205/45 R17 88V / 205/45 R17 88V Continental ContiSportContact 3",
+  "size": "205/45 R17 88V / 205/45 R17 88V",
+  "model": "Continental ContiSportContact 3"
+ },
+ "/coches/ford/fiesta/2017/5-puertas/titanium/fiesta-5p-titanium-10-ecoboost-92-kw-125-cv-ss/mediciones-propias": {
+  "raw": "205/45 R17 88W / 205/45 R17 88W Michelin Pilot Sport 4",
+  "size": "205/45 R17 88W / 205/45 R17 88W",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/toyota/c-hr/2024/estandar/phev/c-hr-220ph-advance/mediciones-propias": {
+  "raw": "225/55 R18 98V / 225/55 R18 98V Falken Ziex ZE310 Ecorun",
+  "size": "225/55 R18 98V / 225/55 R18 98V",
+  "model": "Falken Ziex ZE310 Ecorun"
+ },
+ "/coches/seat/ateca/2016/estandar/xcellence/ateca-20-tdi-190-cv-4drive-startstop-xcellence-dsg-7-vel/mediciones-propias": {
+  "raw": "225/45 R19 92W / 225/45 R19 92W Bridgestone Dueler H/P Sport",
+  "size": "225/45 R19 92W / 225/45 R19 92W",
+  "model": "Bridgestone Dueler H/P Sport"
+ },
+ "/coches/mazda/cx-30/2020/estandar/zenith/cx-30-zenith-20-skyactiv-g-90-kw-122-cv/mediciones-propias": {
+  "raw": "215/55 R18 95H / 215/55 R18 95H Bridgestone Turanza T005A",
+  "size": "215/55 R18 95H / 215/55 R18 95H",
+  "model": "Bridgestone Turanza T005A"
+ },
+ "/coches/renault/arkana/2021/estandar/estandar/arkana-rs-line-tce-140-edc-micro-hibrido/mediciones-propias": {
+  "raw": "215/55 R18 95H / 215/55 R18 95H Kumho Ecsta HS51",
+  "size": "215/55 R18 95H / 215/55 R18 95H",
+  "model": "Kumho Ecsta HS51"
+ },
+ "/coches/kia/niro/2022/estandar/hibrido/niro-16-hev-emotion/mediciones-propias": {
+  "raw": "225/45 R18 95V XL / 225/45 R18 95V XL Continental PremiumContact 6",
+  "size": "225/45 R18 95V XL / 225/45 R18 95V XL",
+  "model": "Continental PremiumContact 6"
+ },
+ "/coches/byd/atto-2/2025/estandar/phev/atto-2-dm-i-boost/mediciones-propias": {
+  "raw": "215/60 R17 98V / 215/60 R17 98V Hankook iON GT SUV",
+  "size": "215/60 R17 98V / 215/60 R17 98V",
+  "model": "Hankook iON GT SUV"
+ },
+ "/coches/mercedes/clase-glc/2023/estandar/estandar/glc-220-d-4matic/mediciones-propias": {
+  "raw": "255/45 R20 105W XL / 285/40 R20 108W XL Continental EcoContact 6 MO",
+  "size": "255/45 R20 105W XL / 285/40 R20 108W XL",
+  "model": "Continental EcoContact 6 MO"
+ },
+ "/coches/cupra/formentor/2021/estandar/estandar/formentor/mediciones-propias": {
+  "raw": "245/40/ R19 98 Y / 245/40/ R19 98 Y Michelin Pilot Sport 4",
+  "size": "245/40/ R19 98 Y / 245/40/ R19 98 Y",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/mercedes/clase-glc/2019/estandar/estandar/glc-220-d-4matic/mediciones-propias": {
+  "raw": "255/45 R20 101W / 255/45 R20 101W Pirelli Scorpion Verde",
+  "size": "255/45 R20 101W / 255/45 R20 101W",
+  "model": "Pirelli Scorpion Verde"
+ },
+ "/coches/honda/cr-v/2019/estandar/lifestyle/cr-v-15-vtec-turbo-127-kw-173-cv-4x4-lifestyle/mediciones-propias": {
+  "raw": "235/60 R18 103H / 235/60 R18 103H Bridgestone Dueler H/L 33",
+  "size": "235/60 R18 103H / 235/60 R18 103H",
+  "model": "Bridgestone Dueler H/L 33"
+ },
+ "/coches/ssangyong/korando/2019/estandar/limited/korando-g15t-4x2-limited/mediciones-propias": {
+  "raw": "235/55 R18 100H / 235/55 R18 100H Hankook Ventus Prime 3",
+  "size": "235/55 R18 100H / 235/55 R18 100H",
+  "model": "Hankook Ventus Prime 3"
+ },
+ "/coches/ford/kuga/2020/estandar/phev/kuga-st-line-x-25-duratec-phev/mediciones-propias": {
+  "raw": "225/60 R18 100V / 225/60 R18 100V Bridgestone Weather Control A005",
+  "size": "225/60 R18 100V / 225/60 R18 100V",
+  "model": "Bridgestone Weather Control A005"
+ },
+ "/coches/audi/q5/2021/sportback/estandar/q5-sportback-s-line-45-tfsi-quattro-ultra-s-tronic/mediciones-propias": {
+  "raw": "255/45 R20 101W / 255/45 R20 101W Pirelli Scorpion Verde",
+  "size": "255/45 R20 101W / 255/45 R20 101W",
+  "model": "Pirelli Scorpion Verde"
+ },
+ "/coches/hyundai/tucson/2021/estandar/phev/tucson-phev-16-tgdi-195-kw-265-cv-6at-4x4-style/mediciones-propias": {
+  "raw": "235/50 R19 103V / 235/50 R19 103V Michelin Primacy 4",
+  "size": "235/50 R19 103V / 235/50 R19 103V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/kia/niro/2016/estandar/emotion/niro-16-hev-emotion/mediciones-propias": {
+  "raw": "225/45 R18 91W / 225/45 R18 91W Michelin Pilot Sport 4",
+  "size": "225/45 R18 91W / 225/45 R18 91W",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/mercedes/glc-coupe/2017/estandar/estandar/glc-250-d-4matic-coupe/mediciones-propias": {
+  "raw": "235/50R19 101Y / 255/50R19 103Y Hankook Ventus S1 EVO SUV MO",
+  "size": "235/50R19 101Y / 255/50R19 103Y",
+  "model": "Hankook Ventus S1 EVO SUV MO"
+ },
+ "/coches/skoda/kodiaq/2017/estandar/style/kodiaq-4x4-14-tsi-150-cv-act-style-7-plazas/mediciones-propias": {
+  "raw": "235/50 R19 99V / 235/50 R19 99V Hankook Ventus S1 EVO2 SUV",
+  "size": "235/50 R19 99V / 235/50 R19 99V",
+  "model": "Hankook Ventus S1 EVO2 SUV"
+ },
+ "/coches/peugeot/3008/2017/estandar/gt-line/3008-gt-line-16-bluehdi-120-ss/mediciones-propias": {
+  "raw": "225/55 R18 98V / 225/55 R18 98V Michelin Primacy 3",
+  "size": "225/55 R18 98V / 225/55 R18 98V",
+  "model": "Michelin Primacy 3"
+ },
+ "/coches/kia/sportage/2018/estandar/mild-hybrid/sportage-20-mild-hybrid-136-kw-185-cv-4x4/mediciones-propias": {
+  "raw": "245/45 R19 98W / 245/45 R19 98W Continental ContiSportContact 5",
+  "size": "245/45 R19 98W / 245/45 R19 98W",
+  "model": "Continental ContiSportContact 5"
+ },
+ "/coches/peugeot/2008/2020/estandar/gt-line/2008-gt-line-puretech-130-ss/mediciones-propias": {
+  "raw": "215/55 R18 99V / 215/55 R18 99V Michelin Primacy 4",
+  "size": "215/55 R18 99V / 215/55 R18 99V",
+  "model": "Michelin Primacy 4"
+ },
+ "/coches/volvo/xc40/2018/estandar/inscription/xc40-inscription-t5-awd/mediciones-propias": {
+  "raw": "235/50 R19 99V / 235/50 R19 99V Continental ContiPremiumContact 6",
+  "size": "235/50 R19 99V / 235/50 R19 99V",
+  "model": "Continental ContiPremiumContact 6"
+ },
+ "/coches/bmw/x1/2015/estandar/estandar/x1-sdrive18i-aut2/mediciones-propias": {
+  "raw": "225/50 R18 95W / 225/50 R18 95W Pirelli Cinturato P7",
+  "size": "225/50 R18 95W / 225/50 R18 95W",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/hyundai/ioniq/2016/estandar/style/ioniq-hibrido-style/mediciones-propias": {
+  "raw": "225/45 R17 / 225/45 R17 Michelin Pilot Primacy 3",
+  "size": "225/45 R17 / 225/45 R17",
+  "model": "Michelin Pilot Primacy 3"
+ },
+ "/coches/fiat/tipo/2016/station-wagon/lounge/tipo-sw-14-glp-120-cv-lounge/mediciones-propias": {
+  "raw": "225/45 R17 94V XL / 225/45 R17 94V XL Continental ContiEcoContact 5",
+  "size": "225/45 R17 94V XL / 225/45 R17 94V XL",
+  "model": "Continental ContiEcoContact 5"
+ },
+ "/coches/fiat/tipo/2016/sedan/lounge/tipo-16-multijet-120-cv-lounge/mediciones-propias": {
+  "raw": "225/45 R17 91V / 225/45 R17 91V Pirelli Cinturato P7",
+  "size": "225/45 R17 91V / 225/45 R17 91V",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/skoda/octavia/2020/combi/rs/octavia-combi-rs/mediciones-propias": {
+  "raw": "225/45R18 91Y / 225/45R18 91Y Bridgestone Turanza T005",
+  "size": "225/45R18 91Y / 225/45R18 91Y",
+  "model": "Bridgestone Turanza T005"
+ },
+ "/coches/audi/a4/2016/avant/rs-4/rs-4-avant-29-tfsi-331-kw-450-cv-quattro-tiptronic-8-vel/mediciones-propias": {
+  "raw": "275/30 R20 97Y / 275/30 R20 97Y Continental ContiSportContact 6",
+  "size": "275/30 R20 97Y / 275/30 R20 97Y",
+  "model": "Continental ContiSportContact 6"
+ },
+ "/coches/alfa-romeo/giulia/2016/estandar/super/giulia-22-diesel-180-cv-super/mediciones-propias": {
+  "raw": "225/45 R18 91W / 255/40 R18 95W Pirelli Cinturato P7",
+  "size": "225/45 R18 91W / 255/40 R18 95W",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/peugeot/508/2015/rxh/estandar/508-rxh-20-bluehdi-180-cv-aut/mediciones-propias": {
+  "raw": "245/45 R18 / 245/45 R18 Michelin Pilot Sport 4",
+  "size": "245/45 R18 / 245/45 R18",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/volkswagen/passat/2019/variant/r-line/passat-variant-r-line-20-tsi-140-kw-190-cv-dsg-7-vel/mediciones-propias": {
+  "raw": "235/40 R19 96W / 235/40 R19 96W Pirelli Cinturato P7",
+  "size": "235/40 R19 96W / 235/40 R19 96W",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/bmw/serie-3/2022/touring/estandar/m340d-xdrive-touring/mediciones-propias": {
+  "raw": "225/40 R19 93Y XL / 255/35 R19 96Y XL Michelin Pilot Sport 4S",
+  "size": "225/40 R19 93Y XL / 255/35 R19 96Y XL",
+  "model": "Michelin Pilot Sport 4S"
+ },
+ "/coches/opel/insignia/2017/sports-tourer/exclusive/insignia-sports-tourer-exclusive-20-cdti-start-stop-turbo-d-125-kw-170-cv-at8/mediciones-propias": {
+  "raw": "245/45 R18 96W / 245/45 R18 96W Hankook Ventus S1 Evo2",
+  "size": "245/45 R18 96W / 245/45 R18 96W",
+  "model": "Hankook Ventus S1 Evo2"
+ },
+ "/coches/bmw/serie-5/2017/berlina/m5/m5/mediciones-propias": {
+  "raw": "275/35 R20 102Y / 285/35 R20 104Y Pirelli PZero",
+  "size": "275/35 R20 102Y / 285/35 R20 104Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mercedes/clase-e/2016/estate/estandar/e-220-d-estate/mediciones-propias": {
+  "raw": "245/40 R19 98Y / 275/35 R19 100Y Good Year Eagle F1 Asymmetric 3 RSC MOExtended (RunOnFlat)",
+  "size": "245/40 R19 98Y / 275/35 R19 100Y",
+  "model": "Good Year Eagle F1 Asymmetric 3 RSC MOExtended (RunOnFlat)"
+ },
+ "/coches/mercedes/clase-e/2016/berlina/estandar/e-220-d/mediciones-propias": {
+  "raw": "245/40 R19 98Y / 275/35 R19 100Y GoodYear Eagle F1 Asymmetric 3",
+  "size": "245/40 R19 98Y / 275/35 R19 100Y",
+  "model": "GoodYear Eagle F1 Asymmetric 3"
+ },
+ "/coches/mercedes/clase-e/2017/coupe/estandar/e-220-d-coupe/mediciones-propias": {
+  "raw": "245/35 R20 95Y / 275/30 R20 97Y Pirelli PZero",
+  "size": "245/35 R20 95Y / 275/30 R20 97Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/suzuki/swift/2017/5-puertas/sport/swift-sport-14-boosterjet/mediciones-propias": {
+  "raw": "195/45 R17 81W / 195/45 R17 81W Continental ContiSportContact 5",
+  "size": "195/45 R17 81W / 195/45 R17 81W",
+  "model": "Continental ContiSportContact 5"
+ },
+ "/coches/audi/q2/2016/estandar/sq2/sq2-tfsi-quattro/mediciones-propias": {
+  "raw": "235/40 R19 96Y / 235/40 R19 96Y Hankook Ventus S1 evo2",
+  "size": "235/40 R19 96Y / 235/40 R19 96Y",
+  "model": "Hankook Ventus S1 evo2"
+ },
+ "/coches/peugeot/2008/2016/estandar/gt-line/2008-gt-line-12-puretech-130-ss/mediciones-propias": {
+  "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear Vector 4Seasons M+S",
+  "size": "205/50 R17 89V / 205/50 R17 89V",
+  "model": "GoodYear Vector 4Seasons M+S"
+ },
+ "/coches/renault/captur/2020/estandar/zen-plus/captur-zen-tce-96-kw-130-cv-edc2/mediciones-propias": {
+  "raw": "215/55 R18 95H / 215/55 R18 95H Goodyear EfficientGrip Performance",
+  "size": "215/55 R18 95H / 215/55 R18 95H",
+  "model": "Goodyear EfficientGrip Performance"
+ },
+ "/coches/mazda/cx-5/2017/estandar/zenith/cx-5-zenith-22-skyactiv-d-110-kw-150-cv-2wd/mediciones-propias": {
+  "raw": "225/55R19 99V / 225/55R19 99V Toyo Proxes R46A",
+  "size": "225/55R19 99V / 225/55R19 99V",
+  "model": "Toyo Proxes R46A"
+ },
+ "/coches/mitsubishi/eclipse-cross/2018/estandar/motion/eclipse-cross-150t-motion-2wd/mediciones-propias": {
+  "raw": "225/55 R18 98H / 225/55 R18 98H Yokohama BluEarth E70",
+  "size": "225/55 R18 98H / 225/55 R18 98H",
+  "model": "Yokohama BluEarth E70"
+ },
+ "/coches/mazda/mx-30/2020/estandar/zenith/mx-30-zenith/mediciones-propias": {
+  "raw": "215/55 R18 95H / 215/55 R18 95H Bridgestone Turanza T005A",
+  "size": "215/55 R18 95H / 215/55 R18 95H",
+  "model": "Bridgestone Turanza T005A"
+ },
+ "/coches/ford/puma/2020/estandar/st/puma-st/mediciones-propias": {
+  "raw": "225/40 R17 / 225/40 R17 Michelin Pilot Sport 4S",
+  "size": "225/40 R17 / 225/40 R17",
+  "model": "Michelin Pilot Sport 4S"
+ },
+ "/coches/volkswagen/t-roc/2018/estandar/sport/t-roc-sport-20-tsi-140-kw-190-cv-4motion-dsg-7-vel/mediciones-propias": {
+  "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Potenza S001",
+  "size": "225/40 R19 93W / 225/40 R19 93W",
+  "model": "Bridgestone Potenza S001"
+ },
+ "/coches/alfa-romeo/tonale/2022/estandar/estandar/tonale-special-edition-hybrid-96-kw-130-cv/mediciones-propias": {
+  "raw": "- / - Pirelli PZero",
+  "size": "",
+  "model": "Pirelli PZero"
+ },
+ "/coches/hyundai/kona/2018/estandar/klass/kona-10-t-gdi-88-kw-120-cv-4x2-klass/mediciones-propias": {
+  "raw": "205/60 R16 92H / 205/60 R16 92H Hankook Kinergy Eco 2",
+  "size": "205/60 R16 92H / 205/60 R16 92H",
+  "model": "Hankook Kinergy Eco 2"
+ },
+ "/coches/seat/arona/2018/estandar/xcellence/arona-10-ecotsi-85-kw-115-cv-dsg-7-vel-startstop-xcellence/mediciones-propias": {
+  "raw": "215/45 R18 93W / 215/45 R18 93W Pirelli Cinturato P7",
+  "size": "215/45 R18 93W / 215/45 R18 93W",
+  "model": "Pirelli Cinturato P7"
+ },
+ "/coches/kia/xceed/2020/estandar/emotion/xceed-14-t-gdi-emotion-103-kw-140-cv-dct2/mediciones-propias": {
+  "raw": "235/45 R18 94V / 235/45 R18 94V Continental ContiSportContact 5",
+  "size": "235/45 R18 94V / 235/45 R18 94V",
+  "model": "Continental ContiSportContact 5"
+ },
+ "/coches/ford/mustang/2018/fastback/gt/mustang-fastback-gt-50-ti-vct-v8-331-kw-450-cv/mediciones-propias": {
+  "raw": "255/40 ZR19 100Y / 275/40 ZR19 105Y Michelin Pilot Sport 4S",
+  "size": "255/40 ZR19 100Y / 275/40 ZR19 105Y",
+  "model": "Michelin Pilot Sport 4S"
+ },
+ "/coches/bmw/serie-4/2021/coupe/m4/m4-competition-coupe/mediciones-propias": {
+  "raw": "275/35 R19 100 Y / 285/30 R20 99Y Michelin Pilot Sport Cup 2",
+  "size": "275/35 R19 100 Y / 285/30 R20 99Y",
+  "model": "Michelin Pilot Sport Cup 2"
+ },
+ "/coches/bmw/serie-2/2022/coupe/estandar/220i-coupe/mediciones-propias": {
+  "raw": "225/40 R19 93Y / 255/35 R19 96Y Pirelli PZero",
+  "size": "225/40 R19 93Y / 255/35 R19 96Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/alpine/a110/2018/estandar/premiere-edition/a110-premiere-edition/mediciones-propias": {
+  "raw": "205/40 R18 86Y / 235/40 R18 95Y Michelin Pilot Sport 4",
+  "size": "205/40 R18 86Y / 235/40 R18 95Y",
+  "model": "Michelin Pilot Sport 4"
+ },
+ "/coches/porsche/taycan/2020/estandar/turbo-s/taycan-turbo-s/mediciones-propias": {
+  "raw": "265/35 ZR21 101Y / 305/30 ZR21 104Y Pirelli PZero NFO Elect",
+  "size": "265/35 ZR21 101Y / 305/30 ZR21 104Y",
+  "model": "Pirelli PZero NFO Elect"
+ },
+ "/coches/mercedes/clase-c/2016/coupe/estandar/c-250-d-coupe/mediciones-propias": {
+  "raw": "225/40 R19 93Y / 255/35 R19 96Y Pirelli PZero",
+  "size": "225/40 R19 93Y / 255/35 R19 96Y",
+  "model": "Pirelli PZero"
+ },
+ "/coches/mazda/mx-5/2019/rf/zenith/mx-5-rf-20-skyactiv-g-20-135-kw-184-cv-i-stop-i-eloop-zenith/mediciones-propias": {
+  "raw": "205/45 R17 84W / 205/45 R17 84W Bridgestone Potenza S001",
+  "size": "205/45 R17 84W / 205/45 R17 84W",
+  "model": "Bridgestone Potenza S001"
+ },
+ "/coches/opel/combo/2019/life-corto/innovation/combo-life-innovation-l-15-td-130-cv-startstop/mediciones-propias": {
+  "raw": "205/60 R16 92H / 205/60 R16 92H Michelin Energy Saver",
+  "size": "205/60 R16 92H / 205/60 R16 92H",
+  "model": "Michelin Energy Saver"
+ },
+ "/coches/toyota/proace/2016/medio/family-high/proace-family-medio-20d-130-kw-180-cv-aut-8-plazas/mediciones-propias": {
+  "raw": "215/60 17C 102/104H / 215/60 17C 102/104H Michelin Agilis",
+  "size": "215/60 17C 102/104H / 215/60 17C 102/104H",
+  "model": "Michelin Agilis"
+ }
+}
