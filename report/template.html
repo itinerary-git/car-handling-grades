@@ -5,7 +5,7 @@
 <style>
 :root{
   --paper:#F3F5F4; --surface:#FFFFFF; --ink:#16201C; --muted:#56645E; --line:#D3DCD8;
-  --heat:#0E7A68; --heat-ink:#FFFFFF; --cone:#D9520B; --empty:#E8ECEA; --peer:#6A45D6; --peer-soft:#EEE9FC; --qr:#9A5B00; --qr-soft:#FBEFD9; --av:#1F5FBF; --av-soft:#E3ECFA; --tv:#B4234A; --tv-soft:#FBE4EA;
+  --heat:#0E7A68; --heat-ink:#FFFFFF; --cone:#D9520B; --empty:#E8ECEA; --peer:#6A45D6; --peer-soft:#EEE9FC; --qr:#9A5B00; --qr-soft:#FBEFD9; --av:#1F5FBF; --av-soft:#E3ECFA; --tv:#B4234A; --tv-soft:#FBE4EA; --am:#4F6A0F; --am-soft:#EAF1D8;
   --display:"Barlow Condensed","Arial Narrow",sans-serif;
   --body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
@@ -14,13 +14,13 @@
   :root:not([data-theme="light"]){
     color-scheme:dark;
     --paper:#101614; --surface:#17201D; --ink:#E4EBE8; --muted:#94A39D; --line:#2B3632;
-    --heat:#35BFA3; --heat-ink:#07120F; --cone:#FF7B3A; --empty:#1B2421; --peer:#B39BFF; --peer-soft:#261F3D; --qr:#F0B44C; --qr-soft:#33270F; --av:#7FA8F0; --av-soft:#1A2640; --tv:#FF8FA8; --tv-soft:#3A1820;
+    --heat:#35BFA3; --heat-ink:#07120F; --cone:#FF7B3A; --empty:#1B2421; --peer:#B39BFF; --peer-soft:#261F3D; --qr:#F0B44C; --qr-soft:#33270F; --av:#7FA8F0; --av-soft:#1A2640; --tv:#FF8FA8; --tv-soft:#3A1820; --am:#B5D46A; --am-soft:#22291A;
   }
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
   --paper:#101614; --surface:#17201D; --ink:#E4EBE8; --muted:#94A39D; --line:#2B3632;
-  --heat:#35BFA3; --heat-ink:#07120F; --cone:#FF7B3A; --empty:#1B2421; --peer:#B39BFF; --peer-soft:#261F3D; --qr:#F0B44C; --qr-soft:#33270F; --av:#7FA8F0; --av-soft:#1A2640; --tv:#FF8FA8; --tv-soft:#3A1820;
+  --heat:#35BFA3; --heat-ink:#07120F; --cone:#FF7B3A; --empty:#1B2421; --peer:#B39BFF; --peer-soft:#261F3D; --qr:#F0B44C; --qr-soft:#33270F; --av:#7FA8F0; --av-soft:#1A2640; --tv:#FF8FA8; --tv-soft:#3A1820; --am:#B5D46A; --am-soft:#22291A;
 }
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;padding-inline:16px;padding-block:28px 56px}
@@ -127,7 +127,15 @@ table.src{border-collapse:collapse;width:100%;font-size:13.5px}
 .detail .tv-item{border-left:3px solid var(--tv);padding-left:10px;font-size:13px;line-height:1.45}
 .detail .tv-item b{color:var(--tv)}
 .swatch.tv{background:var(--tv-soft);border:1px solid var(--tv)}
+.amchip{display:inline-block;margin-top:6px;font-size:10.5px;font-weight:600;line-height:1.3;padding:2px 6px;border-radius:4px;background:var(--am-soft);color:var(--am);border:1px solid var(--am)}
+.cell.none.hasam{cursor:pointer;outline:1px solid var(--am);outline-offset:-3px}
+.detail .ams{margin-top:16px;padding-top:12px;border-top:2px solid var(--am);display:grid;gap:10px}
+.detail .ams h4{margin:0;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--am)}
+.detail .am-item{border-left:3px solid var(--am);padding-left:10px;font-size:13px;line-height:1.45}
+.detail .am-item b{color:var(--am)}
+.swatch.am{background:var(--am-soft);border:1px solid var(--am)}
 .owner a.tv{background:var(--tv)}
+.owner a.am{background:var(--am);color:var(--paper)}
 /* Autoview comparison (blue) */
 .avchip{display:inline-block;margin-top:6px;font-size:10.5px;font-weight:600;line-height:1.3;padding:2px 6px;border-radius:4px;background:var(--av-soft);color:var(--av);border:1px solid var(--av)}
 .cell.none.hasav{cursor:pointer;outline:1px solid var(--av);outline-offset:-3px}
@@ -188,8 +196,8 @@ footer{font-family:var(--mono);font-size:11px;color:var(--muted);border-top:1px 
           <tbody></tbody>
         </table>
       </div>
-      <div class="legend" data-view="agi" hidden><span>좋음</span><span class="ramp agi" aria-hidden="true"></span><span>훌륭함</span><span>· 큰 글씨 = 오토뷰 핸들링 등급(칸마다 1대, 같으면 기본 안정성 → 후륜·전륜·4륜 → 짧은 휠베이스 → 가벼운 차)</span><span><span class="swatch qm" aria-hidden="true"></span> Quattroruote 마른 노면 선회 중 차선 변경(4R, 102km/h 이상 중 칸에서 가장 빠른 차)</span><span>· 오토뷰 등급은 화면 평가, 4R은 측정값이라 둘로 순위를 가르지 않아요</span></div>
-      <div class="legend" data-view="stab"><span>78 km/h</span><span class="ramp" aria-hidden="true"></span><span>83 km/h</span><span>· 오른쪽 위 숫자 = 등급 내 차량 수</span><span><span class="swatch" aria-hidden="true"></span> 다른 사이트에서 1위와 비슷하거나 낫다고 평가한 차</span><span><span class="swatch qr" aria-hidden="true"></span> Quattroruote 안정성 시험으로 비슷하거나 나을 것으로 예상한 차</span><span><span class="swatch qm" aria-hidden="true"></span> Quattroruote 측정값(4R 마른 노면 차선 변경 / 젖은 노면 이중 차선 변경 km/h, 마른 102 이상 또는 젖은 78 이상만)</span><span><span class="swatch tv" aria-hidden="true"></span> Teknikens Värld 무스 테스트(TV, 74km/h 이상 중 칸에서 가장 빠른 차, 콘을 쓰러뜨리지 않은 최고 km/h)</span><span><span class="swatch av" aria-hidden="true"></span> 오토뷰 핸들링·기본 안정성 등급이 1위 수준 이상인 차</span></div>
+      <div class="legend" data-view="agi" hidden><span>좋음</span><span class="ramp agi" aria-hidden="true"></span><span>훌륭함</span><span>· 큰 글씨 = 오토뷰 핸들링 등급(칸마다 1대, 같으면 기본 안정성 → 후륜·전륜·4륜 → 짧은 휠베이스 → 가벼운 차)</span><span><span class="swatch qm" aria-hidden="true"></span> Quattroruote 마른 노면 선회 중 차선 변경(4R, 102km/h 이상 중 칸에서 가장 빠른 차)</span><span><span class="swatch am" aria-hidden="true"></span> auto motor und sport 18m 슬라럼(AMS, ESP 켬, 칸에서 가장 빠른 차)</span><span>· 오토뷰 등급은 화면 평가, 4R·AMS는 측정값이라 서로 섞어 순위를 가르지 않아요</span></div>
+      <div class="legend" data-view="stab"><span>78 km/h</span><span class="ramp" aria-hidden="true"></span><span>83 km/h</span><span>· 오른쪽 위 숫자 = 등급 내 차량 수</span><span><span class="swatch" aria-hidden="true"></span> 다른 사이트에서 1위와 비슷하거나 낫다고 평가한 차</span><span><span class="swatch qr" aria-hidden="true"></span> Quattroruote 안정성 시험으로 비슷하거나 나을 것으로 예상한 차</span><span><span class="swatch qm" aria-hidden="true"></span> Quattroruote 측정값(4R 마른 노면 차선 변경 / 젖은 노면 이중 차선 변경 km/h, 마른 102 이상 또는 젖은 78 이상만)</span><span><span class="swatch tv" aria-hidden="true"></span> Teknikens Värld 무스 테스트(TV, 74km/h 이상 중 칸에서 가장 빠른 차, 콘을 쓰러뜨리지 않은 최고 km/h)</span><span><span class="swatch am" aria-hidden="true"></span> auto motor und sport(AMS, 18m 슬라럼 / 이중 차선 변경 km/h, ESP 켬, 칸에서 각각 가장 빠른 차)</span><span><span class="swatch av" aria-hidden="true"></span> 오토뷰 핸들링·기본 안정성 등급이 1위 수준 이상인 차</span></div>
     </div>
     <aside class="detail" id="detail" aria-live="polite"></aside>
   </section>
@@ -247,7 +255,7 @@ footer{font-family:var(--mono);font-size:11px;color:var(--muted);border-top:1px 
     <ul class="changelog">{{CHANGELOG}}</ul>
   </section>
 
-  <div class="owner" id="owner" hidden><a class="qr" id="qrLink" href="/quattroruote" hidden>Quattroruote 속도 입력 →</a><a class="tv" id="tvLink" href="/teknikens" hidden>Teknikens Värld 속도 입력 →</a><a href="/autoview">오토뷰 등급 입력 →</a></div>
+  <div class="owner" id="owner" hidden><a class="qr" id="qrLink" href="/quattroruote" hidden>Quattroruote 속도 입력 →</a><a class="tv" id="tvLink" href="/teknikens" hidden>Teknikens Värld 속도 입력 →</a><a class="am" id="amsLink" href="/ams" hidden>AMS 받을 기사 목록 →</a><a href="/autoview">오토뷰 등급 입력 →</a></div>
 
   <footer>마지막 갱신 {{UPDATED}} · 원자료: km77.com 차량별 "Mediciones propias" 페이지 · <a href="all_cars.csv" style="color:inherit">전체 차량 목록 CSV</a></footer>
 </div>
@@ -258,6 +266,8 @@ const lo = 78, hi = 83;
 const qrItems = c => c.qr.filter(q => q.chip);
 const qmChips = c => (c.qm || []).map(q => `<span class="qmchip">4R ${q.short || q.car.split(' (')[0]} ${q.dry_kmh}/${q.wet_kmh}</span>`).join('');
 const tvChips = c => (c.tv || []).map(q => `<span class="tvchip">TV ${q.short || q.car.split(' (')[0]} ${q.kmh}</span>`).join('');
+const fx = v => v == null ? '–' : Number(v).toFixed(1);
+const amChips = c => (c.am || []).map(q => `<span class="amchip">AMS ${q.short || q.car.split(' (')[0]} ${fx(q.slalom_kmh)}/${fx(q.lane_kmh)}</span>`).join('');
 const avChips = c => (c.av || []).filter(a => a.status === 'blue').map(a => `<span class="avchip">AV: ${a.car.replace(/^[0-9]{4} /, '').split(' (')[0]}</span>`).join('');
 const tbody = document.querySelector('#grid tbody');
 const headRow = document.querySelector('#grid thead tr');
@@ -266,6 +276,7 @@ DATA.GC.forEach(g => { const th = document.createElement('th'); th.innerHTML = g
 let selected = null, view = 'stab';
 const flag = e => e === 'e' ? '<span class="flag e">추정</span>' : e === 'v' ? '<span class="flag">검증</span>' : '';
 const avShort = a => a.car.replace(/^[0-9]{4} /, '').split(' (')[0];
+const asChips = c => (c.as || []).map(q => `<span class="amchip">AMS ${q.short || q.car.split(' (')[0]} 슬라럼 ${fx(q.slalom_kmh)}</span>`).join('');
 const qaChips = c => (c.qa || []).map(q => `<span class="qmchip">4R ${q.short || q.car.split(' (')[0]} ${q.dry_kmh}</span>`).join('');
 const DRV_KO = { R: '후륜', F: '전륜', A: '4륜' };
 function clickable(td, i, j) {
@@ -276,9 +287,9 @@ function clickable(td, i, j) {
 function stabCell(td, c, i, j, w, g) {
   if (!c.n) {
     td.classList.add('none');
-    td.innerHTML = '<span class="kmh">–</span><span class="who">78km/h 이상 기록 없음</span>' + qrItems(c).map(q => `<span class="qrchip">4R: ${q.car.split(' (')[0]}</span>`).join('') + qmChips(c) + tvChips(c);
-    if (qrItems(c).length || (c.av || []).length || (c.qm || []).length || (c.tv || []).length) {
-      td.classList.add(qrItems(c).length ? 'hasqr' : (c.qm || []).length ? 'hasqm' : (c.tv || []).length ? 'hastv' : 'hasav');
+    td.innerHTML = '<span class="kmh">–</span><span class="who">78km/h 이상 기록 없음</span>' + qrItems(c).map(q => `<span class="qrchip">4R: ${q.car.split(' (')[0]}</span>`).join('') + qmChips(c) + tvChips(c) + amChips(c);
+    if (qrItems(c).length || (c.av || []).length || (c.qm || []).length || (c.tv || []).length || (c.am || []).length) {
+      td.classList.add(qrItems(c).length ? 'hasqr' : (c.qm || []).length ? 'hasqm' : (c.tv || []).length ? 'hastv' : (c.am || []).length ? 'hasam' : 'hasav');
       clickable(td, i, j);
     }
     return;
@@ -289,7 +300,7 @@ function stabCell(td, c, i, j, w, g) {
   td.style.setProperty('--c', p > 55 ? 'var(--heat-ink)' : 'var(--ink)');
   if (c.winners.length > 1) td.classList.add('tie');
   td.setAttribute('aria-label', `휠베이스 ${w}mm, 지상고 ${g}mm: ${c.winners.join(', ')} ${c.top}km/h`);
-  td.innerHTML = `<span class="n">${c.n}</span><span class="kmh">${c.top}<small>km/h</small></span><span class="who">${c.winners.join('<br>')}</span>${qrItems(c).map(q => `<span class="qrchip">4R: ${q.car.split(' (')[0]}</span>`).join('')}${c.mentions.map(m => `<span class="peer">${m.source}: ${m.car.split(' (')[0]} ${m.relation}</span>`).join('')}${qmChips(c)}${tvChips(c)}${avChips(c)}`;
+  td.innerHTML = `<span class="n">${c.n}</span><span class="kmh">${c.top}<small>km/h</small></span><span class="who">${c.winners.join('<br>')}</span>${qrItems(c).map(q => `<span class="qrchip">4R: ${q.car.split(' (')[0]}</span>`).join('')}${c.mentions.map(m => `<span class="peer">${m.source}: ${m.car.split(' (')[0]} ${m.relation}</span>`).join('')}${qmChips(c)}${tvChips(c)}${amChips(c)}${avChips(c)}`;
   clickable(td, i, j);
 }
 // agility cell: the cell's one Autoview handling #1 (same pick as the cell detail), plus the Quattroruote dry #1 chip
@@ -297,8 +308,8 @@ function agiCell(td, c, i, j, w, g) {
   const a = bestAv(c.av || [])[0];
   if (!a) {
     td.classList.add('none');
-    td.innerHTML = '<span class="kmh">–</span><span class="who">오토뷰 핸들링 좋음 이상 없음</span>' + qaChips(c);
-    if ((c.qa || []).length) { td.classList.add('hasqm'); clickable(td, i, j); }
+    td.innerHTML = '<span class="kmh">–</span><span class="who">오토뷰 핸들링 좋음 이상 없음</span>' + qaChips(c) + asChips(c);
+    if ((c.qa || []).length || (c.as || []).length) { td.classList.add((c.qa || []).length ? 'hasqm' : 'hasam'); clickable(td, i, j); }
     return;
   }
   const t = (avLv(a.handling) - avLv('좋음')) / (avLv('훌륭함') - avLv('좋음'));
@@ -306,7 +317,7 @@ function agiCell(td, c, i, j, w, g) {
   td.style.setProperty('--p', p + '%');
   td.style.setProperty('--c', p > 55 ? 'var(--heat-ink)' : 'var(--ink)');
   td.setAttribute('aria-label', `휠베이스 ${w}mm, 지상고 ${g}mm: 오토뷰 핸들링 ${a.handling} ${avShort(a)}`);
-  td.innerHTML = `<span class="grade">${a.handling}</span><span class="who">${avShort(a)}</span>${qaChips(c)}`;
+  td.innerHTML = `<span class="grade">${a.handling}</span><span class="who">${avShort(a)}</span>${qaChips(c)}${asChips(c)}`;
   clickable(td, i, j);
 }
 function render() {
@@ -336,12 +347,13 @@ function show(i, j) {
 }
 function showAgi(i, j) {
   const c = DATA.cells[i][j];
-  const a = bestAv(c.av || []), qa = c.qa || [];
+  const a = bestAv(c.av || []), qa = c.qa || [], as = c.as || [];
   const km = c.n ? `KM77 무스 1위 ${c.winners.join(', ')} ${c.top}km/h` : 'KM77 78km/h 이상 기록 없음';
   document.getElementById('detail').innerHTML =
     `<h3>W${i + 1} · G${j + 1}</h3><p class="sub">휠베이스 ${DATA.WB[i]}mm · 지상고 ${DATA.GC[j]}mm · 민첩성 보기</p>
      ${a.length ? `<div class="avs"><h4>오토뷰 핸들링 1위</h4>${a.map(x => `<div class="av-item"><b>${x.car}</b> · 핸들링 ${x.handling} · 기본 안정성 ${x.avoidance}${x.drive ? ' · ' + DRV_KO[x.drive] : ''}<span class="sp-meta">${x.specs}${x.kg ? ' · ' + Number(x.kg).toLocaleString() + 'kg' : ''}</span><span class="sp-meta">출처: <a href="${x.url}" target="_blank" rel="noopener">오토뷰 YouTube 영상</a> · 화면의 등급</span></div>`).join('')}<p class="sp-meta">핸들링 좋음 이상인 차 중 1대만 보여요. 핸들링이 같으면 기본 안정성, 그다음 후륜·전륜·4륜, 짧은 휠베이스, 가벼운 차 순이에요.</p></div>` : '<p class="sub">이 칸에는 오토뷰 핸들링 좋음 이상인 차가 아직 없어요.</p>'}
      ${qa.length ? `<div class="qms"><h4>Quattroruote 마른 노면 선회 중 차선 변경</h4>${qa.map(q => `<div class="qm-item"><b>${q.car}</b><br>마른 노면 <span class="qm-sp">${q.dry_kmh}km/h</span> · 젖은 노면 이중 차선 변경 ${q.wet_kmh}km/h${q.extra ? `<span class="sp-meta">${q.extra}</span>` : ''}<span class="sp-meta">WB ${q.wb.toLocaleString()} · GC ${q.gc_label || q.gc + 'mm'}${flag(q.est)}${q.km77 ? ' · ' + q.km77 : ''}</span><span class="sp-meta">출처: <a href="${q.url}" target="_blank" rel="noopener">Quattroruote 공개 영상</a> · 화면의 결과${q.by === 'user' ? '(직접 확인)' : ''}</span></div>`).join('')}<p class="sp-meta">102km/h 이상인 차 중 이 칸에서 가장 빠른 차만 보여요.</p></div>` : ''}
+     ${as.length ? `<div class="ams"><h4>auto motor und sport 18m 슬라럼</h4>${as.map(q => `<div class="am-item"><b>${q.car}</b><br>18m 슬라럼 <span class="qm-sp">${fx(q.slalom_kmh)}km/h</span> (ESP 켬${q.slalom_off_kmh ? ` · 끔 ${fx(q.slalom_off_kmh)}` : ''})${q.lane_kmh ? ` · 이중 차선 변경 ${fx(q.lane_kmh)}km/h` : ''}<span class="sp-meta">WB ${q.wb.toLocaleString()} · GC ${q.gc_label || q.gc + 'mm'}${flag(q.est)}${q.kg ? ' · 시험차 ' + q.kg.toLocaleString() + 'kg' : ''}${q.km77 ? ' · ' + q.km77 : ''}</span>${q.tires ? `<span class="sp-meta">시험 타이어: ${q.tires}</span>` : ''}<span class="sp-meta">출처: <a href="${q.url}" target="_blank" rel="noopener">auto motor und sport 시험 기사</a>${q.test_date ? ' · 시험 ' + q.test_date : ''}</span></div>`).join('')}<p class="sp-meta">이 칸에서 슬라럼이 가장 빠른 차만 보여요. 오토뷰 등급·4R 속도와 섞어 순위를 매기지 않아요.</p></div>` : ''}
      <p class="sp-meta" style="margin-top:14px">참고: ${km} (안정성 보기)</p>`;
 }
 function showStab(i, j) {
@@ -355,6 +367,7 @@ function showStab(i, j) {
      ${c.qr.length ? `<div class="qrs"><h4>Quattroruote 안정성 시험</h4>${c.qr.map(q => `<div class="qr-item"><b>${q.car}</b> · ${q.relation}${q.confidence !== '-' ? ` (확신 ${q.confidence})` : ''}<br>${q.basis}<span class="sp-meta">${q.specs}</span><span class="sp-meta">출처: <a href="${q.url}" target="_blank" rel="noopener">Quattroruote 공개 영상</a> · 설명과 검색 결과 요약</span></div>`).join('')}</div>` : ''}
      ${(c.qm || []).length ? `<div class="qms"><h4>Quattroruote 측정값</h4>${c.qm.map(q => `<div class="qm-item"><b>${q.car}</b><br>마른 노면 선회 중 차선 변경 <span class="qm-sp">${q.dry_kmh}km/h</span> · 젖은 노면 이중 차선 변경 <span class="qm-sp">${q.wet_kmh}km/h</span>${q.extra ? `<span class="sp-meta">${q.extra}</span>` : ''}<span class="sp-meta">WB ${q.wb.toLocaleString()} · GC ${q.gc_label || q.gc + 'mm'}${flag(q.est)}${q.km77 ? ' · ' + q.km77 : ''}</span><span class="sp-meta">출처: <a href="${q.url}" target="_blank" rel="noopener">Quattroruote 공개 영상</a> · 화면의 결과${q.by === 'user' ? '(직접 확인)' : ''}</span></div>`).join('')}<p class="sp-meta">마른 노면 102km/h 이상 또는 젖은 노면 78km/h 이상인 차 중 이 칸의 마른 노면 1위와 젖은 노면 1위만 보여요. KM77 무스 테스트와 코스가 달라 속도를 바로 비교할 수 없어요.</p></div>` : ''}
      ${(c.tv || []).length ? `<div class="tvs"><h4>Teknikens Värld 무스 테스트</h4>${c.tv.map(q => `<div class="tv-item"><b>${q.car}</b><br>콘을 쓰러뜨리지 않은 최고 속도 <span class="qm-sp">${q.kmh}km/h</span> (승인 기준 72km/h)<span class="sp-meta">WB ${q.wb.toLocaleString()} · GC ${q.gc_label || q.gc + 'mm'}${flag(q.est)}${q.km77 ? ' · ' + q.km77 : ''}</span><span class="sp-meta">출처: <a href="${q.url}" target="_blank" rel="noopener">Teknikens Värld 공개 영상</a> · ${q.by === 'user' ? '직접 확인한 값' : '영상 설명의 기록'}</span></div>`).join('')}<p class="sp-meta">74km/h 이상인 차 중 이 칸에서 가장 빠른 차만 보여요. KM77 무스 테스트와 코스·판정이 달라 속도를 바로 비교할 수 없어요.</p></div>` : ''}
+     ${(c.am || []).length ? `<div class="ams"><h4>auto motor und sport 주행 시험</h4>${c.am.map(q => `<div class="am-item"><b>${q.car}</b><br>18m 슬라럼 <span class="qm-sp">${fx(q.slalom_kmh)}km/h</span>${q.slalom_off_kmh ? ` (ESP 끔 ${fx(q.slalom_off_kmh)})` : ''} · 이중 차선 변경 <span class="qm-sp">${q.lane_kmh ? fx(q.lane_kmh) + 'km/h' : '기록 없음'}</span> · ESP 켬<span class="sp-meta">WB ${q.wb.toLocaleString()} · GC ${q.gc_label || q.gc + 'mm'}${flag(q.est)}${q.kg ? ' · 시험차 ' + q.kg.toLocaleString() + 'kg' : ''}${q.km77 ? ' · ' + q.km77 : ''}</span>${q.tires ? `<span class="sp-meta">시험 타이어: ${q.tires}</span>` : ''}<span class="sp-meta">출처: <a href="${q.url}" target="_blank" rel="noopener">auto motor und sport 시험 기사</a>${q.test_date ? ' · 시험 ' + q.test_date : ''}</span></div>`).join('')}<p class="sp-meta">이 칸에서 슬라럼이 가장 빠른 차와 차선 변경이 가장 빠른 차만 보여요. 이중 차선 변경은 120~137km/h로 진입하는 다른 방식이라 KM77 무스 테스트 속도와 바로 비교할 수 없어요.</p></div>` : ''}
      ${bestAv(c.av || []).length ? `<div class="avs"><h4>오토뷰 로드테스트 등급</h4>${bestAv(c.av).map(a => `<div class="av-item${a.status === 'blue' ? ' blue' : ''}"><b>${a.car}</b> · 핸들링 ${a.handling} · 기본 안정성 ${a.avoidance}<br>${avVerdict(a)}<span class="sp-meta">${a.specs}</span><span class="sp-meta">출처: <a href="${a.url}" target="_blank" rel="noopener">오토뷰 YouTube 영상</a> · 화면의 등급</span></div>`).join('')}</div>` : ''}`;
 }
 // KM77 list: the top speed, plus the next lower speed level when it is only 1 km/h slower
@@ -411,6 +424,6 @@ show(3, 0);
   const local = ['localhost', '127.0.0.1'].includes(location.hostname);
   if (local || key) document.getElementById('owner').hidden = false;
   // Quattroruote / Teknikens Värld input pages: same owner rule as the Autoview button
-  if (local || key) for (const id of ['qrLink', 'tvLink']) document.getElementById(id).hidden = false;
+  if (local || key) for (const id of ['qrLink', 'tvLink', 'amsLink']) document.getElementById(id).hidden = false;
 })();
 </script>

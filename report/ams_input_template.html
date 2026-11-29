@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>AMS 받을 기사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{
+  --paper:#F3F5F4; --surface:#FFFFFF; --ink:#16201C; --muted:#56645E; --line:#D3DCD8;
+  --accent:#0E7A68; --accent-soft:#DDEFEA; --warn:#D9520B; --warn-soft:#FBE7DA; --am:#4F6A0F; --am-soft:#EAF1D8;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#101614; --surface:#17201D; --ink:#E4EBE8; --muted:#94A39D; --line:#2B3632;
+    --accent:#35BFA3; --accent-soft:#16312B; --warn:#FF7B3A; --warn-soft:#3A2216; --am:#B5D46A; --am-soft:#22291A;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#101614; --surface:#17201D; --ink:#E4EBE8; --muted:#94A39D; --line:#2B3632;
+  --accent:#35BFA3; --accent-soft:#16312B; --warn:#FF7B3A; --warn-soft:#3A2216; --am:#B5D46A; --am-soft:#22291A;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:14.5px;line-height:1.55;padding-inline:16px;padding-block:24px 56px}
+.wrap{max-width:1100px;margin:0 auto;display:grid;gap:20px}
+.back{font-family:var(--mono);font-size:12px;color:var(--muted)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,5vw,44px);line-height:1.05;margin:4px 0 0}
+.lede{color:var(--muted);max-width:76ch;margin:8px 0 0}
+ol.steps{margin:10px 0 0;padding-left:20px;color:var(--muted);max-width:76ch;font-size:13.5px}
+ol.steps b{color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);background:var(--paper);padding-block:10px;z-index:2;border-bottom:1px solid var(--line)}
+.bar input[type=search]{flex:1 1 220px;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:var(--surface);color:var(--muted);font:inherit;font-size:13px;padding:6px 11px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--am);color:var(--surface);font-weight:600}
+.copy{padding:7px 14px;border:0;border-radius:6px;background:var(--am);color:var(--surface);font:inherit;font-weight:600;cursor:pointer}
+.copied{font-family:var(--mono);font-size:12px;color:var(--am);min-width:9em}
+.count{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:auto}
+ul.list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.row{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:grid;gap:4px}
+.row.todo{box-shadow:inset 3px 0 0 var(--am)}
+.row.retry{box-shadow:inset 3px 0 0 var(--warn)}
+.row.got{opacity:.82}
+.row .h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.row .ttl{font-weight:600}
+.row .cars{font-size:13px}
+.row .why{font-size:12.5px;color:var(--muted)}
+.row a.u{font-family:var(--mono);font-size:11.5px;color:var(--am);overflow-wrap:anywhere;text-underline-offset:2px}
+.tag{font-size:11.5px;padding:1px 7px;border-radius:4px;font-weight:600;white-space:nowrap}
+.tag.todo{background:var(--am-soft);color:var(--am)}
+.tag.retry{background:var(--warn-soft);color:var(--warn)}
+.tag.got{background:var(--accent-soft);color:var(--accent)}
+.tag.dim{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:500}
+.empty{color:var(--muted);font-size:13.5px}
+.gate{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:10px;max-width:420px}
+.gate form{display:flex;gap:8px}
+.gate input{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit}
+.gate button{padding:8px 14px;border:0;border-radius:6px;background:var(--am);color:var(--surface);font:inherit;font-weight:600;cursor:pointer}
+.gate .err{margin:0;font-size:12.5px;color:var(--warn);min-height:1em}
+@media (max-width:640px){.count{margin-left:0;flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="/">← 무스 테스트 등급표</a>
+    <h1>auto motor und sport 받을 기사</h1>
+    <p class="lede">클아가 등급표를 갱신할 때 찾아 둔 auto motor und sport 기사 주소예요. 이 사이트는 자동 수집을 막아서 클아가 직접 가져오지 않고, 직접 로그인한 브라우저에서 GrabTxt로 받아 주시면 클아가 측정값(18m 슬라럼 · 이중 차선 변경)만 뽑아 등급표에 넣어요. 관리자 키가 저장된 브라우저에서만 열려요.</p>
+    <ol class="steps">
+      <li><b>받을 것</b>을 고르고 <b>GrabTxt 목록 복사</b>를 눌러요. <code>- 제목 (URL)</code> 형식으로 복사돼요.</li>
+      <li>Edge에서 auto-motor-und-sport.de에 로그인한 뒤, GrabTxt에 붙여 넣고 폴더는 <code>W:\개발\car-handling-grades\data\raw\refs</code>로 골라요.</li>
+      <li><b>다시 받기</b> 목록은 이미 받은 주소라서 GrabTxt의 "이미 받은 URL 건너뛰기"를 끄고 받아요.</li>
+      <li>클아에게 "refs 폴더 읽고 반영해줘"라고 하면 다음 빌드 때 이 목록의 상태도 바뀌어요.</li>
+    </ol>
+  </header>
+
+  <section class="gate" id="gate" hidden>
+    <b>관리자 키를 입력해 주세요</b>
+    <form id="gateForm"><input type="password" id="key" autocomplete="current-password" placeholder="관리자 키" aria-label="관리자 키"><button>열기</button></form>
+    <p class="err" id="gateErr"></p>
+  </section>
+
+  <div id="main" hidden>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="상태">
+        <button type="button" data-s="todo" aria-pressed="true">받을 것</button>
+        <button type="button" data-s="retry" aria-pressed="false">다시 받기</button>
+        <button type="button" data-s="got" aria-pressed="false">받음</button>
+        <button type="button" data-s="all" aria-pressed="false">전체</button>
+      </div>
+      <input type="search" id="q" placeholder="차 이름·주소로 찾기 (예: EV6, Macan)" aria-label="차 이름이나 주소로 찾기">
+      <button type="button" class="copy" id="copy">GrabTxt 목록 복사</button>
+      <span class="copied" id="copied" aria-live="polite"></span>
+      <span class="count" id="count"></span>
+    </div>
+    <ul class="list" id="list"></ul>
+  </div>
+</div>
+
+<script>
+const ROWS = /*DATA*/[];
+const LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+const KEY_NAME = 'moose-admin-key'; // same key as the Autoview input page
+const keyStore = {
+  get() { try { return localStorage.getItem(KEY_NAME) || ''; } catch { return ''; } },
+  set(v) { try { v ? localStorage.setItem(KEY_NAME, v) : localStorage.removeItem(KEY_NAME); } catch {} },
+};
+let adminKey = keyStore.get();
+let state = 'todo';
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const LABEL = { todo: '받을 것', retry: '다시 받기', got: '받음' };
+
+function shown() {
+  const q = $('#q').value.trim().toLowerCase();
+  return ROWS.filter((r) => (state === 'all' || r.status === state) && (!q || [r.title, r.cars, r.url, r.why].join(' ').toLowerCase().includes(q)));
+}
+function render() {
+  const rows = shown();
+  document.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === state)));
+  $('#list').innerHTML = rows.length ? rows.map((r) => `<li class="row ${r.status}">
+    <div class="h"><span class="tag ${r.status}">${LABEL[r.status]}</span><span class="ttl">${esc(r.title)}</span>
+      ${r.guess ? '<span class="tag dim" title="기사 주소 뒤에 /technische-daten/을 붙인 주소예요. 없는 페이지면 GrabTxt가 확인 필요로 표시해요">주소 추정</span>' : ''}
+      ${r.used ? '<span class="tag dim">측정값 반영됨</span>' : ''}
+      ${r.fetched ? `<span class="tag dim">받은 날 ${esc(r.fetched)}</span>` : ''}</div>
+    ${r.cars ? `<div class="cars">${esc(r.cars)}</div>` : ''}
+    ${r.why || r.warning ? `<div class="why">${esc(r.why)}${r.warning && !r.why.includes('다시 받기') ? ` · GrabTxt: ${esc(r.warning)}` : ''}</div>` : ''}
+    <a class="u" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.url)}</a></li>`).join('') : '<li class="empty">이 상태의 기사가 없어요.</li>';
+  const n = (s) => ROWS.filter((r) => r.status === s).length;
+  $('#count').textContent = `받을 것 ${n('todo')} · 다시 받기 ${n('retry')} · 받음 ${n('got')}`;
+  $('#copy').disabled = !rows.some((r) => r.status !== 'got');
+}
+$('.seg').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { state = b.dataset.s; $('#copied').textContent = ''; render(); } });
+$('#q').addEventListener('input', render);
+$('#copy').addEventListener('click', async () => {
+  const rows = shown().filter((r) => r.status !== 'got');
+  const text = rows.map((r) => `- ${r.title} (${r.url})`).join('\n');
+  try { await navigator.clipboard.writeText(text); $('#copied').textContent = `${rows.length}개 복사했어요`; }
+  catch { $('#copied').textContent = '복사하지 못했어요'; }
+});
+
+// the key is checked against an existing owner API (401 = wrong key); this page itself stores nothing
+async function openList() {
+  let res = null;
+  try { res = await fetch('/api/tv', { cache: 'no-store', headers: adminKey ? { 'x-admin-key': adminKey } : {} }); } catch {}
+  if (res?.status === 401) return false;
+  $('#gate').hidden = true; $('#main').hidden = false;
+  render();
+  return true;
+}
+function showGate(msg) {
+  $('#main').hidden = true; $('#gate').hidden = false;
+  $('#gateErr').textContent = msg || '';
+  $('#key').focus();
+}
+$('#gateForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  adminKey = $('#key').value.trim();
+  if (!adminKey) return;
+  if (await openList()) keyStore.set(adminKey);
+  else showGate('관리자 키가 맞지 않아요');
+});
+(async () => {
+  // one-time link /ams#key=… stores the key on this device and drops it from the address bar
+  const hashKey = new URLSearchParams(location.hash.slice(1)).get('key');
+  if (hashKey) { adminKey = hashKey; history.replaceState(null, '', location.pathname); }
+  if (!LOCAL && !adminKey) return showGate();
+  if (await openList()) { if (hashKey) keyStore.set(hashKey); }
+  else { keyStore.set(''); adminKey = ''; showGate('관리자 키가 맞지 않아요'); }
+})();
+</script>
+</body>
+</html>

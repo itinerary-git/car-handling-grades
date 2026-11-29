@@ -1,5 +1,5 @@
 // Local preview of the site with the owner-only input pages.
-//   node scripts/serve.mjs [port]     -> http://localhost:5177  (input pages: /autoview, /quattroruote, /teknikens)
+//   node scripts/serve.mjs [port]     -> http://localhost:5177  (input pages: /autoview, /quattroruote, /teknikens, AMS list /ams)
 // /quattroruote and /teknikens are built into public/; here their APIs write data/qr_ratings.json / data/tv_ratings.json (no key needed).
 // Serves public/ like Vercel (clean URLs) and answers /api/ratings from data/autoview_ratings.json,
 // so ratings entered locally land in the repo directly. No admin key is needed on localhost.
@@ -92,4 +92,4 @@ http.createServer(async (req, res) => {
   else if (!path.extname(p) && fs.existsSync(p + '.html')) p += '.html';
   if (!fs.existsSync(p)) return send(res, 404, 'not found', 'text/plain');
   send(res, 200, fs.readFileSync(p), TYPES[path.extname(p)] || 'application/octet-stream');
-}).listen(port, '127.0.0.1', () => console.log(`http://localhost:${port}  (오토뷰 입력: http://localhost:${port}/autoview · Quattroruote 입력: http://localhost:${port}/quattroruote · Teknikens Värld 입력: http://localhost:${port}/teknikens)`));
+}).listen(port, '127.0.0.1', () => console.log(`http://localhost:${port}  (오토뷰 입력: http://localhost:${port}/autoview · Quattroruote 입력: http://localhost:${port}/quattroruote · Teknikens Värld 입력: http://localhost:${port}/teknikens · AMS 받을 기사: http://localhost:${port}/ams)`));

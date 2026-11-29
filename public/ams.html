@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>AMS 받을 기사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{
+  --paper:#F3F5F4; --surface:#FFFFFF; --ink:#16201C; --muted:#56645E; --line:#D3DCD8;
+  --accent:#0E7A68; --accent-soft:#DDEFEA; --warn:#D9520B; --warn-soft:#FBE7DA; --am:#4F6A0F; --am-soft:#EAF1D8;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#101614; --surface:#17201D; --ink:#E4EBE8; --muted:#94A39D; --line:#2B3632;
+    --accent:#35BFA3; --accent-soft:#16312B; --warn:#FF7B3A; --warn-soft:#3A2216; --am:#B5D46A; --am-soft:#22291A;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#101614; --surface:#17201D; --ink:#E4EBE8; --muted:#94A39D; --line:#2B3632;
+  --accent:#35BFA3; --accent-soft:#16312B; --warn:#FF7B3A; --warn-soft:#3A2216; --am:#B5D46A; --am-soft:#22291A;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:14.5px;line-height:1.55;padding-inline:16px;padding-block:24px 56px}
+.wrap{max-width:1100px;margin:0 auto;display:grid;gap:20px}
+.back{font-family:var(--mono);font-size:12px;color:var(--muted)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,5vw,44px);line-height:1.05;margin:4px 0 0}
+.lede{color:var(--muted);max-width:76ch;margin:8px 0 0}
+ol.steps{margin:10px 0 0;padding-left:20px;color:var(--muted);max-width:76ch;font-size:13.5px}
+ol.steps b{color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);background:var(--paper);padding-block:10px;z-index:2;border-bottom:1px solid var(--line)}
+.bar input[type=search]{flex:1 1 220px;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:var(--surface);color:var(--muted);font:inherit;font-size:13px;padding:6px 11px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--am);color:var(--surface);font-weight:600}
+.copy{padding:7px 14px;border:0;border-radius:6px;background:var(--am);color:var(--surface);font:inherit;font-weight:600;cursor:pointer}
+.copied{font-family:var(--mono);font-size:12px;color:var(--am);min-width:9em}
+.count{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:auto}
+ul.list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.row{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:grid;gap:4px}
+.row.todo{box-shadow:inset 3px 0 0 var(--am)}
+.row.retry{box-shadow:inset 3px 0 0 var(--warn)}
+.row.got{opacity:.82}
+.row .h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.row .ttl{font-weight:600}
+.row .cars{font-size:13px}
+.row .why{font-size:12.5px;color:var(--muted)}
+.row a.u{font-family:var(--mono);font-size:11.5px;color:var(--am);overflow-wrap:anywhere;text-underline-offset:2px}
+.tag{font-size:11.5px;padding:1px 7px;border-radius:4px;font-weight:600;white-space:nowrap}
+.tag.todo{background:var(--am-soft);color:var(--am)}
+.tag.retry{background:var(--warn-soft);color:var(--warn)}
+.tag.got{background:var(--accent-soft);color:var(--accent)}
+.tag.dim{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:500}
+.empty{color:var(--muted);font-size:13.5px}
+.gate{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:10px;max-width:420px}
+.gate form{display:flex;gap:8px}
+.gate input{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit}
+.gate button{padding:8px 14px;border:0;border-radius:6px;background:var(--am);color:var(--surface);font:inherit;font-weight:600;cursor:pointer}
+.gate .err{margin:0;font-size:12.5px;color:var(--warn);min-height:1em}
+@media (max-width:640px){.count{margin-left:0;flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="/">← 무스 테스트 등급표</a>
+    <h1>auto motor und sport 받을 기사</h1>
+    <p class="lede">클아가 등급표를 갱신할 때 찾아 둔 auto motor und sport 기사 주소예요. 이 사이트는 자동 수집을 막아서 클아가 직접 가져오지 않고, 직접 로그인한 브라우저에서 GrabTxt로 받아 주시면 클아가 측정값(18m 슬라럼 · 이중 차선 변경)만 뽑아 등급표에 넣어요. 관리자 키가 저장된 브라우저에서만 열려요.</p>
+    <ol class="steps">
+      <li><b>받을 것</b>을 고르고 <b>GrabTxt 목록 복사</b>를 눌러요. <code>- 제목 (URL)</code> 형식으로 복사돼요.</li>
+      <li>Edge에서 auto-motor-und-sport.de에 로그인한 뒤, GrabTxt에 붙여 넣고 폴더는 <code>W:\개발\car-handling-grades\data\raw\refs</code>로 골라요.</li>
+      <li><b>다시 받기</b> 목록은 이미 받은 주소라서 GrabTxt의 "이미 받은 URL 건너뛰기"를 끄고 받아요.</li>
+      <li>클아에게 "refs 폴더 읽고 반영해줘"라고 하면 다음 빌드 때 이 목록의 상태도 바뀌어요.</li>
+    </ol>
+  </header>
+
+  <section class="gate" id="gate" hidden>
+    <b>관리자 키를 입력해 주세요</b>
+    <form id="gateForm"><input type="password" id="key" autocomplete="current-password" placeholder="관리자 키" aria-label="관리자 키"><button>열기</button></form>
+    <p class="err" id="gateErr"></p>
+  </section>
+
+  <div id="main" hidden>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="상태">
+        <button type="button" data-s="todo" aria-pressed="true">받을 것</button>
+        <button type="button" data-s="retry" aria-pressed="false">다시 받기</button>
+        <button type="button" data-s="got" aria-pressed="false">받음</button>
+        <button type="button" data-s="all" aria-pressed="false">전체</button>
+      </div>
+      <input type="search" id="q" placeholder="차 이름·주소로 찾기 (예: EV6, Macan)" aria-label="차 이름이나 주소로 찾기">
+      <button type="button" class="copy" id="copy">GrabTxt 목록 복사</button>
+      <span class="copied" id="copied" aria-live="polite"></span>
+      <span class="count" id="count"></span>
+    </div>
+    <ul class="list" id="list"></ul>
+  </div>
+</div>
+
+<script>
+const ROWS = [{"url":"https://www.auto-motor-und-sport.de/test/ford-mustang-mach-e-gt-genesis-gv60-sport-plus-kia-ev6-gt/technische-daten/","title":"Drei E-SUV mit hoher Systemleistung (Technische Daten)","cars":"Kia EV6 GT · Ford Mustang Mach-E GT · Genesis GV60 Sport Plus","why":"검색 요약에 EV6 GT 슬라럼 67 · 차선 변경 141km/h","added":"2026-11-29","from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/skoda-elroq-volvo-ex40-und-smart-3-im-vergleich-das-ergebnis-ueberrascht/technische-daten/","title":"Skoda Elroq, Volvo EX40 und Smart #3 im Vergleich (Technische Daten)","cars":"Skoda Elroq RS · Volvo EX40 · Smart #3","why":"2025년 비교 시험, 검색 요약에 Elroq 차선 변경 133.3km/h","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/zwei-wege-zum-e-fahrspass-cupra-born-vz-vs-alfa-junior-im-test/technische-daten/","title":"Cupra Born VZ vs. Alfa Junior im Test (Technische Daten)","cars":"Cupra Born VZ · Alfa Romeo Junior Veloce","why":"슬라럼·차선 변경 시험이 있는 2025년 비교","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-rs-q8-perfomance-suv-mit-nordschleifen-rekord/technische-daten/","title":"Audi RS Q8 Performance im Test (Technische Daten)","cars":"Audi RS Q8 Performance","why":"W5G4 비교 (RS Q8 일반형은 이미 있음)","added":"2026-11-29","from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/hyundai-kona-n-bmw-x2-m35i-cupra-ateca-2-0-tsi/technische-daten/","title":"Hyundai Kona N, BMW X2 M35i, Cupra Ateca (Technische Daten)","cars":"Hyundai Kona N · BMW X2 M35i · Cupra Ateca 2.0 TSI","why":"작은 SUV 칸의 스포츠 모델","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/alfa-romeo-giulia-audi-a4-genesis-g70-mercedes-benz-c-klasse/technische-daten/","title":"Mittelklasse-Limousinen von Audi, Alfa, Genesis & Mercedes (Technische Daten)","cars":"Alfa Romeo Giulia · Audi A4 · Genesis G70 · Mercedes C-Klasse","why":"W4G1 세단 비교","added":"2026-11-29","from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/ueberraschend-gut-drei-diesel-limousinen-die-2026-noch-ueberzeugen/technische-daten/","title":"Drei Diesel-Limousinen 2026 (Technische Daten)","cars":"Alfa Romeo Giulia · BMW 320d xDrive · Mercedes C 220 d","why":"최근 세단 비교","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/limousinen-duell-audi-a6-trifft-mercedes-e-klasse-im-test/technische-daten/","title":"Audi A6 trifft Mercedes E-Klasse (Technische Daten)","cars":"Audi A6 · Mercedes E-Klasse","why":"W5G1 세단 비교","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/elektrische-mittelklasse-limousinen-im-test-wo-stehen-die-newcomer-von-byd-und-xpeng/technische-daten/","title":"Elektrische Mittelklasse-Limousinen: BYD, XPeng (Technische Daten)","cars":"BYD Seal · XPeng P7 · VW ID.7 · Hyundai Ioniq 6","why":"전기 세단 비교","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/elektroauto/bmw-i4-m50-polstar-2-performance-upgrade-tesla-3-performance/technische-daten/","title":"BMW i4 M50, Polestar 2, Tesla Model 3 Performance (Technische Daten)","cars":"BMW i4 M50 · Polestar 2 Performance · Tesla Model 3 Performance","why":"W4G1 (4R 마른 노면 1위 i4 M50과 비교)","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/elektroauto/porsche-macan-4-audi-q6-e-tron-mercedes-eqe-500/technische-daten/","title":"Porsche Macan 4, Audi Q6 e-tron, Mercedes EQE 500 (Technische Daten)","cars":"Porsche Macan 4 · Audi Q6 e-tron · Mercedes EQE SUV 500","why":"전기 SUV 비교","added":"2026-11-29","from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-q4-e-tron-hyundai-ioniq-5-mercedes-eqa-renault-megane-e-tech/technische-daten/","title":"Elektro-SUV im Test: Wer wird Lademeister? (Technische Daten)","cars":"Audi Q4 e-tron · Hyundai Ioniq 5 · Mercedes EQA · Renault Mégane E-Tech","why":"전기 SUV 비교","added":"2026-11-29","from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/bmw-ix3-ford-mustang-mach-e-jaguar-i-pace-mercedes-eqc-tesla-model-y-volvo-xc40-recharge/technische-daten/","title":"Mittelklasse-SUV mit Elektroantrieb (Technische Daten)","cars":"BMW iX3 · Mustang Mach-E · Jaguar I-Pace · Mercedes EQC · Tesla Model Y · Volvo XC40 Recharge","why":"전기 SUV 6대 비교","added":"2026-11-29","from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/nio-el8-bmw-ix-mercedes-eqs-suv/technische-daten/","title":"Nio EL8 vs. BMW iX und Mercedes EQS SUV (Technische Daten)","cars":"Nio EL8 · BMW iX · Mercedes EQS SUV","why":"큰 전기 SUV 비교","added":"2026-11-29","from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/elektro-suv-vergleichstest-toyota-bz4x-ueberrascht/technische-daten/","title":"Elektro-SUV Vergleichstest: Toyota bZ4X (Technische Daten)","cars":"Toyota bZ4X · MG S6 · Opel Grandland Electric","why":"최근 전기 SUV 비교","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/kompakte-e-suv-im-vergleich-renault-r4-vs-suzuki-e-vitara-vs-peugeot-e-2008/technische-daten/","title":"Renault R4 vs. Suzuki e Vitara vs. Peugeot e-2008 (Technische Daten)","cars":"Renault 4 E-Tech · Suzuki e Vitara · Peugeot e-2008","why":"작은 전기 SUV 비교","added":"2026-11-29","guess":true,"from":"claude","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/polestar-2-tesla-model-3/technische-daten/","title":"Polestar 2 und Tesla Model 3 im Test (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/ioniq-5-ev6-model-y-mach-e/technische-daten/","title":"Ford, Kia, Hyundai und Tesla Elektro-SUV im Test (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/hyundai-ioniq-5-kia-ev6-volvo-xv40-recharge/technische-daten/","title":"Hyundai Ioniq 5, Kia EV6 und Volvo XC40 Recharge im Test (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/porsche-911-turbo-s-nordschleife-supertest/technische-daten/","title":"Porsche 911 Turbo S im Supertest (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/fiat-124-spider-mazda-mx-5-test-turbo-gegen-sauger/technische-daten/","title":"Fiat 124 Spider vs. Mazda MX-5 (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/mazda-mx-5-rf-skyactiv-g-184-homura-im-test/technische-daten/","title":"Mazda MX-5 RF Skyactiv-G 184 Homura (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/ford-puma-1-5-st-hyundai-kona-1-6-t-gdi-vw-t-roc-2-0-tsi/technische-daten/","title":"Ford Puma ST gegen Hyundai Kona und VW T-Roc (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-q5-bmw-x3-mercedes-glc/technische-daten/","title":"Audi Q5, BMW X3 und Mercedes GLC im Test (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/10-kompakt-suv-vergleichstest/technische-daten/","title":"10 kompakte SUV im großen Vergleichstest (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/fahrbericht/tesla-model-6-performance-bmw-330i-m-performance-test/technische-daten/","title":"Tesla Model 3 Performance gegen BMW 330i M (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/vergleichstest-tesla-model-y-verarbeitungsmaengel-unkomfortabel-1/technische-daten/","title":"Vergleichstest: Tesla Model Y (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/der-neue-tesla-model-s-plaid-im-test/technische-daten/","title":"Der neue Tesla Model S Plaid im Test (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/mazda-mx-5-rf-2-0/technische-daten/","title":"Mazda MX-5 RF 2.0 Kinenbi im Test (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/mazda-mx-5-15-gegen-20-vergleichstest/technische-daten/","title":"Mazda MX-5 1.5 gegen 2.0 (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-q5-50-tdi-quattro-bmw-x3-xdrive30d/technische-daten/","title":"Audi Q5 50 TDI & BMW X3 xDrive30d (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/ford-focus-hyundai-i30-opel-astra/technische-daten/","title":"Ford Focus, Hyundai i30 und Opel Astra (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-q8-60-tfsi-e-quattro-porsche-cayenne-e-hybrid/technische-daten/","title":"Audi Q8 60 TFSI e und Porsche Cayenne E-Hybrid (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/der-wichtigste-suv-vergleichstest-des-jahres-bmw-ix3-und-mercedes-glc-eq-gegen-audi-q6-e-tron-und-porsche-macan/technische-daten/","title":"BMW iX3 und Mercedes GLC EQ gegen Audi Q6 e-tron und Porsche Macan (Technische Daten)","cars":"","why":"받은 기사의 기술 데이터 표(슬라럼·차선 변경 값은 이 페이지에 있어요)","added":"2026-11-29","guess":true,"from":"auto","status":"todo","used":false,"fetched":"","chars":null,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/alfa-romeo-stelvio-audi-q5-bmw-x3/technische-daten/","title":"Alfa Romeo Stelvio, Audi Q5 und BMW X3 (Technische Daten)","cars":"BMW X3 · Audi Q5","why":"다시 받기: 받은 표에 BMW X3가 없고 Q5 값이 비어 있음. 다시 받아도 같으면 넘어가도 돼요","added":"2026-11-29","retry_after":"2026-11-29T03:00:00Z","from":"claude","status":"retry","used":true,"fetched":"2026-11-29","chars":13385,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/mazda-mx-5-rf-skyactiv-g-184-homura-im-test/","title":"Mazda MX-5 RF Skyactiv-G 184 Homura","cars":"","why":"다시 받기: 본문이 짧거나 유료 잠금으로 받아졌어요(로그인 확인)","added":"2026-11-29","from":"auto","status":"retry","used":false,"fetched":"2026-11-29","chars":1151,"warning":"본문이 짧음 — 로그인/유료 잠금 확인 / 유료 기사 표시 있음"},{"url":"https://www.auto-motor-und-sport.de/test/audi-q5-bmw-x3-mercedes-glc/","title":"Audi Q5, BMW X3 und Mercedes GLC im Test","cars":"","why":"다시 받기: 본문이 짧거나 유료 잠금으로 받아졌어요(로그인 확인)","added":"2026-11-29","from":"auto","status":"retry","used":false,"fetched":"2026-11-29","chars":1289,"warning":"본문이 짧음 — 로그인/유료 잠금 확인 / 유료 기사 표시 있음"},{"url":"https://www.auto-motor-und-sport.de/test/der-neue-tesla-model-s-plaid-im-test/","title":"Der neue Tesla Model S Plaid im Test","cars":"","why":"다시 받기: 본문이 짧거나 유료 잠금으로 받아졌어요(로그인 확인)","added":"2026-11-29","from":"auto","status":"retry","used":false,"fetched":"2026-11-29","chars":1133,"warning":"본문이 짧음 — 로그인/유료 잠금 확인 / 유료 기사 표시 있음"},{"url":"https://www.auto-motor-und-sport.de/test/porsche-911-turbo-im-doppel-supertest-die-rolle-des-s-beim-turbo-elfer-1/technische-daten/","title":"Porsche 911 Turbo S Doppel-Supertest","cars":"","why":"다시 받기: 본문이 짧거나 유료 잠금으로 받아졌어요(로그인 확인)","added":"2026-11-29","from":"auto","status":"retry","used":false,"fetched":"2026-11-29","chars":299,"warning":"본문이 짧음 — 로그인/유료 잠금 확인"},{"url":"https://www.auto-motor-und-sport.de/test/polestar-2-tesla-model-3/","title":"Polestar 2 und Tesla Model 3 im Test","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":11653,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/ioniq-5-ev6-model-y-mach-e/","title":"Ford, Kia, Hyundai und Tesla Elektro-SUV im Test","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":16781,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/hyundai-ioniq-5-kia-ev6-volvo-xv40-recharge/","title":"Hyundai Ioniq 5, Kia EV6 und Volvo XC40 Recharge im Test","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":11789,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/porsche-911-turbo-s-nordschleife-supertest/","title":"Porsche 911 Turbo S im Supertest","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":16704,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/fiat-124-spider-mazda-mx-5-test-turbo-gegen-sauger/","title":"Fiat 124 Spider vs. Mazda MX-5","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":8908,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/ford-puma-1-5-st-hyundai-kona-1-6-t-gdi-vw-t-roc-2-0-tsi/","title":"Ford Puma ST gegen Hyundai Kona und VW T-Roc","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":10543,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/kompakt-suv-skoda-karoq-gegen-kia-xceed-renault-captur-mazda-cx-30/technische-daten/","title":"Karoq gegen XCeed, Captur und CX-30","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":true,"fetched":"2026-11-29","chars":22626,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/opel-grandland-x-peugeot-3008-kompakt-suv/technische-daten/","title":"Opel Grandland X und Peugeot 3008","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":true,"fetched":"2026-11-29","chars":12480,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/10-kompakt-suv-vergleichstest/","title":"10 kompakte SUV im großen Vergleichstest","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":15163,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-rs-q8-bmw-x6-m-mercedes-amg-gle-porsche-cayenne-turbo-range-rover-sport-sv/technische-daten/","title":"XL-SUV mit V8 im Test","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":true,"fetched":"2026-11-29","chars":35729,"warning":""},{"url":"https://www.auto-motor-und-sport.de/fahrbericht/tesla-model-6-performance-bmw-330i-m-performance-test/","title":"Tesla Model 3 Performance gegen BMW 330i M","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":true,"fetched":"2026-11-29","chars":8609,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/vergleichstest-tesla-model-y-verarbeitungsmaengel-unkomfortabel-1/","title":"Vergleichstest: Tesla Model Y","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":3413,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/mazda-mx-5-rf-2-0/","title":"Mazda MX-5 RF 2.0 Kinenbi im Test","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":3077,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/mazda-mx-5-15-gegen-20-vergleichstest/","title":"Mazda MX-5 1.5 gegen 2.0","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":4564,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-q5-50-tdi-quattro-bmw-x3-xdrive30d/","title":"Audi Q5 50 TDI & BMW X3 xDrive30d","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":7570,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/skoda-kodiaq-kia-sorento-mazda-cx-60/technische-daten/","title":"Skoda Kodiaq, Kia Sorento, Mazda CX-60","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":true,"fetched":"2026-11-29","chars":19109,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/citroen-c5-aircross-mazda-cx-30-opel-grandland-x/technische-daten/","title":"Citroën C5 Aircross, Mazda CX-30, Opel Grandland X","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":true,"fetched":"2026-11-29","chars":18639,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/ford-focus-hyundai-i30-opel-astra/","title":"Ford Focus, Hyundai i30 und Opel Astra","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":6873,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/audi-q8-60-tfsi-e-quattro-porsche-cayenne-e-hybrid/","title":"Audi Q8 60 TFSI e und Porsche Cayenne E-Hybrid","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":7626,"warning":""},{"url":"https://www.auto-motor-und-sport.de/test/der-wichtigste-suv-vergleichstest-des-jahres-bmw-ix3-und-mercedes-glc-eq-gegen-audi-q6-e-tron-und-porsche-macan/","title":"BMW iX3 und Mercedes GLC EQ gegen Audi Q6 e-tron und Porsche Macan","cars":"","why":"","added":"2026-11-29","from":"refs","status":"got","used":false,"fetched":"2026-11-29","chars":12769,"warning":""}];
+const LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+const KEY_NAME = 'moose-admin-key'; // same key as the Autoview input page
+const keyStore = {
+  get() { try { return localStorage.getItem(KEY_NAME) || ''; } catch { return ''; } },
+  set(v) { try { v ? localStorage.setItem(KEY_NAME, v) : localStorage.removeItem(KEY_NAME); } catch {} },
+};
+let adminKey = keyStore.get();
+let state = 'todo';
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const LABEL = { todo: '받을 것', retry: '다시 받기', got: '받음' };
+
+function shown() {
+  const q = $('#q').value.trim().toLowerCase();
+  return ROWS.filter((r) => (state === 'all' || r.status === state) && (!q || [r.title, r.cars, r.url, r.why].join(' ').toLowerCase().includes(q)));
+}
+function render() {
+  const rows = shown();
+  document.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === state)));
+  $('#list').innerHTML = rows.length ? rows.map((r) => `<li class="row ${r.status}">
+    <div class="h"><span class="tag ${r.status}">${LABEL[r.status]}</span><span class="ttl">${esc(r.title)}</span>
+      ${r.guess ? '<span class="tag dim" title="기사 주소 뒤에 /technische-daten/을 붙인 주소예요. 없는 페이지면 GrabTxt가 확인 필요로 표시해요">주소 추정</span>' : ''}
+      ${r.used ? '<span class="tag dim">측정값 반영됨</span>' : ''}
+      ${r.fetched ? `<span class="tag dim">받은 날 ${esc(r.fetched)}</span>` : ''}</div>
+    ${r.cars ? `<div class="cars">${esc(r.cars)}</div>` : ''}
+    ${r.why || r.warning ? `<div class="why">${esc(r.why)}${r.warning && !r.why.includes('다시 받기') ? ` · GrabTxt: ${esc(r.warning)}` : ''}</div>` : ''}
+    <a class="u" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.url)}</a></li>`).join('') : '<li class="empty">이 상태의 기사가 없어요.</li>';
+  const n = (s) => ROWS.filter((r) => r.status === s).length;
+  $('#count').textContent = `받을 것 ${n('todo')} · 다시 받기 ${n('retry')} · 받음 ${n('got')}`;
+  $('#copy').disabled = !rows.some((r) => r.status !== 'got');
+}
+$('.seg').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { state = b.dataset.s; $('#copied').textContent = ''; render(); } });
+$('#q').addEventListener('input', render);
+$('#copy').addEventListener('click', async () => {
+  const rows = shown().filter((r) => r.status !== 'got');
+  const text = rows.map((r) => `- ${r.title} (${r.url})`).join('\n');
+  try { await navigator.clipboard.writeText(text); $('#copied').textContent = `${rows.length}개 복사했어요`; }
+  catch { $('#copied').textContent = '복사하지 못했어요'; }
+});
+
+// the key is checked against an existing owner API (401 = wrong key); this page itself stores nothing
+async function openList() {
+  let res = null;
+  try { res = await fetch('/api/tv', { cache: 'no-store', headers: adminKey ? { 'x-admin-key': adminKey } : {} }); } catch {}
+  if (res?.status === 401) return false;
+  $('#gate').hidden = true; $('#main').hidden = false;
+  render();
+  return true;
+}
+function showGate(msg) {
+  $('#main').hidden = true; $('#gate').hidden = false;
+  $('#gateErr').textContent = msg || '';
+  $('#key').focus();
+}
+$('#gateForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  adminKey = $('#key').value.trim();
+  if (!adminKey) return;
+  if (await openList()) keyStore.set(adminKey);
+  else showGate('관리자 키가 맞지 않아요');
+});
+(async () => {
+  // one-time link /ams#key=… stores the key on this device and drops it from the address bar
+  const hashKey = new URLSearchParams(location.hash.slice(1)).get('key');
+  if (hashKey) { adminKey = hashKey; history.replaceState(null, '', location.pathname); }
+  if (!LOCAL && !adminKey) return showGate();
+  if (await openList()) { if (hashKey) keyStore.set(hashKey); }
+  else { keyStore.set(''); adminKey = ''; showGate('관리자 키가 맞지 않아요'); }
+})();
+</script>
+</body>
+</html>

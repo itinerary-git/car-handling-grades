@@ -5,6 +5,7 @@ import { compareAutoview } from './autoview_compare.mjs';
 import { expandVideos, LEVELS } from './autoview_lib.mjs';
 import { loadQr, qrInputRows } from './qr_lib.mjs';
 import { loadTv, tvInputRows } from './tv_lib.mjs';
+import { amsWantedRows } from './ams_lib.mjs';
 
 const root = new URL('../', import.meta.url);
 const MIN_KMH = 78; // user rule: drop cars at or below 77 km/h
@@ -21,6 +22,8 @@ const qrMeasuredIds = new Set(qrMeasured.map((q) => q.id));
 const QR_MIN = { dry: 102, wet: 78 }; // user rule 2026-11-22: shown if dry >= 102 OR wet >= 78
 // Teknikens Värld moose-test speeds (highest pass without hitting a cone), placed by the car's own specs
 const tvData = loadTv();
+// auto motor und sport 18 m slalom / double lane change (with ESP), from articles the owner grabbed (data/raw/refs) -> data/ams_tests.json
+const amsData = JSON.parse(fs.readFileSync(new URL('data/ams_tests.json', root), 'utf8'));
 const TV_MIN_KMH = 74; // user rule 2026-11-22: show Teknikens Värld cars at 74 km/h or more only (was 73)
 const wbBin = (w) => (w < 2600 ? 0 : w >= 3000 ? 5 : Math.floor((w - 2600) / 100) + 1);
 const gcBin = (g) => (g < 150 ? 0 : g < 175 ? 1 : g < 200 ? 2 : 3);
@@ -91,6 +94,29 @@ const cells = grid.map((row, i) =>
         const best = Math.max(0, ...inCell.map((q) => q.kmh));
         return inCell.filter((q) => q.kmh === best).map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id }));
       })(),
+      // user rule 2026-11-29: auto motor und sport, no minimum speed, only the cell's top slalom car and top lane-change car (ties all);
+      // a car tested twice keeps its faster test only
+      am: (() => {
+        const inCell = amsData.filter((q) => wbBin(q.wb) === i && gcBin(q.gc) === j);
+        const sl = Math.max(0, ...inCell.map((q) => q.slalom_kmh || 0));
+        const ln = Math.max(0, ...inCell.map((q) => q.lane_kmh || 0));
+        const seen = new Set();
+        return inCell
+          .filter((q) => (q.slalom_kmh && q.slalom_kmh === sl) || (q.lane_kmh && q.lane_kmh === ln))
+          .sort((a, b) => (b.slalom_kmh || 0) - (a.slalom_kmh || 0) || (b.lane_kmh || 0) - (a.lane_kmh || 0))
+          .filter((q) => !seen.has(q.car.replace(/s*(d{4})$/, '')) && seen.add(q.car.replace(/s*(d{4})$/, '')))
+          .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' }));
+      })(),
+      // agility view (user rule 2026-11-29): auto motor und sport 18 m slalom (with ESP), the cell's fastest only (ties all, no minimum)
+      as: (() => {
+        const inCell = amsData.filter((q) => q.slalom_kmh && wbBin(q.wb) === i && gcBin(q.gc) === j);
+        const best = Math.max(0, ...inCell.map((q) => q.slalom_kmh));
+        const seen = new Set();
+        return inCell
+          .filter((q) => q.slalom_kmh === best)
+          .filter((q) => !seen.has(q.car.replace(/s*(d{4})$/, '')) && seen.add(q.car.replace(/s*(d{4})$/, '')))
+          .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' }));
+      })(),
       // agility view (user rule 2026-11-29): Quattroruote dry lane change in a curve, 102 km/h or more, the cell's fastest only (ties all)
       qa: (() => {
         const inCell = qrMeasured.filter((q) => q.dry_kmh >= QR_MIN.dry && wbBin(q.wb) === i && gcBin(q.gc) === j);
@@ -133,6 +159,7 @@ const changelog = rdj('data/changelog.json', []).slice(0, 12).map((e) => {
   if (e.peersAdded.length) parts.push(`비교 평가 추가: ${e.peersAdded.map(escH).join(', ')}`);
   if (e.qmAdded?.length) parts.push(`Quattroruote 측정값 추가: ${e.qmAdded.map(escH).join(', ')}`);
   if (e.tmAdded?.length) parts.push(`Teknikens Värld 측정값 추가 ${e.tmAdded.length}대 (칸마다 가장 빠른 차만 표시)`);
+  if (e.amAdded?.length) parts.push(`auto motor und sport 측정값 추가 ${e.amAdded.length}대 (칸마다 슬라럼 1위·차선 변경 1위만 표시)`);
   if (e.avAdded?.length) parts.push(`오토뷰 비교 추가: ${e.avAdded.map(escH).join(', ')}`);
   return `<li><span class="cl-date">${e.date}</span> ${parts.join(' · ') || '첫 공개'}</li>`;
 }).join('');
@@ -179,7 +206,7 @@ fs.writeFileSync(new URL('public/autoview.html', root), avTpl
 
 // owner-only Quattroruote / Teknikens Värld input pages (site store api/qr.js, api/tv.js; local store via serve.mjs)
 const inline = (o) => JSON.stringify(o).replace(/</g, String.fromCharCode(92) + 'u003c'); // no '</script>' inside the inline JSON
-for (const [tpl, out, rows] of [['report/qr_input_template.html', 'public/quattroruote.html', qrInputRows()], ['report/tv_input_template.html', 'public/teknikens.html', tvInputRows()]]) {
+for (const [tpl, out, rows] of [['report/qr_input_template.html', 'public/quattroruote.html', qrInputRows()], ['report/tv_input_template.html', 'public/teknikens.html', tvInputRows()], ['report/ams_input_template.html', 'public/ams.html', amsWantedRows()]]) {
   fs.writeFileSync(new URL(out, root), fs.readFileSync(new URL(tpl, root), 'utf8').replace('/*DATA*/[]', () => inline(rows)));
 }
 
@@ -188,5 +215,7 @@ console.log('cars', total, 'filled cells', filled, '| autoview rated', av.rated,
 if (av.unmapped.length) console.log('autoview: no specs in data/autoview_cars.json for', av.unmapped.join(', '));
 console.log('quattroruote speeds shown', cells.flat().reduce((n, c) => n + c.qm.length, 0), 'of', qrMeasured.length);
 console.log('teknikens speeds shown', cells.flat().reduce((n, c) => n + c.tv.length, 0), 'of', tvData.measured.length);
+{ const w = amsWantedRows(); console.log('ams articles to grab', w.filter((r) => r.status === 'todo').length, 'retry', w.filter((r) => r.status === 'retry').length, 'got', w.filter((r) => r.status === 'got').length); }
+console.log('ams speeds shown', cells.flat().reduce((n, c) => n + c.am.length, 0), 'of', amsData.length);
 if (tvData.unmapped.length) console.log('teknikens: no specs in data/tv_cars.json for', tvData.unmapped.join(', '));
 if (qrData.unmapped.length) console.log('quattroruote: no specs in data/qr_cars.json for', qrData.unmapped.join(', '));

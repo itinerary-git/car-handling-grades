@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-11-29",
+  "initial": false,
+  "added": [],
+  "removed": [],
+  "qrAdded": [],
+  "peersAdded": [],
+  "avAdded": [],
+  "qmAdded": [],
+  "tmAdded": [],
+  "amAdded": [
+   "Alfa Romeo Stelvio Q4 2.2 Diesel Veloce (2020 부분변경)",
+   "Porsche Cayenne Coupé Turbo E-Hybrid GT 패키지 (E3, 2024)",
+   "Audi RS Q8 TFSI quattro 441 kW (2024 부분변경)",
+   "BMW X6 M Competition (F96 부분변경, 2024)",
+   "Range Rover Sport P635 SV Edition One (L461, 2024)",
+   "Mercedes-AMG GLE 63 S 4MATIC+ Coupé (C167 부분변경, 2024)",
+   "Citroën C5 Aircross PureTech 130 Feel (2019)",
+   "Mazda CX-30 G 2.0 M Hybrid Selection (2019)",
+   "Mazda CX-30 G 2.0 M Hybrid 150 Selection (2022)",
+   "Opel Grandland X 1.2 DI Turbo Innovation (2019)",
+   "Opel Grandland X 1.2 DI Turbo Innovation (2018)",
+   "Peugeot 3008 PureTech 130 Allure (P84, 2018)",
+   "Skoda Karoq 1.5 TSI Style (2022 부분변경)",
+   "Kia XCeed 1.5 T-GDI Black Xdition (2022)",
+   "Renault Captur TCe 140 R.S. Line (2세대, 2022)",
+   "Skoda Kodiaq 2.0 TDI 4x4 SportLine (2세대, 2024)",
+   "Kia Sorento 2.2 CRDi AWD Platinum (MQ4 부분변경, 2024)",
+   "Mazda CX-60 e-Skyactiv D 254 AWD Takumi (2024)",
+   "Tesla Model 3 Performance (2019)",
+   "BMW 330i M Sport (G20, 2019)"
+  ]
+ },
+ {
   "date": "2026-11-16",
   "initial": false,
   "added": [],
