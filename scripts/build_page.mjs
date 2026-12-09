@@ -104,7 +104,7 @@ const cells = grid.map((row, i) =>
         return inCell
           .filter((q) => (q.slalom_kmh && q.slalom_kmh === sl) || (q.lane_kmh && q.lane_kmh === ln))
           .sort((a, b) => (b.slalom_kmh || 0) - (a.slalom_kmh || 0) || (b.lane_kmh || 0) - (a.lane_kmh || 0))
-          .filter((q) => !seen.has(q.car.replace(/s*(d{4})$/, '')) && seen.add(q.car.replace(/s*(d{4})$/, '')))
+          .filter((q) => !seen.has(q.car.replace(/\s*\([^)]*\)$/, '')) && seen.add(q.car.replace(/\s*\([^)]*\)$/, '')))
           .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' }));
       })(),
       // agility view (user rule 2026-11-29): auto motor und sport 18 m slalom (with ESP), the cell's fastest only (ties all, no minimum)
@@ -114,7 +114,7 @@ const cells = grid.map((row, i) =>
         const seen = new Set();
         return inCell
           .filter((q) => q.slalom_kmh === best)
-          .filter((q) => !seen.has(q.car.replace(/s*(d{4})$/, '')) && seen.add(q.car.replace(/s*(d{4})$/, '')))
+          .filter((q) => !seen.has(q.car.replace(/\s*\([^)]*\)$/, '')) && seen.add(q.car.replace(/\s*\([^)]*\)$/, '')))
           .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' }));
       })(),
       // agility view (user rule 2026-11-29): Quattroruote dry lane change in a curve, 102 km/h or more, the cell's fastest only (ties all)

@@ -3093,6 +3093,22 @@
      "gc": 0
     },
     {
+     "name": "Polestar 2 Long range Dual motor Performance Pack (2022-2023)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2735,
+     "ground_clearance_mm": 146,
+     "gc_source": "verified (Polestar 제원: 퍼포먼스 팩 앞 146mm, 기본 151mm)",
+     "weight_kg": null,
+     "tires": {
+      "raw": "245/40 R20 99V / 245/40 R20 99V Continental ContiSportContact6 XL PO",
+      "size": "245/40 R20 99V / 245/40 R20 99V",
+      "model": "Continental ContiSportContact6 XL PO"
+     },
+     "km77": "https://www.km77.com/coches/polestar/2/2020/mediciones-propias",
+     "wb": 2,
+     "gc": 0
+    },
+    {
      "name": "Mercedes-Benz A 250 e (2022-2025)",
      "moose_kmh": 73,
      "wheelbase_mm": 2729,
@@ -3267,22 +3283,6 @@
       "model": "Bridgestone Turanza T005"
      },
      "km77": "https://www.km77.com/coches/mercedes/eqa/2021/mediciones-propias",
-     "wb": 2,
-     "gc": 1
-    },
-    {
-     "name": "Polestar 2 Long range Dual motor Performance Pack (2022-2023)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2735,
-     "ground_clearance_mm": 151,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": null,
-     "tires": {
-      "raw": "245/40 R20 99V / 245/40 R20 99V Continental ContiSportContact6 XL PO",
-      "size": "245/40 R20 99V / 245/40 R20 99V",
-      "model": "Continental ContiSportContact6 XL PO"
-     },
-     "km77": "https://www.km77.com/coches/polestar/2/2020/mediciones-propias",
      "wb": 2,
      "gc": 1
     },

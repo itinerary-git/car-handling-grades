@@ -11,7 +11,7 @@ const all = process.argv.includes("--all");
 const WANT = /^(Radstand|Bodenfreiheit|Leergewicht Testwagen|Slalom 18 m|Doppelter Spurwechsel|Spurwechsel|Reifen: vorn|Reifenmarke|Testdatum|Baujahr|Antriebsart|Antrieb)/;
 const out = [];
 for (const f of fs.readdirSync(dir)) {
-  if (!f.endsWith('.txt') || /^(index-)?2026/.test(f)) continue;
+  if (!/\.(txt|md)$/.test(f) || /^(index-)?2026/.test(f)) continue;
   const lines = fs.readFileSync(new URL(f, dir), 'utf8').split(/\r?\n/);
   const url = (lines.find(l => l.startsWith('url:')) || '').replace(/^url:\s*"?|"$/g, '');
   let header = null; const recs = {};

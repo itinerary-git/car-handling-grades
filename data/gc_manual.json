@@ -273,8 +273,8 @@
   "gc_source": "manufacturer (estimate, unverified)"
  },
  "Polestar 2 Long range Dual motor Performance Pack (2022-2023)": {
-  "ground_clearance_mm": 151,
-  "gc_source": "manufacturer (estimate, unverified)"
+  "ground_clearance_mm": 146,
+  "gc_source": "verified (Polestar 제원: 퍼포먼스 팩 앞 146mm, 기본 151mm)"
  },
  "Mercedes-Benz A 250 e (2022-2025)": {
   "ground_clearance_mm": 130,
