@@ -13,7 +13,8 @@
   "wb": 2875,
   "gc": 140,
   "gc_source": "estimate (2021 SR+: CarExpert · cars-data · ArenaEV 140mm)",
-  "km77": "KM77: Long Range AWD (2018-2020) 83km/h"
+  "km77": "KM77: Long Range AWD (2018-2020) 83km/h",
+  "drive": "R"
  },
  "2PTOBc883zg": {
   "car": "Ford Mustang Mach-E (2021)",
@@ -38,7 +39,8 @@
   "wb": 2857,
   "gc": 120,
   "gc_source": "verified (BMW 2021-03 보도자료 M3 Competition 120mm)",
-  "km77": ""
+  "km77": "",
+  "drive": "R"
  },
  "gz76gNfNx1A": {
   "car": "Subaru Outback 2.5 4WD Touring (6세대, 2023)",

@@ -93,12 +93,12 @@ const cells = grid.map((row, i) =>
         .sort((a, b) => b.wet_kmh - a.wet_kmh || tieOrder(a, b))
         .slice(0, 1)
         .map(qrOut),
-      // user rule: only the fastest Teknikens Värld car(s) of the cell
-      tv: (() => {
-        const inCell = tvData.measured.filter((q) => q.kmh >= TV_MIN_KMH && wbBin(q.wb) === i && gcBin(q.gc) === j);
-        const best = Math.max(0, ...inCell.map((q) => q.kmh));
-        return inCell.filter((q) => q.kmh === best).map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id }));
-      })(),
+      // user rule 2026-12-10: Teknikens Värld, 74 km/h or more, the cell's top car only (1 car, tieOrder)
+      tv: tvData.measured
+        .filter((q) => q.kmh >= TV_MIN_KMH && wbBin(q.wb) === i && gcBin(q.gc) === j)
+        .sort((a, b) => b.kmh - a.kmh || tieOrder(a, b))
+        .slice(0, 1)
+        .map(qrOut),
       // stability view (user rule 2026-12-10): auto motor und sport double lane change (ESP on), no minimum, the cell's top car only (1 car, tieOrder)
       am: amsData
         .filter((q) => q.lane_kmh && wbBin(q.wb) === i && gcBin(q.gc) === j)
