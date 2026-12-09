@@ -1,0 +1,17 @@
+{
+ "_note": "KM77 차의 구동 방식(같은 바디코드에 2륜 버전이 있으면 그 방식 R/F, 없으면 A). 칸 1위 동률을 가를 때만 쓴다(사용자 지시 2026-12-10).",
+ "Porsche 911 Turbo S Coupé (2015-2018)": "R",
+ "Porsche 911 Turbo S Coupé (2025)": "R",
+ "SEAT Arona 1.0 TSI 81 kW (110 CV) DSG X-Perience Plus (2021-2022)": "F",
+ "Ford Fiesta Active+ 1.5 TDCi 88 kW (120 CV) S/S (2018-2019)": "F",
+ "Ford Puma ST 1.5 EcoBoost 147 kW (200 CV) (2020-2022)": "F",
+ "Citroën ë-C3 Max Eléctrico 113cv (44 kWh) (2023)": "F",
+ "Audi Q6 e-tron quattro S line (2024-2025)": "R",
+ "Porsche Cayenne Turbo E-Hybrid Coupé (2023-2025)": "A",
+ "Audi Q5 2.0 TDI 140 kW (190 CV) quattro-ultra S tronic 7 vel. (2016-2018)": "F",
+ "BMW X3 xDrive20d xLine (2021-2024)": "R",
+ "KIA Stinger 3.3 T-GDI 276 kW (370 CV) GT 4x4 (2017-2018)": "R",
+ "Tesla Model S Plaid (2021-2025)": "R",
+ "BMW 320d Gran Turismo Aut. (2016-2018)": "R",
+ "KIA EV6 GT-line 168 kW (229 CV) 77 kWh RWD (2021-2025)": "R"
+}

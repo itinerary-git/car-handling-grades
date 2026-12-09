@@ -6,6 +6,7 @@ const rd = (p) => JSON.parse(fs.readFileSync(new URL(p, import.meta.url), 'utf8'
 const cars = rd('../data/km77_dedup.json');
 const manual = rd('../data/gc_manual.json');
 const tires = fs.existsSync(new URL('../data/km77_tires.json', import.meta.url)) ? rd('../data/km77_tires.json') : {};
+const drive = fs.existsSync(new URL('../data/km77_drive.json', import.meta.url)) ? rd('../data/km77_drive.json') : {};
 const extra = fs.existsSync(new URL('../data/extra_cars.json', import.meta.url)) ? rd('../data/extra_cars.json') : [];
 
 export const WB = ['~2599', '2600~2699', '2700~2799', '2800~2899', '2900~2999', '3000~'];
@@ -28,14 +29,17 @@ for (const c of [...cars, ...extra]) {
     ground_clearance_mm: gc,
     gc_source: useManual ? m.gc_source : c.gc_source || (c.ground_clearance_mm ? 'km77' : m.gc_source),
     weight_kg: c.weight_kg || m.weight_kg || null,
+    drive: drive[c.version.replace(/&amp;/g, '&')] || drive[c.version] || null,
     tires: (c.k && tires[c.k]) || c.tires || null,
     km77: c.k ? 'https://www.km77.com' + c.k : c.source,
     wb: wbBin(wb),
     gc: gcBin(gc),
   });
 }
-// same speed: lighter car first, unknown weight last (user rule 2026-11-28)
-const byRank = (a, b) => b.moose_kmh - a.moose_kmh || (a.weight_kg || Infinity) - (b.weight_kg || Infinity);
+// same speed (user rule 2026-12-10, same order as the Autoview pick): drivetrain RWD > FWD > AWD (data/km77_drive.json, unknown last),
+// then the shorter wheelbase, then the lighter car (unknown weight last)
+const DRV = { R: 0, F: 1, A: 2 };
+const byRank = (a, b) => b.moose_kmh - a.moose_kmh || (DRV[a.drive] ?? 3) - (DRV[b.drive] ?? 3) || a.wheelbase_mm - b.wheelbase_mm || (a.weight_kg || Infinity) - (b.weight_kg || Infinity);
 const grid = WB.map((_, i) => GC.map((_, j) => rows.filter((r) => r.wb === i && r.gc === j).sort(byRank)));
 fs.writeFileSync(new URL('../data/grades.json', import.meta.url), JSON.stringify({ WB, GC, grid }, null, 1));
 

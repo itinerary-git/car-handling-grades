@@ -34,7 +34,8 @@
   "wb": 2738,
   "gc": 177,
   "gc_source": "km77",
-  "km77": "KM77: 같은 차 79km/h"
+  "km77": "KM77: 같은 차 79km/h",
+  "drive": "F"
  },
  "Jpf8_CL00rs": {
   "car": "Renault 4 E-Tech (2025)",
@@ -84,7 +85,8 @@
   "wb": 2787,
   "gc": 188,
   "gc_source": "km77",
-  "km77": "KM77: 같은 세대 408 PureTech 130 72km/h"
+  "km77": "KM77: 같은 세대 408 PureTech 130 72km/h",
+  "drive": "F"
  },
  "nN693Cnv6j8": {
   "car": "Audi Q8 e-tron (2023)",

@@ -73,6 +73,11 @@ const SHORT = [
 ];
 const short = (n) => (SHORT.find(([re]) => re.test(n)) || [null, n.replace(/\s*\(\d{4}[^)]*\)\s*$/, '')])[1];
 
+// same-speed order shared by KM77 / Quattroruote picks (user rule 2026-12-10, same as the Autoview pick):
+// drivetrain RWD > FWD > AWD (unknown last), then the shorter wheelbase, then the lighter car
+const DRV = { R: 0, F: 1, A: 2 };
+const tieOrder = (x, y) => (DRV[x.drive] ?? 3) - (DRV[y.drive] ?? 3) || (x.wb ?? 1e9) - (y.wb ?? 1e9) || (x.kg ?? 1e9) - (y.kg ?? 1e9);
+const qrOut = (q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id });
 const cells = grid.map((row, i) =>
   row.map((c, j) => {
     const top = c[0]?.moose_kmh;
@@ -82,12 +87,12 @@ const cells = grid.map((row, i) =>
       // user rule 2026-11-15: a video with measured speeds shows only the measured values, not the expected (amber dashed) note
       qr: qrExpected.filter((q) => q.cell === `W${i + 1}G${j + 1}` && !qrMeasuredIds.has((q.url.match(/v=([\w-]{11})/) || [])[1])),
       av: av.cells[i][j],
+      // stability view (user rule 2026-12-10): Quattroruote wet double lane change, 78 km/h or more, the cell's top car only (1 car, tieOrder)
       qm: qrMeasured
-        .filter((q) => (q.dry_kmh >= QR_MIN.dry || q.wet_kmh >= QR_MIN.wet) && wbBin(q.wb) === i && gcBin(q.gc) === j)
-        // user rule 2026-11-15: only the cell's top dry-lane-change car and top wet-double-lane-change car (ties all)
-        .filter((q, _, all) => q.dry_kmh === Math.max(...all.map((o) => o.dry_kmh)) || q.wet_kmh === Math.max(...all.map((o) => o.wet_kmh)))
-        .sort((a, b) => b.wet_kmh - a.wet_kmh || b.dry_kmh - a.dry_kmh)
-        .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id })),
+        .filter((q) => q.wet_kmh >= QR_MIN.wet && wbBin(q.wb) === i && gcBin(q.gc) === j)
+        .sort((a, b) => b.wet_kmh - a.wet_kmh || tieOrder(a, b))
+        .slice(0, 1)
+        .map(qrOut),
       // user rule: only the fastest Teknikens Värld car(s) of the cell
       tv: (() => {
         const inCell = tvData.measured.filter((q) => q.kmh >= TV_MIN_KMH && wbBin(q.wb) === i && gcBin(q.gc) === j);
@@ -117,13 +122,14 @@ const cells = grid.map((row, i) =>
           .filter((q) => !seen.has(q.car.replace(/\s*\([^)]*\)$/, '')) && seen.add(q.car.replace(/\s*\([^)]*\)$/, '')))
           .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' }));
       })(),
-      // agility view (user rule 2026-11-29): Quattroruote dry lane change in a curve, 102 km/h or more, the cell's fastest only (ties all)
-      qa: (() => {
-        const inCell = qrMeasured.filter((q) => q.dry_kmh >= QR_MIN.dry && wbBin(q.wb) === i && gcBin(q.gc) === j);
-        const best = Math.max(0, ...inCell.map((q) => q.dry_kmh));
-        return inCell.filter((q) => q.dry_kmh === best).map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id }));
-      })(),
-      winners: c.filter((r) => r.moose_kmh === top).map((r) => short(r.name)),
+      // agility view (user rule 2026-12-10): Quattroruote dry lane change in a curve, 102 km/h or more, the cell's top car only (1 car, tieOrder)
+      qa: qrMeasured
+        .filter((q) => q.dry_kmh >= QR_MIN.dry && wbBin(q.wb) === i && gcBin(q.gc) === j)
+        .sort((a, b) => b.dry_kmh - a.dry_kmh || tieOrder(a, b))
+        .slice(0, 1)
+        .map(qrOut),
+      // user rule 2026-12-10: the cell's top KM77 car only (same speed: grade.mjs byRank order)
+      winners: c.length ? [short(c[0].name)] : [],
       top: top ?? null,
       list: c.slice(0, 6).map((r) => ({
         name: r.name,

@@ -23,6 +23,7 @@
      "ground_clearance_mm": 114,
      "gc_source": "estimate (991.2 Turbo S: CarExpert 2019 114mm, 991.1 115mm)",
      "weight_kg": 1675,
+     "drive": "R",
      "tires": {
       "raw": "245/35 R20 91Y / 305/30 R20 103Y Pirelli PZero",
       "size": "245/35 R20 91Y / 305/30 R20 103Y",
@@ -39,6 +40,7 @@
      "ground_clearance_mm": 124,
      "gc_source": "estimate (992.2 값 없음, 992.1 Turbo S CarExpert 124–126mm)",
      "weight_kg": 1815,
+     "drive": "R",
      "tires": {
       "raw": "255/35 R20 97Y / 325/30 R21 108Y Pirelli PZero R NA2",
       "size": "255/35 R20 97Y / 325/30 R21 108Y",
@@ -55,6 +57,7 @@
      "ground_clearance_mm": 124,
      "gc_source": "estimate (2016–19 124 Spider: Autofiles 124mm)",
      "weight_kg": 1125,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 84W / 205/45 R17 84W Bridgestone Potenza S001",
       "size": "205/45 R17 84W / 205/45 R17 84W",
@@ -65,44 +68,13 @@
      "gc": 0
     },
     {
-     "name": "Honda Jazz 1.5 i-VTEC Dynamic (2018-2018)",
-     "moose_kmh": 80,
-     "wheelbase_mm": 2530,
-     "ground_clearance_mm": 110,
-     "gc_source": "estimate (2018 Jazz 1.5 Dynamic(유럽): cars-data · auto-data 110mm / 호주 사양 135–137mm)",
-     "weight_kg": 1104,
-     "tires": {
-      "raw": "185/55 R16 83H / 185/55 R16 83H Dunlop SP Sport 2030",
-      "size": "185/55 R16 83H / 185/55 R16 83H",
-      "model": "Dunlop SP Sport 2030"
-     },
-     "km77": "https://www.km77.com/coches/honda/jazz/2018/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
-     "name": "Skoda Fabia 1.0 TSI 70 kW (95 CV) Style (2018-2019)",
-     "moose_kmh": 80,
-     "wheelbase_mm": 2470,
-     "ground_clearance_mm": 133,
-     "gc_source": "estimate (Fabia 3세대 부분변경 2018–21: CarExpert · vehiclesizes 133mm)",
-     "weight_kg": 1121,
-     "tires": {
-      "raw": "215/45 R16 86H / 215/45 R16 86H Kumho Ecsta HS51",
-      "size": "215/45 R16 86H / 215/45 R16 86H",
-      "model": "Kumho Ecsta HS51"
-     },
-     "km77": "https://www.km77.com/coches/skoda/fabia/2019/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
      "name": "Alpine A110 S (2022-2025)",
      "moose_kmh": 80,
      "wheelbase_mm": 2419,
      "ground_clearance_mm": 126,
      "gc_source": "estimate (2022 A110 S: CarsGuide 126mm)",
      "weight_kg": 1184,
+     "drive": null,
      "tires": {
       "raw": "215/40 R18 89Y XL / 245/40 R18 97Y XL Michelin Pilot Sport Cup 2",
       "size": "215/40 R18 89Y XL / 245/40 R18 97Y XL",
@@ -113,12 +85,64 @@
      "gc": 0
     },
     {
+     "name": "Porsche 911 Carrera 4S Coupé (2018-2020)",
+     "moose_kmh": 80,
+     "wheelbase_mm": 2450,
+     "ground_clearance_mm": 121,
+     "gc_source": "estimate (992 2019–: CarExpert 911 121mm, Carrera S 123–126mm, Porsche Fairfield 110–112mm)",
+     "weight_kg": 1640,
+     "drive": null,
+     "tires": {
+      "raw": "245/35 R20 95Y NA0 XL / 305/30 R21 104Y NA0 XL Goodyear Eagle F1 Asymmetric 3",
+      "size": "245/35 R20 95Y NA0 XL / 305/30 R21 104Y NA0 XL",
+      "model": "Goodyear Eagle F1 Asymmetric 3"
+     },
+     "km77": "https://www.km77.com/coches/porsche/911/2019/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "Skoda Fabia 1.0 TSI 70 kW (95 CV) Style (2018-2019)",
+     "moose_kmh": 80,
+     "wheelbase_mm": 2470,
+     "ground_clearance_mm": 133,
+     "gc_source": "estimate (Fabia 3세대 부분변경 2018–21: CarExpert · vehiclesizes 133mm)",
+     "weight_kg": 1121,
+     "drive": null,
+     "tires": {
+      "raw": "215/45 R16 86H / 215/45 R16 86H Kumho Ecsta HS51",
+      "size": "215/45 R16 86H / 215/45 R16 86H",
+      "model": "Kumho Ecsta HS51"
+     },
+     "km77": "https://www.km77.com/coches/skoda/fabia/2019/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "Porsche 718 Boxster S PDK (2016-2018)",
+     "moose_kmh": 80,
+     "wheelbase_mm": 2475,
+     "ground_clearance_mm": 131,
+     "gc_source": "estimate (2016 718 Boxster S: CarsGuide 131mm, autoevolution 132mm)",
+     "weight_kg": 1460,
+     "drive": null,
+     "tires": {
+      "raw": "235/35 ZR 20 (88Y) / 265/35 ZR 20 (95Y) Pirelli PZero",
+      "size": "235/35 ZR 20 (88Y) / 265/35 ZR 20 (95Y)",
+      "model": "Pirelli PZero"
+     },
+     "km77": "https://www.km77.com/coches/porsche/718/2016/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
      "name": "Ford Fiesta 5p ST 1.5 EcoBoost 147 kW (200 CV) (2018-2021)",
      "moose_kmh": 80,
      "wheelbase_mm": 2493,
      "ground_clearance_mm": 126,
      "gc_source": "verified (Ford 유럽 Fiesta ST 기술 제원 126mm(빈 차))",
      "weight_kg": 1283,
+     "drive": null,
      "tires": {
       "raw": "205/40 ZR18 86Y / 205/40 ZR18 86Y Michelin Pilot Super Sport",
       "size": "205/40 ZR18 86Y / 205/40 ZR18 86Y",
@@ -129,12 +153,64 @@
      "gc": 0
     },
     {
+     "name": "Honda Jazz 1.5 i-VTEC Dynamic (2018-2018)",
+     "moose_kmh": 80,
+     "wheelbase_mm": 2530,
+     "ground_clearance_mm": 110,
+     "gc_source": "estimate (2018 Jazz 1.5 Dynamic(유럽): cars-data · auto-data 110mm / 호주 사양 135–137mm)",
+     "weight_kg": 1104,
+     "drive": null,
+     "tires": {
+      "raw": "185/55 R16 83H / 185/55 R16 83H Dunlop SP Sport 2030",
+      "size": "185/55 R16 83H / 185/55 R16 83H",
+      "model": "Dunlop SP Sport 2030"
+     },
+     "km77": "https://www.km77.com/coches/honda/jazz/2018/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "Renault 5 E-Tech iconic cinq 110 kW (150 CV) 52 kWh (2024)",
+     "moose_kmh": 80,
+     "wheelbase_mm": 2540,
+     "ground_clearance_mm": 145,
+     "gc_source": "estimate (2024 R5 E-Tech: Autotijd · cars-data · vehiclesizes 145mm)",
+     "weight_kg": 1532,
+     "drive": null,
+     "tires": {
+      "raw": "195/55 R18 93H / 195/55 R18 93H Continental EcoContact 6Q",
+      "size": "195/55 R18 93H / 195/55 R18 93H",
+      "model": "Continental EcoContact 6Q"
+     },
+     "km77": "https://www.km77.com/coches/renault/5/2025/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "Toyota GR Yaris RZ (2020-2024)",
+     "moose_kmh": 80,
+     "wheelbase_mm": 2560,
+     "ground_clearance_mm": 124,
+     "gc_source": "verified (Toyota 제원표 124mm, Autotijd · CarsGuide · CarExpert 124mm)",
+     "weight_kg": 1355,
+     "drive": null,
+     "tires": {
+      "raw": "225/40 R18 92Y / 225/40 R18 92Y Michelin Pilot Sport 4S",
+      "size": "225/40 R18 92Y / 225/40 R18 92Y",
+      "model": "Michelin Pilot Sport 4S"
+     },
+     "km77": "https://www.km77.com/coches/toyota/yaris/2020/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
      "name": "MINI Cooper S 5 puertas (2014-2017)",
      "moose_kmh": 80,
      "wheelbase_mm": 2567,
      "ground_clearance_mm": 146,
      "gc_source": "verified (F55 5도어: MINI 2016-03 보도자료 146mm, CarExpert 2015 Cooper S 146mm)",
      "weight_kg": 1295,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 88Y / 205/45 R17 88Y Pirelli PZero",
       "size": "205/45 R17 88Y / 205/45 R17 88Y",
@@ -151,6 +227,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "estimate (2017 GT86: CarExpert · CarsGuide 130mm, 북미 124mm)",
      "weight_kg": 1297,
+     "drive": null,
      "tires": {
       "raw": "215/45 R17 / 215/45 R17 Michelin Primacy HP",
       "size": "215/45 R17 / 215/45 R17",
@@ -161,66 +238,19 @@
      "gc": 0
     },
     {
-     "name": "Toyota GR Yaris RZ (2020-2024)",
-     "moose_kmh": 80,
-     "wheelbase_mm": 2560,
-     "ground_clearance_mm": 124,
-     "gc_source": "verified (Toyota 제원표 124mm, Autotijd · CarsGuide · CarExpert 124mm)",
-     "weight_kg": 1355,
+     "name": "Abarth 500e Turismo (2023)",
+     "moose_kmh": 79,
+     "wheelbase_mm": 2322,
+     "ground_clearance_mm": 130,
+     "gc_source": "estimate (2023 Abarth 500e: CarsGuide · CarExpert 130mm / EVKX · ConceptCarz 114mm)",
+     "weight_kg": 1485,
+     "drive": null,
      "tires": {
-      "raw": "225/40 R18 92Y / 225/40 R18 92Y Michelin Pilot Sport 4S",
-      "size": "225/40 R18 92Y / 225/40 R18 92Y",
-      "model": "Michelin Pilot Sport 4S"
+      "raw": "205/40 R18 86H / 205/40 R18 86H Bridgestone Potenza Sport Entilen",
+      "size": "205/40 R18 86H / 205/40 R18 86H",
+      "model": "Bridgestone Potenza Sport Entilen"
      },
-     "km77": "https://www.km77.com/coches/toyota/yaris/2020/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
-     "name": "Porsche 718 Boxster S PDK (2016-2018)",
-     "moose_kmh": 80,
-     "wheelbase_mm": 2475,
-     "ground_clearance_mm": 131,
-     "gc_source": "estimate (2016 718 Boxster S: CarsGuide 131mm, autoevolution 132mm)",
-     "weight_kg": 1460,
-     "tires": {
-      "raw": "235/35 ZR 20 (88Y) / 265/35 ZR 20 (95Y) Pirelli PZero",
-      "size": "235/35 ZR 20 (88Y) / 265/35 ZR 20 (95Y)",
-      "model": "Pirelli PZero"
-     },
-     "km77": "https://www.km77.com/coches/porsche/718/2016/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
-     "name": "Renault 5 E-Tech iconic cinq 110 kW (150 CV) 52 kWh (2024)",
-     "moose_kmh": 80,
-     "wheelbase_mm": 2540,
-     "ground_clearance_mm": 145,
-     "gc_source": "estimate (2024 R5 E-Tech: Autotijd · cars-data · vehiclesizes 145mm)",
-     "weight_kg": 1532,
-     "tires": {
-      "raw": "195/55 R18 93H / 195/55 R18 93H Continental EcoContact 6Q",
-      "size": "195/55 R18 93H / 195/55 R18 93H",
-      "model": "Continental EcoContact 6Q"
-     },
-     "km77": "https://www.km77.com/coches/renault/5/2025/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
-     "name": "Porsche 911 Carrera 4S Coupé (2018-2020)",
-     "moose_kmh": 80,
-     "wheelbase_mm": 2450,
-     "ground_clearance_mm": 121,
-     "gc_source": "estimate (992 2019–: CarExpert 911 121mm, Carrera S 123–126mm, Porsche Fairfield 110–112mm)",
-     "weight_kg": 1640,
-     "tires": {
-      "raw": "245/35 R20 95Y NA0 XL / 305/30 R21 104Y NA0 XL Goodyear Eagle F1 Asymmetric 3",
-      "size": "245/35 R20 95Y NA0 XL / 305/30 R21 104Y NA0 XL",
-      "model": "Goodyear Eagle F1 Asymmetric 3"
-     },
-     "km77": "https://www.km77.com/coches/porsche/911/2019/mediciones-propias",
+     "km77": "https://www.km77.com/coches/abarth/500/2023/mediciones-propias",
      "wb": 0,
      "gc": 0
     },
@@ -231,6 +261,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "estimate (Opel 공식 자료에 지상고 항목 없음(Opel 독일 2024 가격·기술 데이터, Vauxhall UK 가이드, Opel 칠레 제원표) / cars-data 2023 · Witness · Caroom 140mm, auto-data 140–160mm)",
      "weight_kg": 1175,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 88H / 205/45 R17 88H Michelin Primacy 4",
       "size": "205/45 R17 88H / 205/45 R17 88H",
@@ -247,6 +278,7 @@
      "ground_clearance_mm": 136,
      "gc_source": "estimate (2019 A1 Sportback 30 TFSI: CarsGuide 136mm)",
      "weight_kg": 1200,
+     "drive": null,
      "tires": {
       "raw": "215/40 R18 89Y / 215/40 R18 89Y Michelin Pilot Sport 4",
       "size": "215/40 R18 89Y / 215/40 R18 89Y",
@@ -263,6 +295,7 @@
      "ground_clearance_mm": 131,
      "gc_source": "verified (BMW i3s 기술 자료 131mm, auto-data 131mm)",
      "weight_kg": 1340,
+     "drive": null,
      "tires": {
       "raw": "175/55 R20 89T XL / 195/50 R20 93T XL Bridgestone Ecopia EP 500",
       "size": "175/55 R20 89T XL / 195/50 R20 93T XL",
@@ -273,28 +306,13 @@
      "gc": 0
     },
     {
-     "name": "Abarth 500e Turismo (2023)",
-     "moose_kmh": 79,
-     "wheelbase_mm": 2322,
-     "ground_clearance_mm": 130,
-     "gc_source": "estimate (2023 Abarth 500e: CarsGuide · CarExpert 130mm / EVKX · ConceptCarz 114mm)",
-     "weight_kg": 1485,
-     "tires": {
-      "raw": "205/40 R18 86H / 205/40 R18 86H Bridgestone Potenza Sport Entilen",
-      "size": "205/40 R18 86H / 205/40 R18 86H",
-      "model": "Bridgestone Potenza Sport Entilen"
-     },
-     "km77": "https://www.km77.com/coches/abarth/500/2023/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
      "name": "Ford Fiesta 5p Titanium 1.0 EcoBoost 92 kW (125 CV) S/S (2017-2018)",
      "moose_kmh": 78,
      "wheelbase_mm": 2493,
      "ground_clearance_mm": 130,
      "gc_source": "estimate (Fiesta Mk8 1.0 EcoBoost: Autotijd · cars-data 130mm (2022 부분변경 후 값))",
      "weight_kg": 1164,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 88W / 205/45 R17 88W Michelin Pilot Sport 4",
       "size": "205/45 R17 88W / 205/45 R17 88W",
@@ -311,6 +329,7 @@
      "ground_clearance_mm": 148,
      "gc_source": "estimate (빈 차: CarExpert 2022 Polo Life · Style 148mm, auto-data 147mm)",
      "weight_kg": 1285,
+     "drive": null,
      "tires": {
       "raw": "195/55 R16 91V / 195/55 R16 91V Bridgestone Turanza Eco",
       "size": "195/55 R16 91V / 195/55 R16 91V",
@@ -327,6 +346,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "estimate (Clio 4세대 부분변경 dCi 90: auto-data · cars-data · carsart 120mm)",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 88V / 205/45 R17 88V Michelin Primacy 3",
       "size": "205/45 R17 88V / 205/45 R17 88V",
@@ -343,6 +363,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 925,
+     "drive": null,
      "tires": {
       "raw": "185/55 R16 83V / 185/55 R16 83V Bridgestone Ecopia EP150",
       "size": "185/55 R16 83V / 185/55 R16 83V",
@@ -353,44 +374,13 @@
      "gc": 0
     },
     {
-     "name": "Volkswagen Polo Advance 1.0 TSI 70 kW (95 CV) (2017-2018)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2551,
-     "ground_clearance_mm": 142,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1145,
-     "tires": {
-      "raw": "195/55 R16 91V / 195/55 R16 91V Falken Ziex ZE914",
-      "size": "195/55 R16 91V / 195/55 R16 91V",
-      "model": "Falken Ziex ZE914"
-     },
-     "km77": "https://www.km77.com/coches/volkswagen/polo/2018/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
-     "name": "MINI Cooper 3 puertas Automático (2021-2024)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2495,
-     "ground_clearance_mm": 135,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1250,
-     "tires": {
-      "raw": "205/40 R18 86W / 205/40 R18 86W Pirelli PZero RSC (Run flat)",
-      "size": "205/40 R18 86W / 205/40 R18 86W",
-      "model": "Pirelli PZero RSC (Run flat)"
-     },
-     "km77": "https://www.km77.com/coches/mini/mini/2021/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
      "name": "Toyota GR Supra Performance 3.0 Turbo 250 kW (340 CV) Aut. (2019-2022)",
      "moose_kmh": 77,
      "wheelbase_mm": 2470,
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1495,
+     "drive": null,
      "tires": {
       "raw": "255/35 ZR19 96Y / 275/35 ZR19 100Y Michelin Pilot Super Sport",
       "size": "255/35 ZR19 96Y / 275/35 ZR19 100Y",
@@ -401,34 +391,36 @@
      "gc": 0
     },
     {
-     "name": "SEAT Ibiza 1.0 TSI 81 kW (110 CV) Xcellence Plus (2021-2022)",
-     "moose_kmh": 76,
-     "wheelbase_mm": 2564,
-     "ground_clearance_mm": 140,
+     "name": "MINI Cooper 3 puertas Automático (2021-2024)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2495,
+     "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1169,
+     "weight_kg": 1250,
+     "drive": null,
      "tires": {
-      "raw": "215/45 R17 91W / 215/45 R17 91W Michelin Primacy 3",
-      "size": "215/45 R17 91W / 215/45 R17 91W",
-      "model": "Michelin Primacy 3"
+      "raw": "205/40 R18 86W / 205/40 R18 86W Pirelli PZero RSC (Run flat)",
+      "size": "205/40 R18 86W / 205/40 R18 86W",
+      "model": "Pirelli PZero RSC (Run flat)"
      },
-     "km77": "https://www.km77.com/coches/seat/ibiza/2021/mediciones-propias",
+     "km77": "https://www.km77.com/coches/mini/mini/2021/mediciones-propias",
      "wb": 0,
      "gc": 0
     },
     {
-     "name": "Peugeot e-208 GT 100 kW (136 CV) (2019-2021)",
-     "moose_kmh": 76,
-     "wheelbase_mm": 2540,
-     "ground_clearance_mm": 140,
+     "name": "Volkswagen Polo Advance 1.0 TSI 70 kW (95 CV) (2017-2018)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2551,
+     "ground_clearance_mm": 142,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1530,
+     "weight_kg": 1145,
+     "drive": null,
      "tires": {
-      "raw": "205/45 R17 88V / 205/45 R17 88V Michelin Pilot Sport 4",
-      "size": "205/45 R17 88V / 205/45 R17 88V",
-      "model": "Michelin Pilot Sport 4"
+      "raw": "195/55 R16 91V / 195/55 R16 91V Falken Ziex ZE914",
+      "size": "195/55 R16 91V / 195/55 R16 91V",
+      "model": "Falken Ziex ZE914"
      },
-     "km77": "https://www.km77.com/coches/peugeot/208/2020/mediciones-propias",
+     "km77": "https://www.km77.com/coches/volkswagen/polo/2018/mediciones-propias",
      "wb": 0,
      "gc": 0
     },
@@ -439,6 +431,7 @@
      "ground_clearance_mm": 110,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1530,
+     "drive": null,
      "tires": {
       "raw": "245/35 R19 93Y / 245/35 R19 93Y Bridgestone Potenza S001 XL A0",
       "size": "245/35 R19 93Y / 245/35 R19 93Y",
@@ -449,50 +442,53 @@
      "gc": 0
     },
     {
-     "name": "Citroën C3 PureTech 82 Shine (2016-2019)",
-     "moose_kmh": 75,
+     "name": "Peugeot e-208 GT 100 kW (136 CV) (2019-2021)",
+     "moose_kmh": 76,
      "wheelbase_mm": 2540,
-     "ground_clearance_mm": 135,
+     "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1055,
+     "weight_kg": 1530,
+     "drive": null,
      "tires": {
-      "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear EfficientGrip",
-      "size": "205/50 R17 89V / 205/50 R17 89V",
-      "model": "GoodYear EfficientGrip"
+      "raw": "205/45 R17 88V / 205/45 R17 88V Michelin Pilot Sport 4",
+      "size": "205/45 R17 88V / 205/45 R17 88V",
+      "model": "Michelin Pilot Sport 4"
      },
-     "km77": "https://www.km77.com/coches/citroen/c3/2017/mediciones-propias",
+     "km77": "https://www.km77.com/coches/peugeot/208/2020/mediciones-propias",
      "wb": 0,
      "gc": 0
     },
     {
-     "name": "Skoda Fabia 1.0 MPI 59 kW (80 CV) Ambition (2021-2023)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2564,
-     "ground_clearance_mm": 143,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1124,
-     "tires": {
-      "raw": "185/65 R15 88H / 185/65 R15 88H Continental ContiEcoContact 6",
-      "size": "185/65 R15 88H / 185/65 R15 88H",
-      "model": "Continental ContiEcoContact 6"
-     },
-     "km77": "https://www.km77.com/coches/skoda/fabia/2022/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
-     "name": "SEAT Ibiza 1.0 TSI 70 kW (95 CV) Start&Stop Style (2017-2021)",
-     "moose_kmh": 75,
+     "name": "SEAT Ibiza 1.0 TSI 81 kW (110 CV) Xcellence Plus (2021-2022)",
+     "moose_kmh": 76,
      "wheelbase_mm": 2564,
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1128,
+     "weight_kg": 1169,
+     "drive": null,
      "tires": {
-      "raw": "195/55 R16 91V / 195/55 R16 91V Bridgestone Turanza T001",
-      "size": "195/55 R16 91V / 195/55 R16 91V",
-      "model": "Bridgestone Turanza T001"
+      "raw": "215/45 R17 91W / 215/45 R17 91W Michelin Primacy 3",
+      "size": "215/45 R17 91W / 215/45 R17 91W",
+      "model": "Michelin Primacy 3"
      },
-     "km77": "https://www.km77.com/coches/seat/ibiza/2017/mediciones-propias",
+     "km77": "https://www.km77.com/coches/seat/ibiza/2021/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "Fiat 500e Berlina Icon 87 kW (118 CV) (2020-2022)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2322,
+     "ground_clearance_mm": 130,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1440,
+     "drive": null,
+     "tires": {
+      "raw": "205/45 R17 88H / 205/45 R17 88H Continental ContiEcoContact6",
+      "size": "205/45 R17 88H / 205/45 R17 88H",
+      "model": "Continental ContiEcoContact6"
+     },
+     "km77": "https://www.km77.com/coches/fiat/500/2021/mediciones-propias",
      "wb": 0,
      "gc": 0
     },
@@ -503,6 +499,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1175,
+     "drive": null,
      "tires": {
       "raw": "165/65 R15 81H / 165/65 R15 81H Westlake RP18e",
       "size": "165/65 R15 81H / 165/65 R15 81H",
@@ -519,6 +516,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1298,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 88V / - Michelin Pilot Sport 3",
       "size": "205/45 R17 88V",
@@ -529,44 +527,13 @@
      "gc": 0
     },
     {
-     "name": "Fiat 500e Berlina Icon 87 kW (118 CV) (2020-2022)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2322,
-     "ground_clearance_mm": 130,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1440,
-     "tires": {
-      "raw": "205/45 R17 88H / 205/45 R17 88H Continental ContiEcoContact6",
-      "size": "205/45 R17 88H / 205/45 R17 88H",
-      "model": "Continental ContiEcoContact6"
-     },
-     "km77": "https://www.km77.com/coches/fiat/500/2021/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
-     "name": "Nissan Micra Tekna Long Range 52 kWh (2025)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2541,
-     "ground_clearance_mm": 140,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1527,
-     "tires": {
-      "raw": "195/55 R18 93V / 195/55 R18 93V Hankook iON evo",
-      "size": "195/55 R18 93V / 195/55 R18 93V",
-      "model": "Hankook iON evo"
-     },
-     "km77": "https://www.km77.com/coches/nissan/micra/2026/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
      "name": "Opel Corsa-e Elegance (2019-2020)",
      "moose_kmh": 75,
      "wheelbase_mm": 2538,
      "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1530,
+     "drive": null,
      "tires": {
       "raw": "195/55 R16 87H / 195/55 R16 87H Michelin Primacy 4",
       "size": "195/55 R16 87H / 195/55 R16 87H",
@@ -583,6 +550,7 @@
      "ground_clearance_mm": 145,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1602,
+     "drive": null,
      "tires": {
       "raw": "225/45 R17 94Y / 225/45 R17 94Y Michelin Pilot Sport 4",
       "size": "225/45 R17 94Y / 225/45 R17 94Y",
@@ -593,12 +561,81 @@
      "gc": 0
     },
     {
+     "name": "Citroën C3 PureTech 82 Shine (2016-2019)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2540,
+     "ground_clearance_mm": 135,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1055,
+     "drive": null,
+     "tires": {
+      "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear EfficientGrip",
+      "size": "205/50 R17 89V / 205/50 R17 89V",
+      "model": "GoodYear EfficientGrip"
+     },
+     "km77": "https://www.km77.com/coches/citroen/c3/2017/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "Nissan Micra Tekna Long Range 52 kWh (2025)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2541,
+     "ground_clearance_mm": 140,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1527,
+     "drive": null,
+     "tires": {
+      "raw": "195/55 R18 93V / 195/55 R18 93V Hankook iON evo",
+      "size": "195/55 R18 93V / 195/55 R18 93V",
+      "model": "Hankook iON evo"
+     },
+     "km77": "https://www.km77.com/coches/nissan/micra/2026/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "Skoda Fabia 1.0 MPI 59 kW (80 CV) Ambition (2021-2023)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2564,
+     "ground_clearance_mm": 143,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1124,
+     "drive": null,
+     "tires": {
+      "raw": "185/65 R15 88H / 185/65 R15 88H Continental ContiEcoContact 6",
+      "size": "185/65 R15 88H / 185/65 R15 88H",
+      "model": "Continental ContiEcoContact 6"
+     },
+     "km77": "https://www.km77.com/coches/skoda/fabia/2022/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "SEAT Ibiza 1.0 TSI 70 kW (95 CV) Start&Stop Style (2017-2021)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2564,
+     "ground_clearance_mm": 140,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1128,
+     "drive": null,
+     "tires": {
+      "raw": "195/55 R16 91V / 195/55 R16 91V Bridgestone Turanza T001",
+      "size": "195/55 R16 91V / 195/55 R16 91V",
+      "model": "Bridgestone Turanza T001"
+     },
+     "km77": "https://www.km77.com/coches/seat/ibiza/2017/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
      "name": "Toyota Yaris 5p 110 Active (2017-2018)",
      "moose_kmh": 74,
      "wheelbase_mm": 2510,
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1115,
+     "drive": null,
      "tires": {
       "raw": "175/65 R15 84H / 175/65 R15 84H Bridgestone Ecopia EP25",
       "size": "175/65 R15 84H / 175/65 R15 84H",
@@ -615,6 +652,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1157,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 84V / 205/45 R17 84V Bridgestone Turanza T005",
       "size": "205/45 R17 84V / 205/45 R17 84V",
@@ -625,28 +663,13 @@
      "gc": 0
     },
     {
-     "name": "Peugeot 208 5p GT-Line 1.2 PureTech 110 S&S (2015-2018)",
-     "moose_kmh": 73,
-     "wheelbase_mm": 2538,
-     "ground_clearance_mm": 140,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1145,
-     "tires": {
-      "raw": "205/45 R17 88V / - Michelin Pilot Exalto",
-      "size": "205/45 R17 88V",
-      "model": "Michelin Pilot Exalto"
-     },
-     "km77": "https://www.km77.com/coches/peugeot/208/2015/mediciones-propias",
-     "wb": 0,
-     "gc": 0
-    },
-    {
      "name": "Ford Fiesta 5p ST-Line X 1.0 EcoBoost MHEV 114 kW (155 CV) (2022-2022)",
      "moose_kmh": 73,
      "wheelbase_mm": 2493,
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1213,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 V XL / 205/45 R17 V XL Continental EcoContact 6",
       "size": "205/45 R17 V XL / 205/45 R17 V XL",
@@ -657,12 +680,30 @@
      "gc": 0
     },
     {
+     "name": "Peugeot 208 5p GT-Line 1.2 PureTech 110 S&S (2015-2018)",
+     "moose_kmh": 73,
+     "wheelbase_mm": 2538,
+     "ground_clearance_mm": 140,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1145,
+     "drive": null,
+     "tires": {
+      "raw": "205/45 R17 88V / - Michelin Pilot Exalto",
+      "size": "205/45 R17 88V",
+      "model": "Michelin Pilot Exalto"
+     },
+     "km77": "https://www.km77.com/coches/peugeot/208/2015/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
      "name": "Peugeot 208 GT Hybrid 136 e-DCS6 (2023-2025)",
      "moose_kmh": 73,
      "wheelbase_mm": 2540,
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1303,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 88H / 205/45 R17 88H Michelin Primacy 4",
       "size": "205/45 R17 88H / 205/45 R17 88H",
@@ -679,6 +720,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1577,
+     "drive": null,
      "tires": {
       "raw": "195/55 R16 91T / 195/55 R16 91T Michelin Primacy 4",
       "size": "195/55 R16 91T / 195/55 R16 91T",
@@ -691,28 +733,13 @@
    ],
    [
     {
-     "name": "SEAT Arona 1.0 TSI 81 kW (110 CV) DSG X-Perience Plus (2021-2022)",
-     "moose_kmh": 81,
-     "wheelbase_mm": 2566,
-     "ground_clearance_mm": 174,
-     "gc_source": "estimate (부분변경 2021~ Arona: Carwow 스페인 무적재(sin carga) 174mm 전 트림, cars-data 2021 · automoli 174mm / 190mm는 부분변경 전 \"휠에 따라 최대\" 값(Autocar))",
-     "weight_kg": 1233,
-     "tires": {
-      "raw": "215/45 R18 89V / 215/45 R18 89V Pirelli Cinturato P7",
-      "size": "215/45 R18 89V / 215/45 R18 89V",
-      "model": "Pirelli Cinturato P7"
-     },
-     "km77": "https://www.km77.com/coches/seat/arona/2021/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
      "name": "Ford Fiesta Active+ 1.5 TDCi 88 kW (120 CV) S/S (2018-2019)",
      "moose_kmh": 81,
      "wheelbase_mm": 2493,
      "ground_clearance_mm": 150,
      "gc_source": "verified approx (automobiledimension 150; another estimate 130)",
      "weight_kg": 1279,
+     "drive": "F",
      "tires": {
       "raw": "205/45 R17 88V / 205/45 R17 88V Continental ContiSportContact 3",
       "size": "205/45 R17 88V / 205/45 R17 88V",
@@ -723,28 +750,13 @@
      "gc": 1
     },
     {
-     "name": "Ford Puma ST 1.5 EcoBoost 147 kW (200 CV) (2020-2022)",
-     "moose_kmh": 81,
-     "wheelbase_mm": 2588,
-     "ground_clearance_mm": 152,
-     "gc_source": "km77",
-     "weight_kg": 1358,
-     "tires": {
-      "raw": "225/40 R17 / 225/40 R17 Michelin Pilot Sport 4S",
-      "size": "225/40 R17 / 225/40 R17",
-      "model": "Michelin Pilot Sport 4S"
-     },
-     "km77": "https://www.km77.com/coches/ford/puma/2020/estandar/st/puma-st/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
      "name": "Citroën ë-C3 Max Eléctrico 113cv (44 kWh) (2023)",
      "moose_kmh": 81,
      "wheelbase_mm": 2540,
      "ground_clearance_mm": 163,
      "gc_source": "km77",
      "weight_kg": 1491,
+     "drive": "F",
      "tires": {
       "raw": "205/50 R17 93V / 205/50 R17 93V GoodYear EfficientGrip",
       "size": "205/50 R17 93V / 205/50 R17 93V",
@@ -755,12 +767,47 @@
      "gc": 1
     },
     {
+     "name": "SEAT Arona 1.0 TSI 81 kW (110 CV) DSG X-Perience Plus (2021-2022)",
+     "moose_kmh": 81,
+     "wheelbase_mm": 2566,
+     "ground_clearance_mm": 174,
+     "gc_source": "estimate (부분변경 2021~ Arona: Carwow 스페인 무적재(sin carga) 174mm 전 트림, cars-data 2021 · automoli 174mm / 190mm는 부분변경 전 \"휠에 따라 최대\" 값(Autocar))",
+     "weight_kg": 1233,
+     "drive": "F",
+     "tires": {
+      "raw": "215/45 R18 89V / 215/45 R18 89V Pirelli Cinturato P7",
+      "size": "215/45 R18 89V / 215/45 R18 89V",
+      "model": "Pirelli Cinturato P7"
+     },
+     "km77": "https://www.km77.com/coches/seat/arona/2021/mediciones-propias",
+     "wb": 0,
+     "gc": 1
+    },
+    {
+     "name": "Ford Puma ST 1.5 EcoBoost 147 kW (200 CV) (2020-2022)",
+     "moose_kmh": 81,
+     "wheelbase_mm": 2588,
+     "ground_clearance_mm": 152,
+     "gc_source": "km77",
+     "weight_kg": 1358,
+     "drive": "F",
+     "tires": {
+      "raw": "225/40 R17 / 225/40 R17 Michelin Pilot Sport 4S",
+      "size": "225/40 R17 / 225/40 R17",
+      "model": "Michelin Pilot Sport 4S"
+     },
+     "km77": "https://www.km77.com/coches/ford/puma/2020/estandar/st/puma-st/mediciones-propias",
+     "wb": 0,
+     "gc": 1
+    },
+    {
      "name": "Mazda MX-5 RF 2.0 SKYACTIV-G 2.0 135 kW (184 CV) i-Stop & i-Eloop Zenith (2018-2022)",
      "moose_kmh": 80,
      "wheelbase_mm": 2310,
      "ground_clearance_mm": 150,
      "gc_source": "verified (Mazda NZ 브로셔 빈 차 150mm, 적재 135mm / cars-data 141mm, Autotijd 135mm)",
      "weight_kg": 1147,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 84W / 205/45 R17 84W Bridgestone Potenza S001",
       "size": "205/45 R17 84W / 205/45 R17 84W",
@@ -777,6 +824,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "verified (web search: carsguide, cars-data 150-151)",
      "weight_kg": 1160,
+     "drive": null,
      "tires": {
       "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear EfficientGrip",
       "size": "205/50 R17 89V / 205/50 R17 89V",
@@ -793,6 +841,7 @@
      "ground_clearance_mm": 152,
      "gc_source": "km77",
      "weight_kg": 1358,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 93V / 225/40 R19 93V Goodyear Eagle F1 Asymmetric 3",
       "size": "225/40 R19 93V / 225/40 R19 93V",
@@ -803,28 +852,13 @@
      "gc": 1
     },
     {
-     "name": "Renault Twingo Zen Energy SCe 52 KW (70 CV) (2014-2018)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2492,
-     "ground_clearance_mm": 150,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 940,
-     "tires": {
-      "raw": "165/65 R15 / 185/60 R15 Dunlop Sport BluResponse",
-      "size": "165/65 R15 / 185/60 R15",
-      "model": "Dunlop Sport BluResponse"
-     },
-     "km77": "https://www.km77.com/coches/renault/twingo/2015/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
      "name": "Hyundai i10 1.2 MPI 64 kW (87 CV) AT Link (2018-2018)",
      "moose_kmh": 77,
      "wheelbase_mm": 2385,
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1036,
+     "drive": null,
      "tires": {
       "raw": "175/65 R14 T XL / 175/65 R14 T XL Continental Conti Eco Contact",
       "size": "175/65 R14 T XL / 175/65 R14 T XL",
@@ -841,6 +875,7 @@
      "ground_clearance_mm": 151,
      "gc_source": "km77",
      "weight_kg": 1045,
+     "drive": null,
      "tires": {
       "raw": "165/70 R14 81H / 165/70 R14 81H Linglong GREEN-Maxx HP 050",
       "size": "165/70 R14 81H / 165/70 R14 81H",
@@ -851,18 +886,19 @@
      "gc": 1
     },
     {
-     "name": "Toyota Yaris Cross Hybrid 120H Style (2021-2024)",
+     "name": "Renault Twingo Zen Energy SCe 52 KW (70 CV) (2014-2018)",
      "moose_kmh": 77,
-     "wheelbase_mm": 2560,
-     "ground_clearance_mm": 170,
-     "gc_source": "km77",
-     "weight_kg": 1170,
+     "wheelbase_mm": 2492,
+     "ground_clearance_mm": 150,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 940,
+     "drive": null,
      "tires": {
-      "raw": "215/50 R18 92V / 215/50 R18 92V Goodyear EfficientGrip Performance 2",
-      "size": "215/50 R18 92V / 215/50 R18 92V",
-      "model": "Goodyear EfficientGrip Performance 2"
+      "raw": "165/65 R15 / 185/60 R15 Dunlop Sport BluResponse",
+      "size": "165/65 R15 / 185/60 R15",
+      "model": "Dunlop Sport BluResponse"
      },
-     "km77": "https://www.km77.com/coches/toyota/yaris-cross/2021/mediciones-propias",
+     "km77": "https://www.km77.com/coches/renault/twingo/2015/mediciones-propias",
      "wb": 0,
      "gc": 1
     },
@@ -873,6 +909,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1186,
+     "drive": null,
      "tires": {
       "raw": "205/45 R16 83H / 205/45 R16 83H Michelin Primacy 4",
       "size": "205/45 R16 83H / 205/45 R16 83H",
@@ -883,18 +920,36 @@
      "gc": 1
     },
     {
-     "name": "MG ZS Luxury 1.5 VTI-tech (2021-2025)",
+     "name": "MINI Cooper SE 3 puertas Acabado L (2019-2021)",
      "moose_kmh": 77,
-     "wheelbase_mm": 2581,
-     "ground_clearance_mm": 160,
+     "wheelbase_mm": 2495,
+     "ground_clearance_mm": 155,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1239,
+     "weight_kg": 1440,
+     "drive": null,
      "tires": {
-      "raw": "215/55 R17 94V / 215/55 R17 94V Michelin Primacy 3 ST",
-      "size": "215/55 R17 94V / 215/55 R17 94V",
-      "model": "Michelin Primacy 3 ST"
+      "raw": "205/45 R17 88W / 205/45 R17 88W Goodyear Eagle F1 Asymmetric 3 (espec.BMW)",
+      "size": "205/45 R17 88W / 205/45 R17 88W",
+      "model": "Goodyear Eagle F1 Asymmetric 3 (espec.BMW)"
      },
-     "km77": "https://www.km77.com/coches/mg/zs/2022/mediciones-propias",
+     "km77": "https://www.km77.com/coches/mini/mini/2018/mediciones-propias",
+     "wb": 0,
+     "gc": 1
+    },
+    {
+     "name": "Toyota Yaris Cross Hybrid 120H Style (2021-2024)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2560,
+     "ground_clearance_mm": 170,
+     "gc_source": "km77",
+     "weight_kg": 1170,
+     "drive": null,
+     "tires": {
+      "raw": "215/50 R18 92V / 215/50 R18 92V Goodyear EfficientGrip Performance 2",
+      "size": "215/50 R18 92V / 215/50 R18 92V",
+      "model": "Goodyear EfficientGrip Performance 2"
+     },
+     "km77": "https://www.km77.com/coches/toyota/yaris-cross/2021/mediciones-propias",
      "wb": 0,
      "gc": 1
     },
@@ -905,6 +960,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1383,
+     "drive": null,
      "tires": {
       "raw": "195/55 R16 87H / 195/55 R16 87H Kumho Solus HS63",
       "size": "195/55 R16 87H / 195/55 R16 87H",
@@ -921,6 +977,7 @@
      "ground_clearance_mm": 153,
      "gc_source": "km77",
      "weight_kg": 1433,
+     "drive": null,
      "tires": {
       "raw": "205/45 R17 88V / 205/45 R17 88V Kumho Ecsta HS52 EV",
       "size": "205/45 R17 88V / 205/45 R17 88V",
@@ -931,18 +988,19 @@
      "gc": 1
     },
     {
-     "name": "MINI Cooper SE 3 puertas Acabado L (2019-2021)",
+     "name": "MG ZS Luxury 1.5 VTI-tech (2021-2025)",
      "moose_kmh": 77,
-     "wheelbase_mm": 2495,
-     "ground_clearance_mm": 155,
+     "wheelbase_mm": 2581,
+     "ground_clearance_mm": 160,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1440,
+     "weight_kg": 1239,
+     "drive": null,
      "tires": {
-      "raw": "205/45 R17 88W / 205/45 R17 88W Goodyear Eagle F1 Asymmetric 3 (espec.BMW)",
-      "size": "205/45 R17 88W / 205/45 R17 88W",
-      "model": "Goodyear Eagle F1 Asymmetric 3 (espec.BMW)"
+      "raw": "215/55 R17 94V / 215/55 R17 94V Michelin Primacy 3 ST",
+      "size": "215/55 R17 94V / 215/55 R17 94V",
+      "model": "Michelin Primacy 3 ST"
      },
-     "km77": "https://www.km77.com/coches/mini/mini/2018/mediciones-propias",
+     "km77": "https://www.km77.com/coches/mg/zs/2022/mediciones-propias",
      "wb": 0,
      "gc": 1
     },
@@ -953,6 +1011,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "km77",
      "weight_kg": 1629,
+     "drive": null,
      "tires": {
       "raw": "205/50 R17 93V / 205/50 R17 93V Goodyear EfficientGrip Performance 2",
       "size": "205/50 R17 93V / 205/50 R17 93V",
@@ -963,60 +1022,13 @@
      "gc": 1
     },
     {
-     "name": "Hyundai Bayon 1.2 MPi 84 CV Maxx (2021-2024)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2580,
-     "ground_clearance_mm": 165,
-     "gc_source": "km77",
-     "weight_kg": 1120,
-     "tires": {
-      "raw": "195/55 R16 87H / 195/55 R16 87H Michelin Primacy 4",
-      "size": "195/55 R16 87H / 195/55 R16 87H",
-      "model": "Michelin Primacy 4"
-     },
-     "km77": "https://www.km77.com/coches/hyundai/bayon/2021/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
-     "name": "Mazda CX-3 Zenith 2.0 SKYACTIV-G 89 kW (121 CV) 2WD (2018-2020)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2570,
-     "ground_clearance_mm": 155,
-     "gc_source": "km77",
-     "weight_kg": 1259,
-     "tires": {
-      "raw": "215/50 R18 92V / 215/50 R18 92V Toyo Proxes R52",
-      "size": "215/50 R18 92V / 215/50 R18 92V",
-      "model": "Toyo Proxes R52"
-     },
-     "km77": "https://www.km77.com/coches/mazda/cx-3/2018/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
-     "name": "Lexus LBX Emotion (2023)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2580,
-     "ground_clearance_mm": 170,
-     "gc_source": "km77",
-     "weight_kg": 1280,
-     "tires": {
-      "raw": "225/55 R18 98H / 225/55 R18 98H Yokohama Advan V61",
-      "size": "225/55 R18 98H / 225/55 R18 98H",
-      "model": "Yokohama Advan V61"
-     },
-     "km77": "https://www.km77.com/coches/lexus/lbx/2024/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
      "name": "MINI Cooper SE Classic (2023)",
      "moose_kmh": 75,
      "wheelbase_mm": 2526,
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1680,
+     "drive": null,
      "tires": {
       "raw": "205/50 R17 93H / 205/50 R17 93H Hankook Ventus S1 EVO3 EV",
       "size": "205/50 R17 93H / 205/50 R17 93H",
@@ -1027,12 +1039,64 @@
      "gc": 1
     },
     {
+     "name": "Mazda CX-3 Zenith 2.0 SKYACTIV-G 89 kW (121 CV) 2WD (2018-2020)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2570,
+     "ground_clearance_mm": 155,
+     "gc_source": "km77",
+     "weight_kg": 1259,
+     "drive": null,
+     "tires": {
+      "raw": "215/50 R18 92V / 215/50 R18 92V Toyo Proxes R52",
+      "size": "215/50 R18 92V / 215/50 R18 92V",
+      "model": "Toyo Proxes R52"
+     },
+     "km77": "https://www.km77.com/coches/mazda/cx-3/2018/mediciones-propias",
+     "wb": 0,
+     "gc": 1
+    },
+    {
+     "name": "Hyundai Bayon 1.2 MPi 84 CV Maxx (2021-2024)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2580,
+     "ground_clearance_mm": 165,
+     "gc_source": "km77",
+     "weight_kg": 1120,
+     "drive": null,
+     "tires": {
+      "raw": "195/55 R16 87H / 195/55 R16 87H Michelin Primacy 4",
+      "size": "195/55 R16 87H / 195/55 R16 87H",
+      "model": "Michelin Primacy 4"
+     },
+     "km77": "https://www.km77.com/coches/hyundai/bayon/2021/mediciones-propias",
+     "wb": 0,
+     "gc": 1
+    },
+    {
+     "name": "Lexus LBX Emotion (2023)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2580,
+     "ground_clearance_mm": 170,
+     "gc_source": "km77",
+     "weight_kg": 1280,
+     "drive": null,
+     "tires": {
+      "raw": "225/55 R18 98H / 225/55 R18 98H Yokohama Advan V61",
+      "size": "225/55 R18 98H / 225/55 R18 98H",
+      "model": "Yokohama Advan V61"
+     },
+     "km77": "https://www.km77.com/coches/lexus/lbx/2024/mediciones-propias",
+     "wb": 0,
+     "gc": 1
+    },
+    {
      "name": "Peugeot 2008 Allure 1.6 BlueHDi 100 S&S (2016-2019)",
      "moose_kmh": 74,
      "wheelbase_mm": 2537,
      "ground_clearance_mm": 165,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1310,
+     "drive": null,
      "tires": {
       "raw": "205/50 R17 89V / 205/50 R17 89V GoodYear Vector 4Seasons M+S",
       "size": "205/50 R17 89V / 205/50 R17 89V",
@@ -1049,6 +1113,7 @@
      "ground_clearance_mm": 158,
      "gc_source": "km77",
      "weight_kg": 1495,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Potenza S001",
       "size": "225/40 R19 93W / 225/40 R19 93W",
@@ -1065,6 +1130,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1084,
+     "drive": null,
      "tires": {
       "raw": "195/55 R15 85V / 195/55 R15 85V Continental ContiEcoContact 5",
       "size": "195/55 R15 85V / 195/55 R15 85V",
@@ -1081,6 +1147,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1010,
+     "drive": null,
      "tires": {
       "raw": "195/45 R16 84V / 195/45 R16 84V Michelin Primacy 3",
       "size": "195/45 R16 84V / 195/45 R16 84V",
@@ -1091,34 +1158,36 @@
      "gc": 1
     },
     {
-     "name": "Toyota Aygo X Cross Play (2022-2025)",
-     "moose_kmh": 70,
-     "wheelbase_mm": 2430,
-     "ground_clearance_mm": 155,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1015,
-     "tires": {
-      "raw": "175/65R17 87H / 175/65R17 87H Michelin e-Primacy",
-      "size": "175/65R17 87H / 175/65R17 87H",
-      "model": "Michelin e-Primacy"
-     },
-     "km77": "https://www.km77.com/coches/toyota/aygo-x/2022/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
      "name": "SEAT Mii electric Plus (2019-2022)",
      "moose_kmh": 70,
      "wheelbase_mm": 2421,
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1235,
+     "drive": null,
      "tires": {
       "raw": "185/50 R16 81H / 185/50 R16 81H Continental EcoContact 5",
       "size": "185/50 R16 81H / 185/50 R16 81H",
       "model": "Continental EcoContact 5"
      },
      "km77": "https://www.km77.com/coches/seat/mii/2020/mediciones-propias",
+     "wb": 0,
+     "gc": 1
+    },
+    {
+     "name": "Toyota Aygo X Cross Play (2022-2025)",
+     "moose_kmh": 70,
+     "wheelbase_mm": 2430,
+     "ground_clearance_mm": 155,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1015,
+     "drive": null,
+     "tires": {
+      "raw": "175/65R17 87H / 175/65R17 87H Michelin e-Primacy",
+      "size": "175/65R17 87H / 175/65R17 87H",
+      "model": "Michelin e-Primacy"
+     },
+     "km77": "https://www.km77.com/coches/toyota/aygo-x/2022/mediciones-propias",
      "wb": 0,
      "gc": 1
     }
@@ -1131,6 +1200,7 @@
      "ground_clearance_mm": 184,
      "gc_source": "km77",
      "weight_kg": 1270,
+     "drive": null,
      "tires": {
       "raw": "205/60 R16 92H / 205/60 R16 92H Hankook Ventus Prime3 (K125)",
       "size": "205/60 R16 92H / 205/60 R16 92H",
@@ -1147,6 +1217,7 @@
      "ground_clearance_mm": 183,
      "gc_source": "km77",
      "weight_kg": 1185,
+     "drive": null,
      "tires": {
       "raw": "205/55 R17 XL 95V / 205/55 R17 XL 95V Continental ContiPremiumContact5",
       "size": "205/55 R17 XL 95V / 205/55 R17 XL 95V",
@@ -1157,44 +1228,13 @@
      "gc": 2
     },
     {
-     "name": "Dacia Sandero Stepway TCE 66 kW (90 CV) (2016-2018)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2589,
-     "ground_clearance_mm": 175,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1115,
-     "tires": {
-      "raw": "205/55 R16 / 205/55 R16 Michelin Energy Saver",
-      "size": "205/55 R16 / 205/55 R16",
-      "model": "Michelin Energy Saver"
-     },
-     "km77": "https://www.km77.com/coches/dacia/sandero/2017/mediciones-propias",
-     "wb": 0,
-     "gc": 2
-    },
-    {
-     "name": "SEAT Arona 1.6 TDI 85 kW (115 CV) Start/Stop FR (2018-2018)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2566,
-     "ground_clearance_mm": 190,
-     "gc_source": "verified (web search)",
-     "weight_kg": 1303,
-     "tires": {
-      "raw": "215/45 R18 93W / 215/45 R18 93W Pirelli Cinturato P7",
-      "size": "215/45 R18 93W / 215/45 R18 93W",
-      "model": "Pirelli Cinturato P7"
-     },
-     "km77": "https://www.km77.com/coches/seat/arona/2018/mediciones-propias",
-     "wb": 0,
-     "gc": 2
-    },
-    {
      "name": "Suzuki Vitara 1.4T GLX 4WD Mild Hybrid (2020-2022)",
      "moose_kmh": 75,
      "wheelbase_mm": 2500,
      "ground_clearance_mm": 185,
      "gc_source": "km77",
      "weight_kg": 1320,
+     "drive": null,
      "tires": {
       "raw": "215/55 R17 94V / 215/55 R17 94V Continental ContiEcoContact 5",
       "size": "215/55 R17 94V / 215/55 R17 94V",
@@ -1205,12 +1245,47 @@
      "gc": 2
     },
     {
+     "name": "SEAT Arona 1.6 TDI 85 kW (115 CV) Start/Stop FR (2018-2018)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2566,
+     "ground_clearance_mm": 190,
+     "gc_source": "verified (web search)",
+     "weight_kg": 1303,
+     "drive": null,
+     "tires": {
+      "raw": "215/45 R18 93W / 215/45 R18 93W Pirelli Cinturato P7",
+      "size": "215/45 R18 93W / 215/45 R18 93W",
+      "model": "Pirelli Cinturato P7"
+     },
+     "km77": "https://www.km77.com/coches/seat/arona/2018/mediciones-propias",
+     "wb": 0,
+     "gc": 2
+    },
+    {
+     "name": "Dacia Sandero Stepway TCE 66 kW (90 CV) (2016-2018)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2589,
+     "ground_clearance_mm": 175,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1115,
+     "drive": null,
+     "tires": {
+      "raw": "205/55 R16 / 205/55 R16 Michelin Energy Saver",
+      "size": "205/55 R16 / 205/55 R16",
+      "model": "Michelin Energy Saver"
+     },
+     "km77": "https://www.km77.com/coches/dacia/sandero/2017/mediciones-propias",
+     "wb": 0,
+     "gc": 2
+    },
+    {
      "name": "Nissan Juke N-Connecta dCi 81 kW (110 CV) 4X2 (2015-2019)",
      "moose_kmh": 74,
      "wheelbase_mm": 2530,
      "ground_clearance_mm": 180,
      "gc_source": "km77",
      "weight_kg": 1380,
+     "drive": null,
      "tires": {
       "raw": "215/55 R17 / 215/55 R17 Michelin Primacy 3",
       "size": "215/55 R17 / 215/55 R17",
@@ -1227,6 +1302,7 @@
      "ground_clearance_mm": 180,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "225/45 R18 91V / 225/45 R18 91V Michelin Pilot Sport 3",
       "size": "225/45 R18 91V / 225/45 R18 91V",
@@ -1245,6 +1321,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "km77",
      "weight_kg": 1520,
+     "drive": null,
      "tires": {
       "raw": "215/55 R18 99V / 215/55 R18 99V Goodyear EfficientGrip Performance 2",
       "size": "215/55 R18 99V / 215/55 R18 99V",
@@ -1261,6 +1338,7 @@
      "ground_clearance_mm": 201,
      "gc_source": "km77",
      "weight_kg": 1845,
+     "drive": null,
      "tires": {
       "raw": "235/55 R17 99H / 235/55 R17 99H Goodyear Vector 4 Seasons M+S",
       "size": "235/55 R17 99H / 235/55 R17 99H",
@@ -1281,6 +1359,7 @@
      "ground_clearance_mm": 110,
      "gc_source": "estimate (2세대 308 2016–20: CarExpert 2016 GT · 2019 110mm, 2020 GT Line 109mm)",
      "weight_kg": 1165,
+     "drive": null,
      "tires": {
       "raw": "225/40 R18 92W / 225/40 R18 92W Michelin Pilot Sport 3",
       "size": "225/40 R18 92W / 225/40 R18 92W",
@@ -1297,6 +1376,7 @@
      "ground_clearance_mm": 106,
      "gc_source": "estimate (빈 차: carsales GT R 106 / Mercedes 공식 값은 총중량 기준이라 쓰지 않음, auto motor und sport · auto-data 95mm는 같은 총중량 값)",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "265/35 R19 100W / 325/30 R20 106W Michelin Pilot Sport Cup2",
       "size": "265/35 R19 100W / 325/30 R20 106W",
@@ -1313,6 +1393,7 @@
      "ground_clearance_mm": 136,
      "gc_source": "verified (Honda UK 운전자 탑승 136mm, Honda NZ 무적재 136mm)",
      "weight_kg": 1548,
+     "drive": null,
      "tires": {
       "raw": "235/40 R19 96W XL / 235/40 R19 96W XL Continental ContiPremiumContact 6",
       "size": "235/40 R19 96W XL / 235/40 R19 96W XL",
@@ -1329,6 +1410,7 @@
      "ground_clearance_mm": 149,
      "gc_source": "verified (web search: carsguide)",
      "weight_kg": 1265,
+     "drive": null,
      "tires": {
       "raw": "205/45 R18 90V / 205/45 R18 90V Goodyear Eagle F1",
       "size": "205/45 R18 90V / 205/45 R18 90V",
@@ -1339,28 +1421,13 @@
      "gc": 0
     },
     {
-     "name": "Honda Civic 5p 1.0 Turbo VTEC Executive (2017-2018)",
-     "moose_kmh": 79,
-     "wheelbase_mm": 2697,
-     "ground_clearance_mm": 129,
-     "gc_source": "estimate (2017 Civic 1.0 VTEC Turbo 해치백: cars-data · auto-data 129mm)",
-     "weight_kg": 1350,
-     "tires": {
-      "raw": "235/45 R17 94W / 235/45 R17 94W Michelin Primacy 3",
-      "size": "235/45 R17 94W / 235/45 R17 94W",
-      "model": "Michelin Primacy 3"
-     },
-     "km77": "https://www.km77.com/coches/honda/civic/2017/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
      "name": "CUPRA León 5p VZ 1.4 e-HYBRID 180 kW (245 CV) DSG (2020-2024)",
      "moose_kmh": 79,
      "wheelbase_mm": 2682,
      "ground_clearance_mm": 125,
      "gc_source": "estimate (Leon VZe: CarExpert 125mm, Cupra: 2021-06 생산분부터 차체 25mm 낮춤)",
      "weight_kg": 1660,
+     "drive": null,
      "tires": {
       "raw": "235/35 R19 91Y / 235/35 R19 91Y Bridgestone Potenza S005",
       "size": "235/35 R19 91Y / 235/35 R19 91Y",
@@ -1371,18 +1438,36 @@
      "gc": 0
     },
     {
-     "name": "Honda Civic Type R 2.0 VTEC Turbo (2017-2018)",
-     "moose_kmh": 78,
-     "wheelbase_mm": 2699,
-     "ground_clearance_mm": 126,
-     "gc_source": "estimate (FK8 2017: auto-data · vehiclesizes 126mm (126–132mm))",
-     "weight_kg": 1380,
+     "name": "Honda Civic 5p 1.0 Turbo VTEC Executive (2017-2018)",
+     "moose_kmh": 79,
+     "wheelbase_mm": 2697,
+     "ground_clearance_mm": 129,
+     "gc_source": "estimate (2017 Civic 1.0 VTEC Turbo 해치백: cars-data · auto-data 129mm)",
+     "weight_kg": 1350,
+     "drive": null,
      "tires": {
-      "raw": "245/30 ZR 20 90Y / 245/30 ZR 20 90Y Continental ContiSportContact6",
-      "size": "245/30 ZR 20 90Y / 245/30 ZR 20 90Y",
-      "model": "Continental ContiSportContact6"
+      "raw": "235/45 R17 94W / 235/45 R17 94W Michelin Primacy 3",
+      "size": "235/45 R17 94W / 235/45 R17 94W",
+      "model": "Michelin Primacy 3"
      },
-     "km77": "https://www.km77.com/coches/honda/civic/2017/5-puertas/type-r/civic-type-r-20-vtec-turbo/mediciones-propias",
+     "km77": "https://www.km77.com/coches/honda/civic/2017/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
+     "name": "Mercedes-Benz AMG GT C Roadster (2017-2018)",
+     "moose_kmh": 78,
+     "wheelbase_mm": 2630,
+     "ground_clearance_mm": 96,
+     "gc_source": "estimate (Mercedes 공식 값은 총중량 기준 96mm(MBUSA 최대 적재 3.8in)뿐이고 빈 차 값은 공개 안 함, 빈 차는 96mm보다 높음 / CarExpert 빈 차 96mm 표기는 적재 값과 같음)",
+     "weight_kg": 1735,
+     "drive": null,
+     "tires": {
+      "raw": "265/35 ZR19 98Y / 305/30 ZR20 103Y Dunlop Sport Maxx Race",
+      "size": "265/35 ZR19 98Y / 305/30 ZR20 103Y",
+      "model": "Dunlop Sport Maxx Race"
+     },
+     "km77": "https://www.km77.com/coches/mercedes/amg-gt/2017/mediciones-propias",
      "wb": 1,
      "gc": 0
     },
@@ -1393,6 +1478,7 @@
      "ground_clearance_mm": 104,
      "gc_source": "estimate (2016–18 Focus RS: Autofiles 104mm (117mm 표기도 있음))",
      "weight_kg": 1599,
+     "drive": null,
      "tires": {
       "raw": "235/35 R 19Y / 235/35 R 19Y Michelin Pilot Super Sport",
       "size": "235/35 R 19Y / 235/35 R 19Y",
@@ -1409,6 +1495,7 @@
      "ground_clearance_mm": 118,
      "gc_source": "verified (BMW 2018-04 보도자료 M2 Competition 118mm)",
      "weight_kg": 1625,
+     "drive": null,
      "tires": {
       "raw": "245/35 R19 93Y / 265/35 R19 98Y Michelin Pilot Super Sport",
       "size": "245/35 R19 93Y / 265/35 R19 98Y",
@@ -1419,18 +1506,53 @@
      "gc": 0
     },
     {
-     "name": "Mercedes-Benz AMG GT C Roadster (2017-2018)",
+     "name": "Honda Civic Type R 2.0 VTEC Turbo (2017-2018)",
      "moose_kmh": 78,
-     "wheelbase_mm": 2630,
-     "ground_clearance_mm": 96,
-     "gc_source": "estimate (Mercedes 공식 값은 총중량 기준 96mm(MBUSA 최대 적재 3.8in)뿐이고 빈 차 값은 공개 안 함, 빈 차는 96mm보다 높음 / CarExpert 빈 차 96mm 표기는 적재 값과 같음)",
-     "weight_kg": 1735,
+     "wheelbase_mm": 2699,
+     "ground_clearance_mm": 126,
+     "gc_source": "estimate (FK8 2017: auto-data · vehiclesizes 126mm (126–132mm))",
+     "weight_kg": 1380,
+     "drive": null,
      "tires": {
-      "raw": "265/35 ZR19 98Y / 305/30 ZR20 103Y Dunlop Sport Maxx Race",
-      "size": "265/35 ZR19 98Y / 305/30 ZR20 103Y",
-      "model": "Dunlop Sport Maxx Race"
+      "raw": "245/30 ZR 20 90Y / 245/30 ZR 20 90Y Continental ContiSportContact6",
+      "size": "245/30 ZR 20 90Y / 245/30 ZR 20 90Y",
+      "model": "Continental ContiSportContact6"
      },
-     "km77": "https://www.km77.com/coches/mercedes/amg-gt/2017/mediciones-propias",
+     "km77": "https://www.km77.com/coches/honda/civic/2017/5-puertas/type-r/civic-type-r-20-vtec-turbo/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
+     "name": "Audi Q2 S line 35 TFSI 110 kW (150 CV) S tronic (2020-2021)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2601,
+     "ground_clearance_mm": 144,
+     "gc_source": "verified (web search: cars-data 142-144)",
+     "weight_kg": 1380,
+     "drive": null,
+     "tires": {
+      "raw": "225/40 R19 96Y / 225/40 R19 96Y Bridgestone Potenza S001",
+      "size": "225/40 R19 96Y / 225/40 R19 96Y",
+      "model": "Bridgestone Potenza S001"
+     },
+     "km77": "https://www.km77.com/coches/audi/q2/2021/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
+     "name": "Volkswagen Golf 50 Aniversario 1.5 eTSI 85 kW (115 CV) DSG (2024-2024)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2620,
+     "ground_clearance_mm": 136,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1335,
+     "drive": null,
+     "tires": {
+      "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005",
+      "size": "225/40 R18 92Y / 225/40 R18 92Y",
+      "model": "Bridgestone Turanza T005"
+     },
+     "km77": "https://www.km77.com/coches/volkswagen/golf/2024/mediciones-propias",
      "wb": 1,
      "gc": 0
     },
@@ -1441,6 +1563,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1258,
+     "drive": null,
      "tires": {
       "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Potenza S001",
       "size": "225/40 R18 92Y / 225/40 R18 92Y",
@@ -1457,6 +1580,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1297,
+     "drive": null,
      "tires": {
       "raw": "225/45 R17 91W / 225/45 R17 91W Michelin Primacy 3",
       "size": "225/45 R17 91W / 225/45 R17 91W",
@@ -1467,60 +1591,13 @@
      "gc": 0
     },
     {
-     "name": "Volkswagen Golf 50 Aniversario 1.5 eTSI 85 kW (115 CV) DSG (2024-2024)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2620,
-     "ground_clearance_mm": 136,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1335,
-     "tires": {
-      "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005",
-      "size": "225/40 R18 92Y / 225/40 R18 92Y",
-      "model": "Bridgestone Turanza T005"
-     },
-     "km77": "https://www.km77.com/coches/volkswagen/golf/2024/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
-     "name": "Audi Q2 S line 35 TFSI 110 kW (150 CV) S tronic (2020-2021)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2601,
-     "ground_clearance_mm": 144,
-     "gc_source": "verified (web search: cars-data 142-144)",
-     "weight_kg": 1380,
-     "tires": {
-      "raw": "225/40 R19 96Y / 225/40 R19 96Y Bridgestone Potenza S001",
-      "size": "225/40 R19 96Y / 225/40 R19 96Y",
-      "model": "Bridgestone Potenza S001"
-     },
-     "km77": "https://www.km77.com/coches/audi/q2/2021/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
-     "name": "BMW 116d 5p Aut. (2017-2019)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2690,
-     "ground_clearance_mm": 140,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1425,
-     "tires": {
-      "raw": "225/45 R17 91W / 225/45 R17 91W Bridgestone Potenza S001 RFT",
-      "size": "225/45 R17 91W / 225/45 R17 91W",
-      "model": "Bridgestone Potenza S001 RFT"
-     },
-     "km77": "https://www.km77.com/coches/bmw/serie-1/2017/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
      "name": "Renault Mégane Berlina GT Energy TCe 151 kW (205 CV) EDC (2015-2019)",
      "moose_kmh": 77,
      "wheelbase_mm": 2669,
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1467,
+     "drive": null,
      "tires": {
       "raw": "225/40 R18 Y / - Continental ContiSportContact 5",
       "size": "225/40 R18 Y",
@@ -1531,12 +1608,30 @@
      "gc": 0
     },
     {
+     "name": "BMW 116d 5p Aut. (2017-2019)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2690,
+     "ground_clearance_mm": 140,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1425,
+     "drive": null,
+     "tires": {
+      "raw": "225/45 R17 91W / 225/45 R17 91W Bridgestone Potenza S001 RFT",
+      "size": "225/45 R17 91W / 225/45 R17 91W",
+      "model": "Bridgestone Potenza S001 RFT"
+     },
+     "km77": "https://www.km77.com/coches/bmw/serie-1/2017/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
      "name": "Mercedes-Benz GLA 220 d 4MATIC 7G-DCT (2018-2019)",
      "moose_kmh": 77,
      "wheelbase_mm": 2699,
      "ground_clearance_mm": 134,
      "gc_source": "km77",
      "weight_kg": 1595,
+     "drive": null,
      "tires": {
       "raw": "235/50 R18 97V / 235/50 R18 97V Continental ContiSportContact 5 SUV",
       "size": "235/50 R18 97V / 235/50 R18 97V",
@@ -1547,18 +1642,19 @@
      "gc": 0
     },
     {
-     "name": "Opel Astra Elegance 1.2 Turbo 96 kW (130 CV) (2021-2023)",
+     "name": "Toyota Corolla Hybrid 200 GR Sport (2022)",
      "moose_kmh": 76,
-     "wheelbase_mm": 2675,
-     "ground_clearance_mm": 140,
+     "wheelbase_mm": 2640,
+     "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1341,
+     "weight_kg": 1460,
+     "drive": null,
      "tires": {
-      "raw": "225/45 R17 94V / 225/45 R17 94V Michelin Primacy 4 S1",
-      "size": "225/45 R17 94V / 225/45 R17 94V",
-      "model": "Michelin Primacy 4 S1"
+      "raw": "225/40 R18 92W / 225/40 R18 92W Falken Ziex ZE914B Ecorun",
+      "size": "225/40 R18 92W / 225/40 R18 92W",
+      "model": "Falken Ziex ZE914B Ecorun"
      },
-     "km77": "https://www.km77.com/coches/opel/astra/2022/mediciones-propias",
+     "km77": "https://www.km77.com/coches/toyota/corolla/2023/mediciones-propias",
      "wb": 1,
      "gc": 0
     },
@@ -1569,6 +1665,7 @@
      "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1405,
+     "drive": null,
      "tires": {
       "raw": "225/45 R17 91W / 225/45 R17 91W Michelin Primacy 3",
       "size": "225/45 R17 91W / 225/45 R17 91W",
@@ -1585,6 +1682,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1451,
+     "drive": null,
      "tires": {
       "raw": "205/50 R17 89V / 205/50 R17 89V Bridgestone Turanza T001",
       "size": "205/50 R17 89V / 205/50 R17 89V",
@@ -1595,18 +1693,19 @@
      "gc": 0
     },
     {
-     "name": "Toyota Corolla Hybrid 200 GR Sport (2022)",
+     "name": "Opel Astra Elegance 1.2 Turbo 96 kW (130 CV) (2021-2023)",
      "moose_kmh": 76,
-     "wheelbase_mm": 2640,
-     "ground_clearance_mm": 135,
+     "wheelbase_mm": 2675,
+     "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1460,
+     "weight_kg": 1341,
+     "drive": null,
      "tires": {
-      "raw": "225/40 R18 92W / 225/40 R18 92W Falken Ziex ZE914B Ecorun",
-      "size": "225/40 R18 92W / 225/40 R18 92W",
-      "model": "Falken Ziex ZE914B Ecorun"
+      "raw": "225/45 R17 94V / 225/45 R17 94V Michelin Primacy 4 S1",
+      "size": "225/45 R17 94V / 225/45 R17 94V",
+      "model": "Michelin Primacy 4 S1"
      },
-     "km77": "https://www.km77.com/coches/toyota/corolla/2023/mediciones-propias",
+     "km77": "https://www.km77.com/coches/opel/astra/2022/mediciones-propias",
      "wb": 1,
      "gc": 0
     },
@@ -1617,6 +1716,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1485,
+     "drive": null,
      "tires": {
       "raw": "225/40 R18 92Y / 225/40 R18 92Y Continental ContiSportContact5",
       "size": "225/40 R18 92Y / 225/40 R18 92Y",
@@ -1627,44 +1727,13 @@
      "gc": 0
     },
     {
-     "name": "SEAT León 1.5 TSI 96 KW (130 CV) Start/Stop Xcellence Launch Pack L (2020-2020)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2686,
-     "ground_clearance_mm": 136,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1302,
-     "tires": {
-      "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Potenza S005 XL GTI",
-      "size": "225/40 R18 92Y / 225/40 R18 92Y",
-      "model": "Bridgestone Potenza S005 XL GTI"
-     },
-     "km77": "https://www.km77.com/coches/seat/leon/2020/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
-     "name": "Hyundai i30 Fastback T-GDi 1.4 103 kW (140 CV) DCT Style (2018-2019)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2650,
-     "ground_clearance_mm": 135,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1342,
-     "tires": {
-      "raw": "225/40 R18 92Y / 225/40 R18 92Y Michelin Pilot Sport 4",
-      "size": "225/40 R18 92Y / 225/40 R18 92Y",
-      "model": "Michelin Pilot Sport 4"
-     },
-     "km77": "https://www.km77.com/coches/hyundai/i30/2018/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
      "name": "Toyota Corolla 125H Feel! (2019-2020)",
      "moose_kmh": 75,
      "wheelbase_mm": 2640,
      "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1360,
+     "drive": null,
      "tires": {
       "raw": "225/45 R17 91W / 225/45 R17 91W Falken Ziex ZE914 B Ecorun",
       "size": "225/45 R17 91W / 225/45 R17 91W",
@@ -1675,12 +1744,30 @@
      "gc": 0
     },
     {
+     "name": "Hyundai i30 Fastback T-GDi 1.4 103 kW (140 CV) DCT Style (2018-2019)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2650,
+     "ground_clearance_mm": 135,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1342,
+     "drive": null,
+     "tires": {
+      "raw": "225/40 R18 92Y / 225/40 R18 92Y Michelin Pilot Sport 4",
+      "size": "225/40 R18 92Y / 225/40 R18 92Y",
+      "model": "Michelin Pilot Sport 4"
+     },
+     "km77": "https://www.km77.com/coches/hyundai/i30/2018/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
      "name": "KIA EV3 GT-line Long Range (2024)",
      "moose_kmh": 75,
      "wheelbase_mm": 2680,
      "ground_clearance_mm": 147,
      "gc_source": "km77",
      "weight_kg": 1885,
+     "drive": null,
      "tires": {
       "raw": "215/50 R19 97H / 215/50 R19 97H Hankook iON evo",
       "size": "215/50 R19 97H / 215/50 R19 97H",
@@ -1691,18 +1778,19 @@
      "gc": 0
     },
     {
-     "name": "Skoda Octavia Ambition 1.0 TSI mHEV 81 kW (110 CV) DSG (2020-2023)",
-     "moose_kmh": 74,
+     "name": "SEAT León 1.5 TSI 96 KW (130 CV) Start/Stop Xcellence Launch Pack L (2020-2020)",
+     "moose_kmh": 75,
      "wheelbase_mm": 2686,
-     "ground_clearance_mm": 140,
+     "ground_clearance_mm": 136,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1341,
+     "weight_kg": 1302,
+     "drive": null,
      "tires": {
-      "raw": "225/45 R18 91Y / 225/45 R18 91Y Bridgestone Turanza T005",
-      "size": "225/45 R18 91Y / 225/45 R18 91Y",
-      "model": "Bridgestone Turanza T005"
+      "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Potenza S005 XL GTI",
+      "size": "225/40 R18 92Y / 225/40 R18 92Y",
+      "model": "Bridgestone Potenza S005 XL GTI"
      },
-     "km77": "https://www.km77.com/coches/skoda/octavia/2020/mediciones-propias",
+     "km77": "https://www.km77.com/coches/seat/leon/2020/mediciones-propias",
      "wb": 1,
      "gc": 0
     },
@@ -1713,6 +1801,7 @@
      "ground_clearance_mm": 136,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1504,
+     "drive": null,
      "tires": {
       "raw": "235/35 R19 91Y / 235/35 R19 91Y Pirelli PZero",
       "size": "235/35 R19 91Y / 235/35 R19 91Y",
@@ -1723,28 +1812,13 @@
      "gc": 0
     },
     {
-     "name": "Renault Megane E-TECH iconic EV60 160 kW (220 CV) optimum charge (2021-2024)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2685,
-     "ground_clearance_mm": 135,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1711,
-     "tires": {
-      "raw": "215/45 R20 95T / 215/45 R20 95T Goodyear EfficientGrip Performance Electric Drive Technology (marcaje Renault)",
-      "size": "215/45 R20 95T / 215/45 R20 95T",
-      "model": "Goodyear EfficientGrip Performance Electric Drive Technology (marcaje Renault)"
-     },
-     "km77": "https://www.km77.com/coches/renault/megane/2022/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
      "name": "Mazda MX-30 Zenith (2020-2022)",
      "moose_kmh": 74,
      "wheelbase_mm": 2655,
      "ground_clearance_mm": 130,
      "gc_source": "km77",
      "weight_kg": 1720,
+     "drive": null,
      "tires": {
       "raw": "215/55 R18 95H / 215/55 R18 95H Bridgestone Turanza T005A",
       "size": "215/55 R18 95H / 215/55 R18 95H",
@@ -1755,12 +1829,47 @@
      "gc": 0
     },
     {
+     "name": "Renault Megane E-TECH iconic EV60 160 kW (220 CV) optimum charge (2021-2024)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2685,
+     "ground_clearance_mm": 135,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1711,
+     "drive": null,
+     "tires": {
+      "raw": "215/45 R20 95T / 215/45 R20 95T Goodyear EfficientGrip Performance Electric Drive Technology (marcaje Renault)",
+      "size": "215/45 R20 95T / 215/45 R20 95T",
+      "model": "Goodyear EfficientGrip Performance Electric Drive Technology (marcaje Renault)"
+     },
+     "km77": "https://www.km77.com/coches/renault/megane/2022/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
+     "name": "Skoda Octavia Ambition 1.0 TSI mHEV 81 kW (110 CV) DSG (2020-2023)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2686,
+     "ground_clearance_mm": 140,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1341,
+     "drive": null,
+     "tires": {
+      "raw": "225/45 R18 91Y / 225/45 R18 91Y Bridgestone Turanza T005",
+      "size": "225/45 R18 91Y / 225/45 R18 91Y",
+      "model": "Bridgestone Turanza T005"
+     },
+     "km77": "https://www.km77.com/coches/skoda/octavia/2020/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
      "name": "Audi Q2 design edition 1.4 TFSI CoD 110 kW (150 CV) S tronic 7 vel. (2016-2018)",
      "moose_kmh": 73,
      "wheelbase_mm": 2601,
      "ground_clearance_mm": 144,
      "gc_source": "verified (web search: cars-data 142-144)",
      "weight_kg": 1355,
+     "drive": null,
      "tires": {
       "raw": "215/50 R18 92W / 215/50 R18 92W Michelin Primacy 3",
       "size": "215/50 R18 92W / 215/50 R18 92W",
@@ -1771,12 +1880,30 @@
      "gc": 0
     },
     {
+     "name": "Audi A3 Sportback 35 TFSI 110 kW (150 CV) (2020-2022)",
+     "moose_kmh": 72,
+     "wheelbase_mm": 2631,
+     "ground_clearance_mm": 140,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1645,
+     "drive": null,
+     "tires": {
+      "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005 A0",
+      "size": "225/40 R18 92Y / 225/40 R18 92Y",
+      "model": "Bridgestone Turanza T005 A0"
+     },
+     "km77": "https://www.km77.com/coches/audi/a3/2020/mediciones-propias",
+     "wb": 1,
+     "gc": 0
+    },
+    {
      "name": "Opel Astra 5p Dynamic 1.4 Turbo 92 kW (125 CV) Start/Stop (2015-2018)",
      "moose_kmh": 72,
      "wheelbase_mm": 2662,
      "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1278,
+     "drive": null,
      "tires": {
       "raw": "225/45 R17 91V / 225/45 R17 91V Michelin Primacy 3",
       "size": "225/45 R17 91V / 225/45 R17 91V",
@@ -1793,6 +1920,7 @@
      "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1280,
+     "drive": null,
      "tires": {
       "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005",
       "size": "225/40 R18 92Y / 225/40 R18 92Y",
@@ -1803,28 +1931,13 @@
      "gc": 0
     },
     {
-     "name": "Audi A3 Sportback 35 TFSI 110 kW (150 CV) (2020-2022)",
-     "moose_kmh": 72,
-     "wheelbase_mm": 2631,
-     "ground_clearance_mm": 140,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1645,
-     "tires": {
-      "raw": "225/40 R18 92Y / 225/40 R18 92Y Bridgestone Turanza T005 A0",
-      "size": "225/40 R18 92Y / 225/40 R18 92Y",
-      "model": "Bridgestone Turanza T005 A0"
-     },
-     "km77": "https://www.km77.com/coches/audi/a3/2020/mediciones-propias",
-     "wb": 1,
-     "gc": 0
-    },
-    {
      "name": "Toyota C-HR 220PH Advance (2023-2025)",
      "moose_kmh": 71,
      "wheelbase_mm": 2640,
      "ground_clearance_mm": 137,
      "gc_source": "km77",
      "weight_kg": 1720,
+     "drive": null,
      "tires": {
       "raw": "225/55 R18 98V / 225/55 R18 98V Falken Ziex ZE310 Ecorun",
       "size": "225/55 R18 98V / 225/55 R18 98V",
@@ -1841,6 +1954,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1645,
+     "drive": null,
      "tires": {
       "raw": "225/45 R18 92Y / 225/45 R18 92Y Bridgestone Turanza T005",
       "size": "225/45 R18 92Y / 225/45 R18 92Y",
@@ -1859,6 +1973,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "km77",
      "weight_kg": 1648,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 103V XL / 235/50 R19 103V XL Continental PremiumContact 6",
       "size": "235/50 R19 103V XL / 235/50 R19 103V XL",
@@ -1875,6 +1990,7 @@
      "ground_clearance_mm": 165,
      "gc_source": "verified (MINI 보도자료 F60 Cooper S E ALL4 · Cooper S ALL4 빈 차(empty) 165mm / KM77 147mm는 기준 불명)",
      "weight_kg": 1865,
+     "drive": null,
      "tires": {
       "raw": "225/50 R18 99W / 225/50 R18 99W Pirelli Cinturato P7",
       "size": "225/50 R18 99W / 225/50 R18 99W",
@@ -1891,6 +2007,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "km77",
      "weight_kg": 1308,
+     "drive": null,
      "tires": {
       "raw": "205/60 R16 92H / 205/60 R16 92H Hankook Kinergy Eco 2",
       "size": "205/60 R16 92H / 205/60 R16 92H",
@@ -1907,6 +2024,7 @@
      "ground_clearance_mm": 169,
      "gc_source": "km77",
      "weight_kg": 1409,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 / 225/40 R19 - -",
       "size": "225/40 R19 / 225/40 R19",
@@ -1917,12 +2035,30 @@
      "gc": 1
     },
     {
+     "name": "Peugeot e-2008 GT Pack 100 kW (136 CV) (2021-2022)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2605,
+     "ground_clearance_mm": 170,
+     "gc_source": "km77",
+     "weight_kg": 1623,
+     "drive": null,
+     "tires": {
+      "raw": "215/55 R18 99V / 215/55 R18 99V Michelin Primacy 4",
+      "size": "215/55 R18 99V / 215/55 R18 99V",
+      "model": "Michelin Primacy 4"
+     },
+     "km77": "https://www.km77.com/coches/peugeot/2008/2020/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
      "name": "Renault Captur Zen Energy TCe 66 kW (90 CV) (2017-2018)",
      "moose_kmh": 77,
      "wheelbase_mm": 2606,
      "ground_clearance_mm": 170,
      "gc_source": "km77",
      "weight_kg": 1248,
+     "drive": null,
      "tires": {
       "raw": "205/55 R17 91V / 205/55 R17 91V Goodyear EfficientGrip Performance",
       "size": "205/55 R17 91V / 205/55 R17 91V",
@@ -1939,6 +2075,7 @@
      "ground_clearance_mm": 161,
      "gc_source": "km77",
      "weight_kg": 1495,
+     "drive": null,
      "tires": {
       "raw": "215/50 R18 96V / 215/50 R18 96V Giti GitiComfort 225 v1",
       "size": "215/50 R18 96V / 215/50 R18 96V",
@@ -1955,6 +2092,7 @@
      "ground_clearance_mm": 172,
      "gc_source": "km77",
      "weight_kg": 1600,
+     "drive": null,
      "tires": {
       "raw": "245/45 R19 98W / 245/45 R19 98W Continental ContiSportContact 5",
       "size": "245/45 R19 98W / 245/45 R19 98W",
@@ -1965,28 +2103,13 @@
      "gc": 1
     },
     {
-     "name": "Peugeot e-2008 GT Pack 100 kW (136 CV) (2021-2022)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2605,
-     "ground_clearance_mm": 170,
-     "gc_source": "km77",
-     "weight_kg": 1623,
-     "tires": {
-      "raw": "215/55 R18 99V / 215/55 R18 99V Michelin Primacy 4",
-      "size": "215/55 R18 99V / 215/55 R18 99V",
-      "model": "Michelin Primacy 4"
-     },
-     "km77": "https://www.km77.com/coches/peugeot/2008/2020/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
      "name": "KIA Sportage 2.0 Mild Hybrid 136 kW (185 CV) 4x4 (2018-2019)",
      "moose_kmh": 77,
      "wheelbase_mm": 2670,
      "ground_clearance_mm": 172,
      "gc_source": "km77",
      "weight_kg": 1723,
+     "drive": null,
      "tires": {
       "raw": "245/45 R19 98W / 245/45 R19 98W Continental ContiSportContact 5",
       "size": "245/45 R19 98W / 245/45 R19 98W",
@@ -1997,44 +2120,13 @@
      "gc": 1
     },
     {
-     "name": "KIA XCeed 1.0 T-GDi Emotion 88 kW (120 CV) (2019-2021)",
-     "moose_kmh": 76,
-     "wheelbase_mm": 2650,
-     "ground_clearance_mm": 172,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1332,
-     "tires": {
-      "raw": "235/45 R18 94V / 235/45 R18 94V Continental ContiSportContact 5",
-      "size": "235/45 R18 94V / 235/45 R18 94V",
-      "model": "Continental ContiSportContact 5"
-     },
-     "km77": "https://www.km77.com/coches/kia/xceed/2020/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
-     "name": "CUPRA Ateca 2.0 TSI 221 kW (300 CV) 4Drive DSG 7 vel. (2018-2020)",
-     "moose_kmh": 76,
-     "wheelbase_mm": 2631,
-     "ground_clearance_mm": 165,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1615,
-     "tires": {
-      "raw": "245/40 R19 / 245/40 R19 Pirelli PZero",
-      "size": "245/40 R19 / 245/40 R19",
-      "model": "Pirelli PZero"
-     },
-     "km77": "https://www.km77.com/coches/cupra/ateca/2019/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
      "name": "Peugeot E-2008 GT 115 kW (156 CV) (2023)",
      "moose_kmh": 76,
      "wheelbase_mm": 2605,
      "ground_clearance_mm": 170,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1625,
+     "drive": null,
      "tires": {
       "raw": "215/60 R17 96H / 215/60 R17 96H Continental EcoContact 6Q",
       "size": "215/60 R17 96H / 215/60 R17 96H",
@@ -2045,12 +2137,47 @@
      "gc": 1
     },
     {
+     "name": "CUPRA Ateca 2.0 TSI 221 kW (300 CV) 4Drive DSG 7 vel. (2018-2020)",
+     "moose_kmh": 76,
+     "wheelbase_mm": 2631,
+     "ground_clearance_mm": 165,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1615,
+     "drive": null,
+     "tires": {
+      "raw": "245/40 R19 / 245/40 R19 Pirelli PZero",
+      "size": "245/40 R19 / 245/40 R19",
+      "model": "Pirelli PZero"
+     },
+     "km77": "https://www.km77.com/coches/cupra/ateca/2019/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
+     "name": "KIA XCeed 1.0 T-GDi Emotion 88 kW (120 CV) (2019-2021)",
+     "moose_kmh": 76,
+     "wheelbase_mm": 2650,
+     "ground_clearance_mm": 172,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1332,
+     "drive": null,
+     "tires": {
+      "raw": "235/45 R18 94V / 235/45 R18 94V Continental ContiSportContact 5",
+      "size": "235/45 R18 94V / 235/45 R18 94V",
+      "model": "Continental ContiSportContact 5"
+     },
+     "km77": "https://www.km77.com/coches/kia/xceed/2020/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
      "name": "Toyota C-HR Hybrid Advance (2016-2018)",
      "moose_kmh": 75,
      "wheelbase_mm": 2640,
      "ground_clearance_mm": 150,
      "gc_source": "verified approx (5.9 in)",
      "weight_kg": 1455,
+     "drive": null,
      "tires": {
       "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 3",
       "size": "225/50 R18 95V / 225/50 R18 95V",
@@ -2061,28 +2188,13 @@
      "gc": 1
     },
     {
-     "name": "Skoda Scout 2.0 TDI 110 kW (150 CV) 4x4 (2017-2019)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2680,
-     "ground_clearance_mm": 171,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1526,
-     "tires": {
-      "raw": "225/45 R18 95W / 225/45 R18 95W GoodYear EfficientGrip Performance",
-      "size": "225/45 R18 95W / 225/45 R18 95W",
-      "model": "GoodYear EfficientGrip Performance"
-     },
-     "km77": "https://www.km77.com/coches/skoda/scout/2017/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
      "name": "Toyota C-HR 180H Kaji Edition (2019-2020)",
      "moose_kmh": 75,
      "wheelbase_mm": 2640,
      "ground_clearance_mm": 150,
      "gc_source": "verified approx (5.9 in)",
      "weight_kg": 1560,
+     "drive": null,
      "tires": {
       "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 3",
       "size": "225/50 R18 95V / 225/50 R18 95V",
@@ -2093,12 +2205,30 @@
      "gc": 1
     },
     {
+     "name": "Skoda Scout 2.0 TDI 110 kW (150 CV) 4x4 (2017-2019)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2680,
+     "ground_clearance_mm": 171,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1526,
+     "drive": null,
+     "tires": {
+      "raw": "225/45 R18 95W / 225/45 R18 95W GoodYear EfficientGrip Performance",
+      "size": "225/45 R18 95W / 225/45 R18 95W",
+      "model": "GoodYear EfficientGrip Performance"
+     },
+     "km77": "https://www.km77.com/coches/skoda/scout/2017/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
      "name": "BMW iX2 xDrive30 (2023-2026)",
      "moose_kmh": 75,
      "wheelbase_mm": 2692,
      "ground_clearance_mm": 167,
      "gc_source": "km77",
      "weight_kg": 2095,
+     "drive": null,
      "tires": {
       "raw": "245/40 R20 99Y / 245/40 R20 99Y Pirelli PZero",
       "size": "245/40 R20 99Y / 245/40 R20 99Y",
@@ -2109,60 +2239,13 @@
      "gc": 1
     },
     {
-     "name": "Volkswagen T-Roc R-Line 1.5 eTSI 110 kW (150 CV) DSG (2025)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2629,
-     "ground_clearance_mm": 160,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1474,
-     "tires": {
-      "raw": "225/40 R20 94W / 225/40 R20 94W Bridgestone Turanza 6 Enliten",
-      "size": "225/40 R20 94W / 225/40 R20 94W",
-      "model": "Bridgestone Turanza 6 Enliten"
-     },
-     "km77": "https://www.km77.com/coches/volkswagen/t-roc/2026/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
-     "name": "KIA Sportage 1.6 GDi Emotion 97 kW (132 CV) 4x2 (2018-2020)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2670,
-     "ground_clearance_mm": 172,
-     "gc_source": "km77",
-     "weight_kg": 1490,
-     "tires": {
-      "raw": "225/60 R17 91V / 225/60 R17 91V Continental PremiumContact 5",
-      "size": "225/60 R17 91V / 225/60 R17 91V",
-      "model": "Continental PremiumContact 5"
-     },
-     "km77": "https://www.km77.com/coches/kia/sportage/2018/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
-     "name": "Alfa Romeo Tonale Hybrid 130 TCT Edizione Speciale (2022-2023)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2636,
-     "ground_clearance_mm": 156,
-     "gc_source": "km77",
-     "weight_kg": 1600,
-     "tires": {
-      "raw": "- / - Pirelli PZero",
-      "size": "",
-      "model": "Pirelli PZero"
-     },
-     "km77": "https://www.km77.com/coches/alfa-romeo/tonale/2022/estandar/estandar/tonale-special-edition-hybrid-96-kw-130-cv/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
      "name": "Hyundai Kona Eléctrico 150 kW (204 CV) Style 64 kWh (2018-2021)",
      "moose_kmh": 74,
      "wheelbase_mm": 2600,
      "ground_clearance_mm": 158,
      "gc_source": "km77",
      "weight_kg": 1760,
+     "drive": null,
      "tires": {
       "raw": "215/55 R17 94V / 215/55 R17 94V Nexen Nfera SU1",
       "size": "215/55 R17 94V / 215/55 R17 94V",
@@ -2173,12 +2256,64 @@
      "gc": 1
     },
     {
+     "name": "Volkswagen T-Roc R-Line 1.5 eTSI 110 kW (150 CV) DSG (2025)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2629,
+     "ground_clearance_mm": 160,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1474,
+     "drive": null,
+     "tires": {
+      "raw": "225/40 R20 94W / 225/40 R20 94W Bridgestone Turanza 6 Enliten",
+      "size": "225/40 R20 94W / 225/40 R20 94W",
+      "model": "Bridgestone Turanza 6 Enliten"
+     },
+     "km77": "https://www.km77.com/coches/volkswagen/t-roc/2026/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
+     "name": "Alfa Romeo Tonale Hybrid 130 TCT Edizione Speciale (2022-2023)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2636,
+     "ground_clearance_mm": 156,
+     "gc_source": "km77",
+     "weight_kg": 1600,
+     "drive": null,
+     "tires": {
+      "raw": "- / - Pirelli PZero",
+      "size": "",
+      "model": "Pirelli PZero"
+     },
+     "km77": "https://www.km77.com/coches/alfa-romeo/tonale/2022/estandar/estandar/tonale-special-edition-hybrid-96-kw-130-cv/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
+     "name": "KIA Sportage 1.6 GDi Emotion 97 kW (132 CV) 4x2 (2018-2020)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2670,
+     "ground_clearance_mm": 172,
+     "gc_source": "km77",
+     "weight_kg": 1490,
+     "drive": null,
+     "tires": {
+      "raw": "225/60 R17 91V / 225/60 R17 91V Continental PremiumContact 5",
+      "size": "225/60 R17 91V / 225/60 R17 91V",
+      "model": "Continental PremiumContact 5"
+     },
+     "km77": "https://www.km77.com/coches/kia/sportage/2018/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
      "name": "Hyundai Tucson PHEV 1.6 TGDI 195 kW (265 CV) 6AT 4X4 Style (2021-2024)",
      "moose_kmh": 74,
      "wheelbase_mm": 2680,
      "ground_clearance_mm": 170,
      "gc_source": "km77",
      "weight_kg": 1893,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 103V / 235/50 R19 103V Michelin Primacy 4",
       "size": "235/50 R19 103V / 235/50 R19 103V",
@@ -2195,6 +2330,7 @@
      "ground_clearance_mm": 174,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1209,
+     "drive": null,
      "tires": {
       "raw": "205/60 R16 92H / 205/60 R16 92H Hankook Ventus Prime 3",
       "size": "205/60 R16 92H / 205/60 R16 92H",
@@ -2211,6 +2347,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "km77",
      "weight_kg": 1620,
+     "drive": null,
      "tires": {
       "raw": "215/60 R17 98V / 215/60 R17 98V Hankook iON GT SUV",
       "size": "215/60 R17 98V / 215/60 R17 98V",
@@ -2221,28 +2358,13 @@
      "gc": 1
     },
     {
-     "name": "Mitsubishi ASX 130T MHEV 7DCT Kaiteki (2024-2025)",
-     "moose_kmh": 72,
-     "wheelbase_mm": 2639,
-     "ground_clearance_mm": 173,
-     "gc_source": "km77",
-     "weight_kg": 1373,
-     "tires": {
-      "raw": "215/55 R18 95H / 215/55 R18 95H Continental EcoContact 6Q",
-      "size": "215/55 R18 95H / 215/55 R18 95H",
-      "model": "Continental EcoContact 6Q"
-     },
-     "km77": "https://www.km77.com/coches/mitsubishi/asx/2024/mediciones-propias",
-     "wb": 1,
-     "gc": 1
-    },
-    {
      "name": "Fiat Tipo 5p 1.6 Multijet II 88 kW (120 CV) Lounge (2016-2018)",
      "moose_kmh": 72,
      "wheelbase_mm": 2638,
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1445,
+     "drive": null,
      "tires": {
       "raw": "225/45 R17 91V / 225/45 R17 91V Continental ContiEcoContact 5",
       "size": "225/45 R17 91V / 225/45 R17 91V",
@@ -2253,12 +2375,30 @@
      "gc": 1
     },
     {
+     "name": "Mitsubishi ASX 130T MHEV 7DCT Kaiteki (2024-2025)",
+     "moose_kmh": 72,
+     "wheelbase_mm": 2639,
+     "ground_clearance_mm": 173,
+     "gc_source": "km77",
+     "weight_kg": 1373,
+     "drive": null,
+     "tires": {
+      "raw": "215/55 R18 95H / 215/55 R18 95H Continental EcoContact 6Q",
+      "size": "215/55 R18 95H / 215/55 R18 95H",
+      "model": "Continental EcoContact 6Q"
+     },
+     "km77": "https://www.km77.com/coches/mitsubishi/asx/2024/mediciones-propias",
+     "wb": 1,
+     "gc": 1
+    },
+    {
      "name": "BMW iX1 xDrive30 (2022-2026)",
      "moose_kmh": 72,
      "wheelbase_mm": 2692,
      "ground_clearance_mm": 170,
      "gc_source": "km77",
      "weight_kg": 2085,
+     "drive": null,
      "tires": {
       "raw": "245/45 R19 102Y / 245/45 R19 102Y Hankook Ventus S1 evo3 (homologación BMW)",
       "size": "245/45 R19 102Y / 245/45 R19 102Y",
@@ -2275,6 +2415,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1709,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 103V / 235/50 R19 103V Michelin Primacy 4",
       "size": "235/50 R19 103V / 235/50 R19 103V",
@@ -2291,6 +2432,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "km77",
      "weight_kg": 1267,
+     "drive": null,
      "tires": {
       "raw": "215/55 R18 99V / 215/55 R18 99V Michelin Primacy 4",
       "size": "215/55 R18 99V / 215/55 R18 99V",
@@ -2307,6 +2449,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1390,
+     "drive": null,
      "tires": {
       "raw": "225/45 R17V XL / 225/45 R17V XL Continental ContiEcoContact 6",
       "size": "225/45 R17V XL / 225/45 R17V XL",
@@ -2325,6 +2468,7 @@
      "ground_clearance_mm": 188,
      "gc_source": "verified (web search: cars-data)",
      "weight_kg": 1370,
+     "drive": null,
      "tires": {
       "raw": "225/55 R18 98V / 225/55 R18 98V Michelin Primacy 3",
       "size": "225/55 R18 98V / 225/55 R18 98V",
@@ -2335,28 +2479,13 @@
      "gc": 2
     },
     {
-     "name": "Mitsubishi Eclipse Cross 150T Motion 2WD (2017-2018)",
-     "moose_kmh": 80,
-     "wheelbase_mm": 2670,
-     "ground_clearance_mm": 183,
-     "gc_source": "km77",
-     "weight_kg": 1455,
-     "tires": {
-      "raw": "225/55 R18 98H / 225/55 R18 98H Yokohama BluEarth E70",
-      "size": "225/55 R18 98H / 225/55 R18 98H",
-      "model": "Yokohama BluEarth E70"
-     },
-     "km77": "https://www.km77.com/coches/mitsubishi/eclipse-cross/2018/estandar/motion/eclipse-cross-150t-motion-2wd/mediciones-propias",
-     "wb": 1,
-     "gc": 2
-    },
-    {
      "name": "Skoda Karoq Style 2.0 TDI 110 kW (150 CV) DSG 4x4 (2017-2018)",
      "moose_kmh": 80,
      "wheelbase_mm": 2630,
      "ground_clearance_mm": 176,
      "gc_source": "km77",
      "weight_kg": 1591,
+     "drive": null,
      "tires": {
       "raw": "225/45 R19 92W / 225/45 R19 92W Bridgestone Dueler H/P",
       "size": "225/45 R19 92W / 225/45 R19 92W",
@@ -2367,18 +2496,19 @@
      "gc": 2
     },
     {
-     "name": "Skoda Kamiq Monte Carlo 1.5 TSI 110 kW (150 CV) DSG (2023)",
-     "moose_kmh": 79,
-     "wheelbase_mm": 2651,
-     "ground_clearance_mm": 188,
+     "name": "Mitsubishi Eclipse Cross 150T Motion 2WD (2017-2018)",
+     "moose_kmh": 80,
+     "wheelbase_mm": 2670,
+     "ground_clearance_mm": 183,
      "gc_source": "km77",
-     "weight_kg": 1280,
+     "weight_kg": 1455,
+     "drive": null,
      "tires": {
-      "raw": "215/45 R18 89V / 215/45 R18 89V Goodyear Eagle F1 Asymmetric 3",
-      "size": "215/45 R18 89V / 215/45 R18 89V",
-      "model": "Goodyear Eagle F1 Asymmetric 3"
+      "raw": "225/55 R18 98H / 225/55 R18 98H Yokohama BluEarth E70",
+      "size": "225/55 R18 98H / 225/55 R18 98H",
+      "model": "Yokohama BluEarth E70"
      },
-     "km77": "https://www.km77.com/coches/skoda/kamiq/2024/mediciones-propias",
+     "km77": "https://www.km77.com/coches/mitsubishi/eclipse-cross/2018/estandar/motion/eclipse-cross-150t-motion-2wd/mediciones-propias",
      "wb": 1,
      "gc": 2
     },
@@ -2389,6 +2519,7 @@
      "ground_clearance_mm": 184,
      "gc_source": "verified (Kia 스페인 보도자료: Tech·Emotion 트림 184mm, Concept·Drive 172mm)",
      "weight_kg": 1332,
+     "drive": null,
      "tires": {
       "raw": "235/45 R18 94V / 235/45 R18 94V Continental ContiSportContact 5",
       "size": "235/45 R18 94V / 235/45 R18 94V",
@@ -2399,12 +2530,30 @@
      "gc": 2
     },
     {
+     "name": "Skoda Kamiq Monte Carlo 1.5 TSI 110 kW (150 CV) DSG (2023)",
+     "moose_kmh": 79,
+     "wheelbase_mm": 2651,
+     "ground_clearance_mm": 188,
+     "gc_source": "km77",
+     "weight_kg": 1280,
+     "drive": null,
+     "tires": {
+      "raw": "215/45 R18 89V / 215/45 R18 89V Goodyear Eagle F1 Asymmetric 3",
+      "size": "215/45 R18 89V / 215/45 R18 89V",
+      "model": "Goodyear Eagle F1 Asymmetric 3"
+     },
+     "km77": "https://www.km77.com/coches/skoda/kamiq/2024/mediciones-propias",
+     "wb": 1,
+     "gc": 2
+    },
+    {
      "name": "Ebro s700 1.6 TGDI 147 CV Luxury (2024)",
      "moose_kmh": 79,
      "wheelbase_mm": 2670,
      "ground_clearance_mm": 177,
      "gc_source": "km77",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "225/55 R19 99V / 225/55 R19 99V Kumho Ecsta PS71",
       "size": "225/55 R19 99V / 225/55 R19 99V",
@@ -2421,6 +2570,7 @@
      "ground_clearance_mm": 185,
      "gc_source": "km77",
      "weight_kg": 1316,
+     "drive": null,
      "tires": {
       "raw": "215/60 R16 95H / 215/60 R16 95H Michelin Energy Saver",
       "size": "215/60 R16 95H / 215/60 R16 95H",
@@ -2437,6 +2587,7 @@
      "ground_clearance_mm": 175,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1234,
+     "drive": null,
      "tires": {
       "raw": "215/50 R17 91H M+S / 215/50 R17 91H M+S Hankook Kinergy 4S",
       "size": "215/50 R17 91H M+S / 215/50 R17 91H M+S",
@@ -2447,28 +2598,13 @@
      "gc": 2
     },
     {
-     "name": "Opel Frontera Hybrid 145 GS (2025)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2670,
-     "ground_clearance_mm": 190,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1344,
-     "tires": {
-      "raw": "215/60 R17 100V / 215/60 R17 100V Goodyear Vector 4Seasons Gen-3",
-      "size": "215/60 R17 100V / 215/60 R17 100V",
-      "model": "Goodyear Vector 4Seasons Gen-3"
-     },
-     "km77": "https://www.km77.com/coches/opel/frontera/2025/mediciones-propias",
-     "wb": 1,
-     "gc": 2
-    },
-    {
      "name": "Honda HR-V e:HEV Advance Style Plus (2025)",
      "moose_kmh": 77,
      "wheelbase_mm": 2610,
      "ground_clearance_mm": 188,
      "gc_source": "km77",
      "weight_kg": 1455,
+     "drive": null,
      "tires": {
       "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 4",
       "size": "225/50 R18 95V / 225/50 R18 95V",
@@ -2485,6 +2621,7 @@
      "ground_clearance_mm": 180,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1687,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 100V XL / 235/45 R20 100V XL Michelin Primacy 4 S1",
       "size": "235/45 R20 100V XL / 235/45 R20 100V XL",
@@ -2495,12 +2632,30 @@
      "gc": 2
     },
     {
+     "name": "Opel Frontera Hybrid 145 GS (2025)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2670,
+     "ground_clearance_mm": 190,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1344,
+     "drive": null,
+     "tires": {
+      "raw": "215/60 R17 100V / 215/60 R17 100V Goodyear Vector 4Seasons Gen-3",
+      "size": "215/60 R17 100V / 215/60 R17 100V",
+      "model": "Goodyear Vector 4Seasons Gen-3"
+     },
+     "km77": "https://www.km77.com/coches/opel/frontera/2025/mediciones-propias",
+     "wb": 1,
+     "gc": 2
+    },
+    {
      "name": "Suzuki S-Cross 1.6 DDiS GLX 4WD (2016-2019)",
      "moose_kmh": 76,
      "wheelbase_mm": 2600,
      "ground_clearance_mm": 180,
      "gc_source": "km77",
      "weight_kg": 1410,
+     "drive": null,
      "tires": {
       "raw": "215/55 R17 V / 215/55 R17 V Continental ContiEcoContact 5",
       "size": "215/55 R17 V / 215/55 R17 V",
@@ -2517,6 +2672,7 @@
      "ground_clearance_mm": 190,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1498,
+     "drive": null,
      "tires": {
       "raw": "215/55 R18 99V / 215/55 R18 99V Michelin Primacy 4",
       "size": "215/55 R18 99V / 215/55 R18 99V",
@@ -2533,6 +2689,7 @@
      "ground_clearance_mm": 175,
      "gc_source": "km77",
      "weight_kg": 1455,
+     "drive": null,
      "tires": {
       "raw": "215/55 R18 95H / 215/55 R18 95H Bridgestone Turanza T005A",
       "size": "215/55 R18 95H / 215/55 R18 95H",
@@ -2549,6 +2706,7 @@
      "ground_clearance_mm": 195,
      "gc_source": "km77",
      "weight_kg": 1865,
+     "drive": null,
      "tires": {
       "raw": "235/50 R20 100V / 235/50 R20 100V Bridgestone Alenza 001RTF",
       "size": "235/50 R20 100V / 235/50 R20 100V",
@@ -2559,28 +2717,13 @@
      "gc": 2
     },
     {
-     "name": "Mazda CX-30 Zenith 2.0 SKYACTIV-G 90 kW (122 CV) (2019-2021)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2655,
-     "ground_clearance_mm": 175,
-     "gc_source": "km77",
-     "weight_kg": 1395,
-     "tires": {
-      "raw": "215/55 R18 95H / 215/55 R18 95H Bridgestone Turanza T005A",
-      "size": "215/55 R18 95H / 215/55 R18 95H",
-      "model": "Bridgestone Turanza T005A"
-     },
-     "km77": "https://www.km77.com/coches/mazda/cx-30/2020/estandar/zenith/cx-30-zenith-20-skyactiv-g-90-kw-122-cv/mediciones-propias",
-     "wb": 1,
-     "gc": 2
-    },
-    {
      "name": "Honda HR-V 1.5 i-MMD Advance Style (2021-2025)",
      "moose_kmh": 74,
      "wheelbase_mm": 2610,
      "ground_clearance_mm": 188,
      "gc_source": "km77",
      "weight_kg": 1455,
+     "drive": null,
      "tires": {
       "raw": "225/50 R18 95V / 225/50 R18 95V Michelin Primacy 4",
       "size": "225/50 R18 95V / 225/50 R18 95V",
@@ -2591,12 +2734,30 @@
      "gc": 2
     },
     {
+     "name": "Mazda CX-30 Zenith 2.0 SKYACTIV-G 90 kW (122 CV) (2019-2021)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2655,
+     "ground_clearance_mm": 175,
+     "gc_source": "km77",
+     "weight_kg": 1395,
+     "drive": null,
+     "tires": {
+      "raw": "215/55 R18 95H / 215/55 R18 95H Bridgestone Turanza T005A",
+      "size": "215/55 R18 95H / 215/55 R18 95H",
+      "model": "Bridgestone Turanza T005A"
+     },
+     "km77": "https://www.km77.com/coches/mazda/cx-30/2020/estandar/zenith/cx-30-zenith-20-skyactiv-g-90-kw-122-cv/mediciones-propias",
+     "wb": 1,
+     "gc": 2
+    },
+    {
      "name": "Mitsubishi ASX 160 DI-D Motion (2018-2018)",
      "moose_kmh": 74,
      "wheelbase_mm": 2670,
      "ground_clearance_mm": 180,
      "gc_source": "km77",
      "weight_kg": 1455,
+     "drive": null,
      "tires": {
       "raw": "225/55 R18 98V / 225/55 R18 98V Bridgestone Dueler H/P Sport",
       "size": "225/55 R18 98V / 225/55 R18 98V",
@@ -2613,6 +2774,7 @@
      "ground_clearance_mm": 190,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1579,
+     "drive": null,
      "tires": {
       "raw": "235/50 R18 101V / 235/50 R18 101V Continental ContiSportContact5",
       "size": "235/50 R18 101V / 235/50 R18 101V",
@@ -2623,28 +2785,13 @@
      "gc": 2
     },
     {
-     "name": "SsangYong Korando G15T 4x2 Limited 120 kW (163 CV) (2019-2020)",
-     "moose_kmh": 73,
-     "wheelbase_mm": 2675,
-     "ground_clearance_mm": 182,
-     "gc_source": "km77",
-     "weight_kg": 1480,
-     "tires": {
-      "raw": "235/55 R18 100H / 235/55 R18 100H Hankook Ventus Prime 3",
-      "size": "235/55 R18 100H / 235/55 R18 100H",
-      "model": "Hankook Ventus Prime 3"
-     },
-     "km77": "https://www.km77.com/coches/ssangyong/korando/2019/estandar/limited/korando-g15t-4x2-limited/mediciones-propias",
-     "wb": 1,
-     "gc": 2
-    },
-    {
      "name": "BMW X1 sDrive18i Aut. (2017-2018)",
      "moose_kmh": 73,
      "wheelbase_mm": 2670,
      "ground_clearance_mm": 183,
      "gc_source": "km77",
      "weight_kg": 1505,
+     "drive": null,
      "tires": {
       "raw": "225/50 R18 95W / 225/50 R18 95W Pirelli Cinturato P7",
       "size": "225/50 R18 95W / 225/50 R18 95W",
@@ -2661,6 +2808,7 @@
      "ground_clearance_mm": 182,
      "gc_source": "km77",
      "weight_kg": 1535,
+     "drive": null,
      "tires": {
       "raw": "225/45 R19 92W / 225/45 R19 92W Pirelli Cinturato P7",
       "size": "225/45 R19 92W / 225/45 R19 92W",
@@ -2671,12 +2819,30 @@
      "gc": 2
     },
     {
+     "name": "SsangYong Korando G15T 4x2 Limited 120 kW (163 CV) (2019-2020)",
+     "moose_kmh": 73,
+     "wheelbase_mm": 2675,
+     "ground_clearance_mm": 182,
+     "gc_source": "km77",
+     "weight_kg": 1480,
+     "drive": null,
+     "tires": {
+      "raw": "235/55 R18 100H / 235/55 R18 100H Hankook Ventus Prime 3",
+      "size": "235/55 R18 100H / 235/55 R18 100H",
+      "model": "Hankook Ventus Prime 3"
+     },
+     "km77": "https://www.km77.com/coches/ssangyong/korando/2019/estandar/limited/korando-g15t-4x2-limited/mediciones-propias",
+     "wb": 1,
+     "gc": 2
+    },
+    {
      "name": "Renault 4 E-Tech iconic 110 kW (150 CV) 52 kWh (2025)",
      "moose_kmh": 71,
      "wheelbase_mm": 2624,
      "ground_clearance_mm": 181,
      "gc_source": "km77",
      "weight_kg": 1537,
+     "drive": null,
      "tires": {
       "raw": "195/60 R18 96H / 195/60 R18 96H Goodyear Vector 4Seasons Gen-3",
       "size": "195/60 R18 96H / 195/60 R18 96H",
@@ -2693,6 +2859,7 @@
      "ground_clearance_mm": 189,
      "gc_source": "km77",
      "weight_kg": 1589,
+     "drive": null,
      "tires": {
       "raw": "225/45 R19 92W / 225/45 R19 92W Bridgestone Dueler H/P Sport",
       "size": "225/45 R19 92W / 225/45 R19 92W",
@@ -2709,6 +2876,7 @@
      "ground_clearance_mm": 190,
      "gc_source": "km77",
      "weight_kg": 1665,
+     "drive": null,
      "tires": {
       "raw": "225/60 R18 100H / 225/60 R18 100H Dunlop Grandtrek PT30",
       "size": "225/60 R18 100H / 225/60 R18 100H",
@@ -2727,6 +2895,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "verified (web search: carsguide)",
      "weight_kg": 1442,
+     "drive": null,
      "tires": {
       "raw": "215/60 R17 96H / 215/60 R17 96H Goodyear Vector 4Seasons Gen-2 M+S",
       "size": "215/60 R17 96H / 215/60 R17 96H",
@@ -2743,6 +2912,7 @@
      "ground_clearance_mm": 219,
      "gc_source": "km77",
      "weight_kg": 1375,
+     "drive": null,
      "tires": {
       "raw": "225/55 R18 98V / 225/55 R18 98V Michelin Primacy 3",
       "size": "225/55 R18 98V / 225/55 R18 98V",
@@ -2759,6 +2929,7 @@
      "ground_clearance_mm": 215,
      "gc_source": "km77",
      "weight_kg": 1619,
+     "drive": null,
      "tires": {
       "raw": "225/55 R18 98V / 225/55 R18 98V Continental ContiCrossContact UHP",
       "size": "225/55 R18 98V / 225/55 R18 98V",
@@ -2775,6 +2946,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "km77",
      "weight_kg": 1724,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 103W / 235/50 R19 103W Khumo Ecsta PS71",
       "size": "235/50 R19 103W / 235/50 R19 103W",
@@ -2791,6 +2963,7 @@
      "ground_clearance_mm": 201,
      "gc_source": "km77",
      "weight_kg": 1725,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 / - Pirelli Scorpion Verde",
       "size": "235/50 R19",
@@ -2801,28 +2974,13 @@
      "gc": 3
     },
     {
-     "name": "Volkswagen Tiguan R-Line 1.5 TSI 110 kW (150 CV) DSG 7 vel. (2020-2024)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2678,
-     "ground_clearance_mm": 200,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1536,
-     "tires": {
-      "raw": "255/45 R19 100V / 255/45 R19 100V Pirelli Scorpion",
-      "size": "255/45 R19 100V / 255/45 R19 100V",
-      "model": "Pirelli Scorpion"
-     },
-     "km77": "https://www.km77.com/coches/volkswagen/tiguan/2021/mediciones-propias",
-     "wb": 1,
-     "gc": 3
-    },
-    {
      "name": "Subaru Forester 2.0i Hybrid CVT Executive Plus (2019-2022)",
      "moose_kmh": 77,
      "wheelbase_mm": 2670,
      "ground_clearance_mm": 220,
      "gc_source": "km77",
      "weight_kg": 1739,
+     "drive": null,
      "tires": {
       "raw": "225/60 R17 99V / 225/60 R17 99V Bridgestone Dueler H/P Sport",
       "size": "225/60 R17 99V / 225/60 R17 99V",
@@ -2833,12 +2991,30 @@
      "gc": 3
     },
     {
+     "name": "Volkswagen Tiguan R-Line 1.5 TSI 110 kW (150 CV) DSG 7 vel. (2020-2024)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2678,
+     "ground_clearance_mm": 200,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1536,
+     "drive": null,
+     "tires": {
+      "raw": "255/45 R19 100V / 255/45 R19 100V Pirelli Scorpion",
+      "size": "255/45 R19 100V / 255/45 R19 100V",
+      "model": "Pirelli Scorpion"
+     },
+     "km77": "https://www.km77.com/coches/volkswagen/tiguan/2021/mediciones-propias",
+     "wb": 1,
+     "gc": 3
+    },
+    {
      "name": "Honda CR-V 1.5 VTEC Turbo 127 kW (173 CV) 4x4 Lifestyle (2018-2021)",
      "moose_kmh": 75,
      "wheelbase_mm": 2663,
      "ground_clearance_mm": 201,
      "gc_source": "km77",
      "weight_kg": 1573,
+     "drive": null,
      "tires": {
       "raw": "235/60 R18 103H / 235/60 R18 103H Bridgestone Dueler H/L 33",
       "size": "235/60 R18 103H / 235/60 R18 103H",
@@ -2849,28 +3025,13 @@
      "gc": 3
     },
     {
-     "name": "Peugeot 3008 GT Pack PureTech 180 S&S EAT8 (2020-2022)",
-     "moose_kmh": 73,
-     "wheelbase_mm": 2675,
-     "ground_clearance_mm": 219,
-     "gc_source": "km77",
-     "weight_kg": 1504,
-     "tires": {
-      "raw": "205/55 R19 97V / 205/55 R19 97V Michelin Primacy 3",
-      "size": "205/55 R19 97V / 205/55 R19 97V",
-      "model": "Michelin Primacy 3"
-     },
-     "km77": "https://www.km77.com/coches/peugeot/3008/2021/mediciones-propias",
-     "wb": 1,
-     "gc": 3
-    },
-    {
      "name": "Subaru XV 2.0i CVT Executive Plus (2017-2020)",
      "moose_kmh": 73,
      "wheelbase_mm": 2665,
      "ground_clearance_mm": 220,
      "gc_source": "km77",
      "weight_kg": 1514,
+     "drive": null,
      "tires": {
       "raw": "225/55R18 98 V / 225/55R18 98 V Bridgestone Dueler H/P Sport",
       "size": "225/55R18 98 V / 225/55R18 98 V",
@@ -2881,12 +3042,30 @@
      "gc": 3
     },
     {
+     "name": "Peugeot 3008 GT Pack PureTech 180 S&S EAT8 (2020-2022)",
+     "moose_kmh": 73,
+     "wheelbase_mm": 2675,
+     "ground_clearance_mm": 219,
+     "gc_source": "km77",
+     "weight_kg": 1504,
+     "drive": null,
+     "tires": {
+      "raw": "205/55 R19 97V / 205/55 R19 97V Michelin Primacy 3",
+      "size": "205/55 R19 97V / 205/55 R19 97V",
+      "model": "Michelin Primacy 3"
+     },
+     "km77": "https://www.km77.com/coches/peugeot/3008/2021/mediciones-propias",
+     "wb": 1,
+     "gc": 3
+    },
+    {
      "name": "BMW X2 sDrive18d (2023)",
      "moose_kmh": 73,
      "wheelbase_mm": 2692,
      "ground_clearance_mm": 207,
      "gc_source": "km77",
      "weight_kg": 1675,
+     "drive": null,
      "tires": {
       "raw": "245/40 R20 99Y / 245/40 R20 99Y Pirelli PZero",
       "size": "245/40 R20 99Y / 245/40 R20 99Y",
@@ -2903,6 +3082,7 @@
      "ground_clearance_mm": 202,
      "gc_source": "km77",
      "weight_kg": 1620,
+     "drive": null,
      "tires": {
       "raw": "225/55 R18 Y XL / 225/55 R18 Y XL Continental EcoContact 6Q",
       "size": "225/55 R18 Y XL / 225/55 R18 Y XL",
@@ -2919,6 +3099,7 @@
      "ground_clearance_mm": 217,
      "gc_source": "km77",
      "weight_kg": 1388,
+     "drive": null,
      "tires": {
       "raw": "215/60 R17 96H / 215/60 R17 96H Continental EcoContact 6",
       "size": "215/60 R17 96H / 215/60 R17 96H",
@@ -2939,6 +3120,7 @@
      "ground_clearance_mm": 135,
      "gc_source": "estimate (4세대 2019: CarExpert · Ford 유럽 제원 135mm, ST-Line X는 30mm 높음)",
      "weight_kg": 1322,
+     "drive": null,
      "tires": {
       "raw": "235/40 R18 95 W / 235/40 R18 95 W Michelin Pilot Sport 4",
       "size": "235/40 R18 95 W / 235/40 R18 95 W",
@@ -2955,6 +3137,7 @@
      "ground_clearance_mm": 118,
      "gc_source": "estimate (B9 2017: CarExpert 2.0 TFSI quattro 118mm, CarsGuide 2.0 TDI quattro 119mm)",
      "weight_kg": 1680,
+     "drive": null,
      "tires": {
       "raw": "255/35 R19 / 255/35 R19 Continental ContiSportContact 5P",
       "size": "255/35 R19 / 255/35 R19",
@@ -2971,6 +3154,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "estimate (2023 Dolphin: CarsGuide 130mm, cars-data 120mm)",
      "weight_kg": 1658,
+     "drive": null,
      "tires": {
       "raw": "205/50 R17 93W / 205/50 R17 93W Hankook Ventus Prime 4",
       "size": "205/50 R17 93W / 205/50 R17 93W",
@@ -2981,28 +3165,13 @@
      "gc": 0
     },
     {
-     "name": "Honda Civic e:HEV Advance (2022-2025)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2734,
-     "ground_clearance_mm": 130,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1574,
-     "tires": {
-      "raw": "235/40 R18 95Y / 235/40 R18 95Y Michelin Pilot Sport 4",
-      "size": "235/40 R18 95Y / 235/40 R18 95Y",
-      "model": "Michelin Pilot Sport 4"
-     },
-     "km77": "https://www.km77.com/coches/honda/civic/2023/mediciones-propias",
-     "wb": 2,
-     "gc": 0
-    },
-    {
      "name": "Ford Mustang Convertible GT 5.0 V8 Aut. (2024)",
      "moose_kmh": 77,
      "wheelbase_mm": 2719,
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1876,
+     "drive": null,
      "tires": {
       "raw": "255/40 R19 96Y / 275/40 R19 101Y Pirelli PZero",
       "size": "255/40 R19 96Y / 275/40 R19 101Y",
@@ -3013,18 +3182,19 @@
      "gc": 0
     },
     {
-     "name": "Mercedes-Benz CLA 250+ con tecnología EQ (2025)",
+     "name": "Honda Civic e:HEV Advance (2022-2025)",
      "moose_kmh": 77,
-     "wheelbase_mm": 2790,
-     "ground_clearance_mm": 125,
+     "wheelbase_mm": 2734,
+     "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 2055,
+     "weight_kg": 1574,
+     "drive": null,
      "tires": {
-      "raw": "225/40 R19 93W / 255/35 R19 99W HL Bridgestone Turanza 6 MO",
-      "size": "225/40 R19 93W / 255/35 R19 99W HL",
-      "model": "Bridgestone Turanza 6 MO"
+      "raw": "235/40 R18 95Y / 235/40 R18 95Y Michelin Pilot Sport 4",
+      "size": "235/40 R18 95Y / 235/40 R18 95Y",
+      "model": "Michelin Pilot Sport 4"
      },
-     "km77": "https://www.km77.com/coches/mercedes/cla/2025/mediciones-propias",
+     "km77": "https://www.km77.com/coches/honda/civic/2023/mediciones-propias",
      "wb": 2,
      "gc": 0
     },
@@ -3035,6 +3205,7 @@
      "ground_clearance_mm": 138,
      "gc_source": "km77",
      "weight_kg": 2190,
+     "drive": null,
      "tires": {
       "raw": "235/45 R21H XL / 245/40 R21H XL Continental EcoContact 6q",
       "size": "235/45 R21H XL / 245/40 R21H XL",
@@ -3045,12 +3216,30 @@
      "gc": 0
     },
     {
+     "name": "Mercedes-Benz CLA 250+ con tecnología EQ (2025)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2790,
+     "ground_clearance_mm": 125,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 2055,
+     "drive": null,
+     "tires": {
+      "raw": "225/40 R19 93W / 255/35 R19 99W HL Bridgestone Turanza 6 MO",
+      "size": "225/40 R19 93W / 255/35 R19 99W HL",
+      "model": "Bridgestone Turanza 6 MO"
+     },
+     "km77": "https://www.km77.com/coches/mercedes/cla/2025/mediciones-propias",
+     "wb": 2,
+     "gc": 0
+    },
+    {
      "name": "Ford Focus Berlina ST-Line X 1.0 EcoBoost 92 kW (125 CV) (2022-2024)",
      "moose_kmh": 76,
      "wheelbase_mm": 2700,
      "ground_clearance_mm": 142,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1330,
+     "drive": null,
      "tires": {
       "raw": "215/50 R17 95V XL / 215/50 R17 95V XL Continental EcoContact 6",
       "size": "215/50 R17 95V XL / 215/50 R17 95V XL",
@@ -3067,6 +3256,7 @@
      "ground_clearance_mm": 143,
      "gc_source": "km77",
      "weight_kg": 1800,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 96W / 235/45 R20 96W Bridgestone Alenza 001",
       "size": "235/45 R20 96W / 235/45 R20 96W",
@@ -3083,6 +3273,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1818,
+     "drive": null,
      "tires": {
       "raw": "215/45 R20 95T / 215/45 R20 95T Bridgestone Turanza Eco Enliten",
       "size": "215/45 R20 95T / 215/45 R20 95T",
@@ -3099,6 +3290,7 @@
      "ground_clearance_mm": 146,
      "gc_source": "verified (Polestar 제원: 퍼포먼스 팩 앞 146mm, 기본 151mm)",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "245/40 R20 99V / 245/40 R20 99V Continental ContiSportContact6 XL PO",
       "size": "245/40 R20 99V / 245/40 R20 99V",
@@ -3115,6 +3307,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1700,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Turanza T005",
       "size": "225/40 R19 93W / 225/40 R19 93W",
@@ -3131,6 +3324,7 @@
      "ground_clearance_mm": 125,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1765,
+     "drive": null,
      "tires": {
       "raw": "225/50 R18 95V / 225/50 R18 95V Continental EcoContact 6",
       "size": "225/50 R18 95V / 225/50 R18 95V",
@@ -3147,6 +3341,7 @@
      "ground_clearance_mm": 115,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1590,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Turanza T005",
       "size": "225/40 R19 93W / 225/40 R19 93W",
@@ -3163,6 +3358,7 @@
      "ground_clearance_mm": 145,
      "gc_source": "km77",
      "weight_kg": 1947,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 100H / 235/45 R20 100H Michelin E Primacy R",
       "size": "235/45 R20 100H / 235/45 R20 100H",
@@ -3179,6 +3375,7 @@
      "ground_clearance_mm": 115,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1435,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 93W / 225/40 R19 93W Bridgestone Turanza T005",
       "size": "225/40 R19 93W / 225/40 R19 93W",
@@ -3197,6 +3394,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "km77",
      "weight_kg": 1474,
+     "drive": null,
      "tires": {
       "raw": "225/45 R18 95V XL / 225/45 R18 95V XL Continental PremiumContact 6",
       "size": "225/45 R18 95V XL / 225/45 R18 95V XL",
@@ -3213,6 +3411,7 @@
      "ground_clearance_mm": 155,
      "gc_source": "verified (web search: EVspecs 155, range 135-155)",
      "weight_kg": 1580,
+     "drive": null,
      "tires": {
       "raw": "215/50 R17 91W / 215/50 R17 91W Dunlop Enasave EC 300",
       "size": "215/50 R17 91W / 215/50 R17 91W",
@@ -3223,28 +3422,13 @@
      "gc": 1
     },
     {
-     "name": "MG MG4 64 kWh Luxury (2023-2024)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2705,
-     "ground_clearance_mm": 150,
-     "gc_source": "km77",
-     "weight_kg": 1760,
-     "tires": {
-      "raw": "215/50 R17 95V XL / 215/50 R17 95V XL Continental Premium Contact C",
-      "size": "215/50 R17 95V XL / 215/50 R17 95V XL",
-      "model": "Continental Premium Contact C"
-     },
-     "km77": "https://www.km77.com/coches/mg/mg4/2023/mediciones-propias",
-     "wb": 2,
-     "gc": 1
-    },
-    {
      "name": "KIA e-Niro 150 kW (204 CV) batería 64 kWh Emotion (2019-2022)",
      "moose_kmh": 74,
      "wheelbase_mm": 2700,
      "ground_clearance_mm": 155,
      "gc_source": "km77",
      "weight_kg": 1812,
+     "drive": null,
      "tires": {
       "raw": "215/55 R17 94W / 215/55 R17 94W Michelin Primacy 3",
       "size": "215/55 R17 94W / 215/55 R17 94W",
@@ -3255,12 +3439,30 @@
      "gc": 1
     },
     {
+     "name": "MG MG4 64 kWh Luxury (2023-2024)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2705,
+     "ground_clearance_mm": 150,
+     "gc_source": "km77",
+     "weight_kg": 1760,
+     "drive": null,
+     "tires": {
+      "raw": "215/50 R17 95V XL / 215/50 R17 95V XL Continental Premium Contact C",
+      "size": "215/50 R17 95V XL / 215/50 R17 95V XL",
+      "model": "Continental Premium Contact C"
+     },
+     "km77": "https://www.km77.com/coches/mg/mg4/2023/mediciones-propias",
+     "wb": 2,
+     "gc": 1
+    },
+    {
      "name": "Ebro s800 PHEV Luxury (2025)",
      "moose_kmh": 74,
      "wheelbase_mm": 2710,
      "ground_clearance_mm": 166,
      "gc_source": "km77",
      "weight_kg": 1991,
+     "drive": null,
      "tires": {
       "raw": "235/50R19 103V / 235/50R19 103V Kumho Ecsta PS71",
       "size": "235/50R19 103V / 235/50R19 103V",
@@ -3277,6 +3479,7 @@
      "ground_clearance_mm": 154,
      "gc_source": "km77",
      "weight_kg": 2040,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 130T / 235/50 R19 130T Bridgestone Turanza T005",
       "size": "235/50 R19 130T / 235/50 R19 130T",
@@ -3293,6 +3496,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1540,
+     "drive": null,
      "tires": {
       "raw": "195/55 R20 / 195/55 R20 Continental EcoContact",
       "size": "195/55 R20 / 195/55 R20",
@@ -3309,6 +3513,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2124,
+     "drive": null,
      "tires": {
       "raw": "235/45 R21 101T / 255/40 R21 102T Bridgestone Turanza Eco",
       "size": "235/45 R21 101T / 255/40 R21 102T",
@@ -3325,6 +3530,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1452,
+     "drive": null,
      "tires": {
       "raw": "235/50 R18 / 235/50 R18 - -",
       "size": "235/50 R18 / 235/50 R18",
@@ -3335,28 +3541,13 @@
      "gc": 1
     },
     {
-     "name": "Geely E5 MAX+ (2026)",
-     "moose_kmh": 70,
-     "wheelbase_mm": 2750,
-     "ground_clearance_mm": 170,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1890,
-     "tires": {
-      "raw": "235/50 R19 99V / 235/50 R19 99V Goodyear EfficientGrip Performance SUV",
-      "size": "235/50 R19 99V / 235/50 R19 99V",
-      "model": "Goodyear EfficientGrip Performance SUV"
-     },
-     "km77": "https://www.km77.com/coches/geely/e5/2024/mediciones-propias",
-     "wb": 2,
-     "gc": 1
-    },
-    {
      "name": "Volvo C40 Recharge Twin Ultimate (2022-2023)",
      "moose_kmh": 70,
      "wheelbase_mm": 2702,
      "ground_clearance_mm": 171,
      "gc_source": "km77",
      "weight_kg": 2185,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 100V / 255/40 R20 101V Pirelli PZero Elect",
       "size": "235/45 R20 100V / 255/40 R20 101V",
@@ -3367,12 +3558,30 @@
      "gc": 1
     },
     {
+     "name": "Geely E5 MAX+ (2026)",
+     "moose_kmh": 70,
+     "wheelbase_mm": 2750,
+     "ground_clearance_mm": 170,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1890,
+     "drive": null,
+     "tires": {
+      "raw": "235/50 R19 99V / 235/50 R19 99V Goodyear EfficientGrip Performance SUV",
+      "size": "235/50 R19 99V / 235/50 R19 99V",
+      "model": "Goodyear EfficientGrip Performance SUV"
+     },
+     "km77": "https://www.km77.com/coches/geely/e5/2024/mediciones-propias",
+     "wb": 2,
+     "gc": 1
+    },
+    {
      "name": "KIA Niro 1.6 HEV Emotion (2016-2018)",
      "moose_kmh": 69,
      "wheelbase_mm": 2700,
      "ground_clearance_mm": 160,
      "gc_source": "km77",
      "weight_kg": 1500,
+     "drive": null,
      "tires": {
       "raw": "225/45 R18 91W / 225/45 R18 91W Michelin Pilot Sport 4",
       "size": "225/45 R18 91W / 225/45 R18 91W",
@@ -3389,6 +3598,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "km77",
      "weight_kg": 1844,
+     "drive": null,
      "tires": {
       "raw": "225/60 R18 100V / 225/60 R18 100V Bridgestone Weather Control A005",
       "size": "225/60 R18 100V / 225/60 R18 100V",
@@ -3407,6 +3617,7 @@
      "ground_clearance_mm": 177,
      "gc_source": "km77",
      "weight_kg": 1735,
+     "drive": null,
      "tires": {
       "raw": "245/45 R20 99V / 245/45 R20 99V Bridgestone Turanza 6 Enliten",
       "size": "245/45 R20 99V / 245/45 R20 99V",
@@ -3423,6 +3634,7 @@
      "ground_clearance_mm": 189,
      "gc_source": "km77",
      "weight_kg": 1732,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 100V / 235/45 R20 100V Hankook Ventus EVO SUV",
       "size": "235/45 R20 100V / 235/45 R20 100V",
@@ -3433,28 +3645,13 @@
      "gc": 2
     },
     {
-     "name": "Skoda Kodiaq Style 1.4 TSI 110 kW (150 CV) ACT 4x4 7 plazas (2016-2018)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2791,
-     "ground_clearance_mm": 188,
-     "gc_source": "km77",
-     "weight_kg": 1653,
-     "tires": {
-      "raw": "235/50 R19 99V / 235/50 R19 99V Hankook Ventus S1 EVO2 SUV",
-      "size": "235/50 R19 99V / 235/50 R19 99V",
-      "model": "Hankook Ventus S1 EVO2 SUV"
-     },
-     "km77": "https://www.km77.com/coches/skoda/kodiaq/2017/estandar/style/kodiaq-4x4-14-tsi-150-cv-act-style-7-plazas/mediciones-propias",
-     "wb": 2,
-     "gc": 2
-    },
-    {
      "name": "Mazda CX-5 Zenith 2.2 SKYACTIV-D 110 kW (150 CV) 2WD (2017-2021)",
      "moose_kmh": 77,
      "wheelbase_mm": 2700,
      "ground_clearance_mm": 192,
      "gc_source": "km77",
      "weight_kg": 1665,
+     "drive": null,
      "tires": {
       "raw": "225/55R19 99V / 225/55R19 99V Toyo Proxes R46A",
       "size": "225/55R19 99V / 225/55R19 99V",
@@ -3465,12 +3662,47 @@
      "gc": 2
     },
     {
+     "name": "Skoda Kodiaq Style 1.4 TSI 110 kW (150 CV) ACT 4x4 7 plazas (2016-2018)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2791,
+     "ground_clearance_mm": 188,
+     "gc_source": "km77",
+     "weight_kg": 1653,
+     "drive": null,
+     "tires": {
+      "raw": "235/50 R19 99V / 235/50 R19 99V Hankook Ventus S1 EVO2 SUV",
+      "size": "235/50 R19 99V / 235/50 R19 99V",
+      "model": "Hankook Ventus S1 EVO2 SUV"
+     },
+     "km77": "https://www.km77.com/coches/skoda/kodiaq/2017/estandar/style/kodiaq-4x4-14-tsi-150-cv-act-style-7-plazas/mediciones-propias",
+     "wb": 2,
+     "gc": 2
+    },
+    {
+     "name": "Peugeot E-3008 GT Eléctrico 210 (157 kW) (2023)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2739,
+     "ground_clearance_mm": 198,
+     "gc_source": "km77",
+     "weight_kg": 2183,
+     "drive": null,
+     "tires": {
+      "raw": "235/50 R20 104V / 235/50 R20 104V Michelin e.Primacy",
+      "size": "235/50 R20 104V / 235/50 R20 104V",
+      "model": "Michelin e.Primacy"
+     },
+     "km77": "https://www.km77.com/coches/peugeot/3008/2024/mediciones-propias",
+     "wb": 2,
+     "gc": 2
+    },
+    {
      "name": "SEAT Tarraco 2.0 TDI 110 kW (150 CV) DSG-7 Start&Stop 4Drive Xcellence (2018-2020)",
      "moose_kmh": 75,
      "wheelbase_mm": 2790,
      "ground_clearance_mm": 192,
      "gc_source": "km77",
      "weight_kg": 1803,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 100V / 235/45 R20 100V Pirelli Scorpion Verde",
       "size": "235/45 R20 100V / 235/45 R20 100V",
@@ -3487,6 +3719,7 @@
      "ground_clearance_mm": 190,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1913,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 100V / 235/45 R20 100V Pirelli Scorpion Verde",
       "size": "235/45 R20 100V / 235/45 R20 100V",
@@ -3497,28 +3730,13 @@
      "gc": 2
     },
     {
-     "name": "Peugeot E-3008 GT Eléctrico 210 (157 kW) (2023)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2739,
-     "ground_clearance_mm": 198,
-     "gc_source": "km77",
-     "weight_kg": 2183,
-     "tires": {
-      "raw": "235/50 R20 104V / 235/50 R20 104V Michelin e.Primacy",
-      "size": "235/50 R20 104V / 235/50 R20 104V",
-      "model": "Michelin e.Primacy"
-     },
-     "km77": "https://www.km77.com/coches/peugeot/3008/2024/mediciones-propias",
-     "wb": 2,
-     "gc": 2
-    },
-    {
      "name": "MG HS Hybrid+ Luxury (2025)",
      "moose_kmh": 74,
      "wheelbase_mm": 2765,
      "ground_clearance_mm": 182,
      "gc_source": "km77",
      "weight_kg": 1765,
+     "drive": null,
      "tires": {
       "raw": "255/55 R19 99V / 255/55 R19 99V Bridgestone Alenza 001",
       "size": "255/55 R19 99V / 255/55 R19 99V",
@@ -3535,6 +3753,7 @@
      "ground_clearance_mm": 180,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2222,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 99V / 235/50 R19 99V Michelin e·Primacy",
       "size": "235/50 R19 99V / 235/50 R19 99V",
@@ -3545,18 +3764,19 @@
      "gc": 2
     },
     {
-     "name": "Peugeot 408 GT PureTech 130 EAT8 (2022-2024)",
+     "name": "Mitsubishi Outlander PHEV Kaiteki+ 4WD (2024-2026)",
      "moose_kmh": 72,
-     "wheelbase_mm": 2787,
-     "ground_clearance_mm": 188,
+     "wheelbase_mm": 2704,
+     "ground_clearance_mm": 199,
      "gc_source": "km77",
-     "weight_kg": 1468,
+     "weight_kg": 2195,
+     "drive": null,
      "tires": {
-      "raw": "205/55 R19 97V / 205/55 R19 97V Michelin e-Primacy",
-      "size": "205/55 R19 97V / 205/55 R19 97V",
-      "model": "Michelin e-Primacy"
+      "raw": "255/45 R20 101W / 255/45 R20 101W Bridgestone Alenza Enliten",
+      "size": "255/45 R20 101W / 255/45 R20 101W",
+      "model": "Bridgestone Alenza Enliten"
      },
-     "km77": "https://www.km77.com/coches/peugeot/408/2023/mediciones-propias",
+     "km77": "https://www.km77.com/coches/mitsubishi/outlander/2025/mediciones-propias",
      "wb": 2,
      "gc": 2
     },
@@ -3567,6 +3787,7 @@
      "ground_clearance_mm": 180,
      "gc_source": "km77",
      "weight_kg": 1773,
+     "drive": null,
      "tires": {
       "raw": "235/40 R20 100V / 235/40 R20 100V Michelin Primacy 4 S1",
       "size": "235/40 R20 100V / 235/40 R20 100V",
@@ -3583,6 +3804,7 @@
      "ground_clearance_mm": 185,
      "gc_source": "km77",
      "weight_kg": 1960,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 103V XL / 235/50 R19 103V XL Continental EcoContact 6Q",
       "size": "235/50 R19 103V XL / 235/50 R19 103V XL",
@@ -3593,18 +3815,19 @@
      "gc": 2
     },
     {
-     "name": "Mitsubishi Outlander PHEV Kaiteki+ 4WD (2024-2026)",
+     "name": "Peugeot 408 GT PureTech 130 EAT8 (2022-2024)",
      "moose_kmh": 72,
-     "wheelbase_mm": 2704,
-     "ground_clearance_mm": 199,
+     "wheelbase_mm": 2787,
+     "ground_clearance_mm": 188,
      "gc_source": "km77",
-     "weight_kg": 2195,
+     "weight_kg": 1468,
+     "drive": null,
      "tires": {
-      "raw": "255/45 R20 101W / 255/45 R20 101W Bridgestone Alenza Enliten",
-      "size": "255/45 R20 101W / 255/45 R20 101W",
-      "model": "Bridgestone Alenza Enliten"
+      "raw": "205/55 R19 97V / 205/55 R19 97V Michelin e-Primacy",
+      "size": "205/55 R19 97V / 205/55 R19 97V",
+      "model": "Michelin e-Primacy"
      },
-     "km77": "https://www.km77.com/coches/mitsubishi/outlander/2025/mediciones-propias",
+     "km77": "https://www.km77.com/coches/peugeot/408/2023/mediciones-propias",
      "wb": 2,
      "gc": 2
     },
@@ -3615,6 +3838,7 @@
      "ground_clearance_mm": 190,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1891,
+     "drive": null,
      "tires": {
       "raw": "255/40 R20 101V / 255/40 R20 101V Pirelli Scorpion",
       "size": "255/40 R20 101V / 255/40 R20 101V",
@@ -3631,6 +3855,7 @@
      "ground_clearance_mm": 185,
      "gc_source": "km77",
      "weight_kg": 1957,
+     "drive": null,
      "tires": {
       "raw": "235/55 R19 101V / 235/55 R19 101V Hankook Ventus Prime2",
       "size": "235/55 R19 101V / 235/55 R19 101V",
@@ -3647,6 +3872,7 @@
      "ground_clearance_mm": 182,
      "gc_source": "km77",
      "weight_kg": 1900,
+     "drive": null,
      "tires": {
       "raw": "235/45 R19 99V XL / 235/45 R19 99V XL Continental EcoContact 6 Q",
       "size": "235/45 R19 99V XL / 235/45 R19 99V XL",
@@ -3665,6 +3891,7 @@
      "ground_clearance_mm": 210,
      "gc_source": "km77",
      "weight_kg": 1565,
+     "drive": null,
      "tires": {
       "raw": "225/55 R19 99V / 225/55 R19 99V Goodyear EfficientGrip",
       "size": "225/55 R19 99V / 225/55 R19 99V",
@@ -3681,6 +3908,7 @@
      "ground_clearance_mm": 230,
      "gc_source": "km77",
      "weight_kg": 1615,
+     "drive": null,
      "tires": {
       "raw": "235/55 R18 100Y / 235/55 R18 100Y Michelin Primacy 3 ST",
       "size": "235/55 R18 100Y / 235/55 R18 100Y",
@@ -3697,6 +3925,7 @@
      "ground_clearance_mm": 201,
      "gc_source": "km77",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 99V / 235/50 R19 99V Hankook Ventus S1 EVO2 SUV",
       "size": "235/50 R19 99V / 235/50 R19 99V",
@@ -3713,6 +3942,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "km77",
      "weight_kg": 1411,
+     "drive": null,
      "tires": {
       "raw": "215/55 R18 95H / 215/55 R18 95H Kumho Ecsta HS51",
       "size": "215/55 R18 95H / 215/55 R18 95H",
@@ -3729,6 +3959,7 @@
      "ground_clearance_mm": 201,
      "gc_source": "km77",
      "weight_kg": 1908,
+     "drive": null,
      "tires": {
       "raw": "255/45 R20 105 V / 255/45 R20 105 V Michelin CrossClimate 2 SUV",
       "size": "255/45 R20 105 V / 255/45 R20 105 V",
@@ -3745,6 +3976,7 @@
      "ground_clearance_mm": 213,
      "gc_source": "km77",
      "weight_kg": 2350,
+     "drive": null,
      "tires": {
       "raw": "235/45 R20 100V XL / 235/45 R20 100V XL Continental ContiEcoContact 6",
       "size": "235/45 R20 100V XL / 235/45 R20 100V XL",
@@ -3761,6 +3993,7 @@
      "ground_clearance_mm": 211,
      "gc_source": "km77",
      "weight_kg": 1684,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 99V / 235/50 R19 99V Continental ContiPremiumContact 6",
       "size": "235/50 R19 99V / 235/50 R19 99V",
@@ -3777,6 +4010,7 @@
      "ground_clearance_mm": 210,
      "gc_source": "km77",
      "weight_kg": 1822,
+     "drive": null,
      "tires": {
       "raw": "225/55 R19 99V / 225/55 R19 99V Bridgestone Dueler H/P Sport",
       "size": "225/55 R19 99V / 225/55 R19 99V",
@@ -3793,6 +4027,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "km77",
      "weight_kg": 1585,
+     "drive": null,
      "tires": {
       "raw": "225/60 R17 99V / 225/60 R17 99V Pirelli Cinturato P7",
       "size": "225/60 R17 99V / 225/60 R17 99V",
@@ -3813,6 +4048,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "estimate (부분변경 전 Model 3: CarExpert · cars-data · ArenaEV 140mm)",
      "weight_kg": 1922,
+     "drive": null,
      "tires": {
       "raw": "235/45 R18 98Y / 235/45 R18 98Y Michelin Pilot Sport 4 Acoustic T0",
       "size": "235/45 R18 98Y / 235/45 R18 98Y",
@@ -3829,6 +4065,7 @@
      "ground_clearance_mm": 138,
      "gc_source": "estimate (2024– Highland RWD: cars-data · EVKX · auto-data 138mm)",
      "weight_kg": 1836,
+     "drive": null,
      "tires": {
       "raw": "235/40 R19 96W / 235/40 R19 96W Hankook iON evo T0",
       "size": "235/40 R19 96W / 235/40 R19 96W",
@@ -3845,6 +4082,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "estimate (2019 508 GT: CarExpert AU/NZ · drom.ru 140mm)",
      "weight_kg": 1420,
+     "drive": null,
      "tires": {
       "raw": "235/40 R19 96Y / 235/40 R19 96Y Michelin PIlot Sport 4",
       "size": "235/40 R19 96Y / 235/40 R19 96Y",
@@ -3861,6 +4099,7 @@
      "ground_clearance_mm": 117,
      "gc_source": "estimate (Mercedes 공식 값은 최대 적재 4.1in(104mm)뿐이고 빈 차 값은 공개 안 함 / 빈 차: CarExpert 2017 · CarsGuide 117mm)",
      "weight_kg": 1820,
+     "drive": null,
      "tires": {
       "raw": "255/35 ZR19 96Y / 285/30 ZR19 98Y Michelin Pilot Sport Cup2 (del) / Pilot Super Sport (tras)",
       "size": "255/35 ZR19 96Y / 285/30 ZR19 98Y",
@@ -3877,6 +4116,7 @@
      "ground_clearance_mm": 129,
      "gc_source": "estimate (2018 RS4 Avant: CarExpert 129mm, CarsGuide 126–129mm)",
      "weight_kg": 1790,
+     "drive": null,
      "tires": {
       "raw": "275/30 R20 97Y / 275/30 R20 97Y Continental ContiSportContact 6",
       "size": "275/30 R20 97Y / 275/30 R20 97Y",
@@ -3893,6 +4133,7 @@
      "ground_clearance_mm": 100,
      "gc_source": "estimate (Giulia 952: CarExpert 2021 · 2022 · 2023 100mm, 부분변경 전후 같은 차체)",
      "weight_kg": 1449,
+     "drive": null,
      "tires": {
       "raw": "225/45 R18 91W / 255/40 R18 95W Pirelli Cinturato P7",
       "size": "225/45 R18 91W / 255/40 R18 95W",
@@ -3909,6 +4150,7 @@
      "ground_clearance_mm": 135,
      "gc_source": "verified (BMW 2019 보도자료 330i xDrive Touring 135mm)",
      "weight_kg": 1730,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 93Y / 255/35 R19 96Y Michelin Pilot Sport 4 RFT",
       "size": "225/40 R19 93Y / 255/35 R19 96Y",
@@ -3925,6 +4167,7 @@
      "ground_clearance_mm": 125,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1695,
+     "drive": null,
      "tires": {
       "raw": "245/35 R19 93Y / 285/30 R19 98Y Pirelli PZero Corsa",
       "size": "245/35 R19 93Y / 285/30 R19 98Y",
@@ -3941,6 +4184,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1615,
+     "drive": null,
      "tires": {
       "raw": "225/40 R19 89Y / 255/35 R19 92Y Bridgestone Potenza S001",
       "size": "225/40 R19 89Y / 255/35 R19 92Y",
@@ -3957,6 +4201,7 @@
      "ground_clearance_mm": 135,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2037,
+     "drive": null,
      "tires": {
       "raw": "245/45 R19 102Y / 245/45 R19 102Y Michelin e.Primacy",
       "size": "245/45 R19 102Y / 245/45 R19 102Y",
@@ -3967,12 +4212,30 @@
      "gc": 0
     },
     {
+     "name": "Lexus LC 500h Sport+ (2016-2019)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2870,
+     "ground_clearance_mm": 130,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 2060,
+     "drive": null,
+     "tires": {
+      "raw": "245/40 R21 96Y / 275/35 R21 99Y Michelin Pilot Super Sport ZR",
+      "size": "245/40 R21 96Y / 275/35 R21 99Y",
+      "model": "Michelin Pilot Super Sport ZR"
+     },
+     "km77": "https://www.km77.com/coches/lexus/lc/2017/mediciones-propias",
+     "wb": 3,
+     "gc": 0
+    },
+    {
      "name": "Mercedes-Benz E 220 d Coupé (2020-2023)",
      "moose_kmh": 75,
      "wheelbase_mm": 2873,
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1800,
+     "drive": null,
      "tires": {
       "raw": "245/40/19 98Y / 275/35/19 100 Y Pirelli PZero M0",
       "size": "245/40/19 98Y / 275/35/19 100 Y",
@@ -3989,6 +4252,7 @@
      "ground_clearance_mm": 145,
      "gc_source": "km77",
      "weight_kg": 1985,
+     "drive": null,
      "tires": {
       "raw": "255/45 R20 105W XL / 285/40 R20 108W XL Continental EcoContact 6 MO",
       "size": "255/45 R20 105W XL / 285/40 R20 108W XL",
@@ -3999,18 +4263,19 @@
      "gc": 0
     },
     {
-     "name": "Lexus LC 500h Sport+ (2016-2019)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2870,
-     "ground_clearance_mm": 130,
+     "name": "BMW 840d xDrive Coupé (2018-2020)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2822,
+     "ground_clearance_mm": 125,
      "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 2060,
+     "weight_kg": 1905,
+     "drive": null,
      "tires": {
-      "raw": "245/40 R21 96Y / 275/35 R21 99Y Michelin Pilot Super Sport ZR",
-      "size": "245/40 R21 96Y / 275/35 R21 99Y",
-      "model": "Michelin Pilot Super Sport ZR"
+      "raw": "245/35 R20 95Y / 275/30 R20 97Y Bridgestone Potenza S007",
+      "size": "245/35 R20 95Y / 275/30 R20 97Y",
+      "model": "Bridgestone Potenza S007"
      },
-     "km77": "https://www.km77.com/coches/lexus/lc/2017/mediciones-propias",
+     "km77": "https://www.km77.com/coches/bmw/serie-8/2018/mediciones-propias",
      "wb": 3,
      "gc": 0
     },
@@ -4021,6 +4286,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1682,
+     "drive": null,
      "tires": {
       "raw": "235/40 R19 96W / 235/40 R19 96W Goodyear Eagle F1 Asymmetric 6",
       "size": "235/40 R19 96W / 235/40 R19 96W",
@@ -4037,6 +4303,7 @@
      "ground_clearance_mm": 140,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1828,
+     "drive": null,
      "tires": {
       "raw": "245/40 R19 94W / 245/40 R19 94W Pirelli PZero",
       "size": "245/40 R19 94W / 245/40 R19 94W",
@@ -4053,6 +4320,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1830,
+     "drive": null,
      "tires": {
       "raw": "245/35 R20 95Y / 275/30 R20 97Y Michelin Pilot Sport 3",
       "size": "245/35 R20 95Y / 275/30 R20 97Y",
@@ -4063,28 +4331,13 @@
      "gc": 0
     },
     {
-     "name": "BMW 840d xDrive Coupé (2018-2020)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2822,
-     "ground_clearance_mm": 125,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1905,
-     "tires": {
-      "raw": "245/35 R20 95Y / 275/30 R20 97Y Bridgestone Potenza S007",
-      "size": "245/35 R20 95Y / 275/30 R20 97Y",
-      "model": "Bridgestone Potenza S007"
-     },
-     "km77": "https://www.km77.com/coches/bmw/serie-8/2018/mediciones-propias",
-     "wb": 3,
-     "gc": 0
-    },
-    {
      "name": "Toyota Camry Electric Hybrid Luxury (2021-2025)",
      "moose_kmh": 73,
      "wheelbase_mm": 2825,
      "ground_clearance_mm": 145,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1670,
+     "drive": null,
      "tires": {
       "raw": "235/45 R18 94Y / 235/45 R18 94Y Dunlop SP Sport Maxx 050",
       "size": "235/45 R18 94Y / 235/45 R18 94Y",
@@ -4095,34 +4348,36 @@
      "gc": 0
     },
     {
-     "name": "Mercedes-Benz C 300 e Berlina (2022-2025)",
-     "moose_kmh": 73,
-     "wheelbase_mm": 2865,
-     "ground_clearance_mm": 130,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 2085,
-     "tires": {
-      "raw": "225/45 R18 95Y XL / 255/40 R18 99Y XL Goodyear Eagle F1 Asymmetric 5 MO",
-      "size": "225/45 R18 95Y XL / 255/40 R18 99Y XL",
-      "model": "Goodyear Eagle F1 Asymmetric 5 MO"
-     },
-     "km77": "https://www.km77.com/coches/mercedes/clase-c/2021/mediciones-propias",
-     "wb": 3,
-     "gc": 0
-    },
-    {
      "name": "BMW i4 eDrive40 Gran Coupé (2021-2024)",
      "moose_kmh": 73,
      "wheelbase_mm": 2856,
      "ground_clearance_mm": 125,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2125,
+     "drive": null,
      "tires": {
       "raw": "245/40 R19 98Y / 255/40 R19 100Y Hankook Ventus S1 evo3",
       "size": "245/40 R19 98Y / 255/40 R19 100Y",
       "model": "Hankook Ventus S1 evo3"
      },
      "km77": "https://www.km77.com/coches/bmw/i4/2022/mediciones-propias",
+     "wb": 3,
+     "gc": 0
+    },
+    {
+     "name": "Mercedes-Benz C 300 e Berlina (2022-2025)",
+     "moose_kmh": 73,
+     "wheelbase_mm": 2865,
+     "ground_clearance_mm": 130,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 2085,
+     "drive": null,
+     "tires": {
+      "raw": "225/45 R18 95Y XL / 255/40 R18 99Y XL Goodyear Eagle F1 Asymmetric 5 MO",
+      "size": "225/45 R18 95Y XL / 255/40 R18 99Y XL",
+      "model": "Goodyear Eagle F1 Asymmetric 5 MO"
+     },
+     "km77": "https://www.km77.com/coches/mercedes/clase-c/2021/mediciones-propias",
      "wb": 3,
      "gc": 0
     }
@@ -4135,6 +4390,7 @@
      "ground_clearance_mm": 164,
      "gc_source": "verified (Tesla 오너스 매뉴얼 Model Y AWD 빈 차 164mm, 적재 119mm / KM77 172mm는 기준 불명)",
      "weight_kg": 2054,
+     "drive": null,
      "tires": {
       "raw": "255/40 R20 XL 101W / 255/40 R20 XL 101W Michelin Pilot EV",
       "size": "255/40 R20 XL 101W / 255/40 R20 XL 101W",
@@ -4151,6 +4407,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "km77",
      "weight_kg": 1770,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 99V / 235/50 R19 99V Cooper Discoverer HTT",
       "size": "235/50 R19 99V / 235/50 R19 99V",
@@ -4167,6 +4424,7 @@
      "ground_clearance_mm": 155,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1910,
+     "drive": null,
      "tires": {
       "raw": "215/50 R19 97V / 215/50 R19 97V Michelin Primacy 5 Energy",
       "size": "215/50 R19 97V / 215/50 R19 97V",
@@ -4183,6 +4441,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1690,
+     "drive": null,
      "tires": {
       "raw": "245/40 R19 98Y XL / 245/40 R19 98Y XL Continental ContiSportContact 6",
       "size": "245/40 R19 98Y XL / 245/40 R19 98Y XL",
@@ -4199,6 +4458,7 @@
      "ground_clearance_mm": 155,
      "gc_source": "km77",
      "weight_kg": 1845,
+     "drive": null,
      "tires": {
       "raw": "235/50R19 101Y / 255/50R19 103Y Hankook Ventus S1 EVO SUV MO",
       "size": "235/50R19 101Y / 255/50R19 103Y",
@@ -4209,28 +4469,13 @@
      "gc": 1
     },
     {
-     "name": "Opel Insignia Country Tourer 2.0 CDTi BiTurbo Start & Stop 154 kW (210 CV) 4x4 AT8 (2017-2019)",
-     "moose_kmh": 73,
-     "wheelbase_mm": 2829,
-     "ground_clearance_mm": 170,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1807,
-     "tires": {
-      "raw": "235/50 R18 97W / 235/50 R18 97W Continental ContiSportContact 5",
-      "size": "235/50 R18 97W / 235/50 R18 97W",
-      "model": "Continental ContiSportContact 5"
-     },
-     "km77": "https://www.km77.com/coches/opel/insignia/2018/mediciones-propias",
-     "wb": 3,
-     "gc": 1
-    },
-    {
      "name": "KIA Sorento 1.6 T-GDi HEV Emotion 4x4 7 plazas (2020-2024)",
      "moose_kmh": 73,
      "wheelbase_mm": 2815,
      "ground_clearance_mm": 174,
      "gc_source": "km77",
      "weight_kg": 1922,
+     "drive": null,
      "tires": {
       "raw": "235/55 R19 105V XL / 235/55 R19 105V XL Continental PremiumContact 6",
       "size": "235/55 R19 105V XL / 235/55 R19 105V XL",
@@ -4241,12 +4486,30 @@
      "gc": 1
     },
     {
+     "name": "Opel Insignia Country Tourer 2.0 CDTi BiTurbo Start & Stop 154 kW (210 CV) 4x4 AT8 (2017-2019)",
+     "moose_kmh": 73,
+     "wheelbase_mm": 2829,
+     "ground_clearance_mm": 170,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1807,
+     "drive": null,
+     "tires": {
+      "raw": "235/50 R18 97W / 235/50 R18 97W Continental ContiSportContact 5",
+      "size": "235/50 R18 97W / 235/50 R18 97W",
+      "model": "Continental ContiSportContact 5"
+     },
+     "km77": "https://www.km77.com/coches/opel/insignia/2018/mediciones-propias",
+     "wb": 3,
+     "gc": 1
+    },
+    {
      "name": "Skoda Superb Selection 1.5 TSI mHEV 150 CV DSG (2024)",
      "moose_kmh": 72,
      "wheelbase_mm": 2841,
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1559,
+     "drive": null,
      "tires": {
       "raw": "235/40R19 96W / 235/40R19 96W Goodyear Eagle F1 Asymmetric 6",
       "size": "235/40R19 96W / 235/40R19 96W",
@@ -4263,6 +4526,7 @@
      "ground_clearance_mm": 155,
      "gc_source": "km77",
      "weight_kg": 2040,
+     "drive": null,
      "tires": {
       "raw": "235/50R19 101Y / 255/50R19 103Y Hankook Ventus S1 EVO2 SUV MO",
       "size": "235/50R19 101Y / 255/50R19 103Y",
@@ -4281,6 +4545,7 @@
      "ground_clearance_mm": 184,
      "gc_source": "verified (steel springs 184; air 159-229)",
      "weight_kg": 2400,
+     "drive": "R",
      "tires": {
       "raw": "255/50 R20 109W / 285/45 R20 112W Pirelli PZero elect",
       "size": "255/50 R20 109W / 285/45 R20 112W",
@@ -4297,6 +4562,7 @@
      "ground_clearance_mm": 198,
      "gc_source": "km77",
      "weight_kg": 2670,
+     "drive": "A",
      "tires": {
       "raw": "285/40 ZR22 110Y / 315/35 ZR22 111Y Pirelli PZero NC0",
       "size": "285/40 ZR22 110Y / 315/35 ZR22 111Y",
@@ -4313,6 +4579,7 @@
      "ground_clearance_mm": 175,
      "gc_source": "km77",
      "weight_kg": 1959,
+     "drive": null,
      "tires": {
       "raw": "235/50 R20 100W / 235/50 R20 100W Toyo Proxes Sport",
       "size": "235/50 R20 100W / 235/50 R20 100W",
@@ -4329,6 +4596,7 @@
      "ground_clearance_mm": 184,
      "gc_source": "km77",
      "weight_kg": 2405,
+     "drive": null,
      "tires": {
       "raw": "255/40 R22 103Y / 295/35 R22 108Y Goodyear Eagle F1 SuperSport",
       "size": "255/40 R22 103Y / 295/35 R22 108Y",
@@ -4345,6 +4613,7 @@
      "ground_clearance_mm": 180,
      "gc_source": "km77",
      "weight_kg": 1980,
+     "drive": null,
      "tires": {
       "raw": "245/45 R20 105V / 245/45 R20 105V Dunlop e.Sport Maxx",
       "size": "245/45 R20 105V / 245/45 R20 105V",
@@ -4361,6 +4630,7 @@
      "ground_clearance_mm": 180,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "235/50 R19 99W / 235/50 R19 99W Pirelli PZero",
       "size": "235/50 R19 99W / 235/50 R19 99W",
@@ -4377,6 +4647,7 @@
      "ground_clearance_mm": 175,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2215,
+     "drive": null,
      "tires": {
       "raw": "235/50 R20 104V XL / 255/45 R20 105W XL Dunlop SP Sport Maxx 060",
       "size": "235/50 R20 104V XL / 255/45 R20 105W XL",
@@ -4393,6 +4664,7 @@
      "ground_clearance_mm": 181,
      "gc_source": "km77",
      "weight_kg": 1845,
+     "drive": null,
      "tires": {
       "raw": "235/60 R18 103V / 235/60 R18 103V Yokohama Advan Sport V105 MO",
       "size": "235/60 R18 103V / 235/60 R18 103V",
@@ -4405,28 +4677,13 @@
    ],
    [
     {
-     "name": "Audi Q5 2.0 TDI 140 kW (190 CV) quattro-ultra S tronic 7 vel. (2016-2018)",
-     "moose_kmh": 81,
-     "wheelbase_mm": 2819,
-     "ground_clearance_mm": 208,
-     "gc_source": "km77",
-     "weight_kg": 1845,
-     "tires": {
-      "raw": "255/45 R20 101W / 255/45 R20 101W Pirelli Scorpion Verde",
-      "size": "255/45 R20 101W / 255/45 R20 101W",
-      "model": "Pirelli Scorpion Verde"
-     },
-     "km77": "https://www.km77.com/coches/audi/q5/2017/mediciones-propias",
-     "wb": 3,
-     "gc": 3
-    },
-    {
      "name": "BMW X3 xDrive20d xLine (2021-2024)",
      "moose_kmh": 81,
      "wheelbase_mm": 2864,
      "ground_clearance_mm": 204,
      "gc_source": "km77",
      "weight_kg": 1915,
+     "drive": "R",
      "tires": {
       "raw": "245/45 R20 103W / 275/40 R20 106W Pirelli PZero",
       "size": "245/45 R20 103W / 275/40 R20 106W",
@@ -4437,12 +4694,30 @@
      "gc": 3
     },
     {
+     "name": "Audi Q5 2.0 TDI 140 kW (190 CV) quattro-ultra S tronic 7 vel. (2016-2018)",
+     "moose_kmh": 81,
+     "wheelbase_mm": 2819,
+     "ground_clearance_mm": 208,
+     "gc_source": "km77",
+     "weight_kg": 1845,
+     "drive": "F",
+     "tires": {
+      "raw": "255/45 R20 101W / 255/45 R20 101W Pirelli Scorpion Verde",
+      "size": "255/45 R20 101W / 255/45 R20 101W",
+      "model": "Pirelli Scorpion Verde"
+     },
+     "km77": "https://www.km77.com/coches/audi/q5/2017/mediciones-propias",
+     "wb": 3,
+     "gc": 3
+    },
+    {
      "name": "Audi Q5 Sportback S line 45 TFSI quattro-ultra S tronic (2020-2024)",
      "moose_kmh": 79,
      "wheelbase_mm": 2819,
      "ground_clearance_mm": 208,
      "gc_source": "verified (web search: iseecars 8.2 in)",
      "weight_kg": 1850,
+     "drive": null,
      "tires": {
       "raw": "255/45 R20 101W / 255/45 R20 101W Pirelli Scorpion Verde",
       "size": "255/45 R20 101W / 255/45 R20 101W",
@@ -4459,6 +4734,7 @@
      "ground_clearance_mm": 236,
      "gc_source": "km77",
      "weight_kg": 1565,
+     "drive": null,
      "tires": {
       "raw": "225/55 R18 98V / 225/55 R18 98V Michelin Primacy3",
       "size": "225/55 R18 98V / 225/55 R18 98V",
@@ -4475,6 +4751,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1735,
+     "drive": null,
      "tires": {
       "raw": "255/45 R20 105V / 255/45 R20 105V Michelin Latitude Sport 3",
       "size": "255/45 R20 105V / 255/45 R20 105V",
@@ -4491,6 +4768,7 @@
      "ground_clearance_mm": 214,
      "gc_source": "km77",
      "weight_kg": 1971,
+     "drive": null,
      "tires": {
       "raw": "255/45 R20 105V / 255/45 R20 105V Michelin Lattitude Sport 3",
       "size": "255/45 R20 105V / 255/45 R20 105V",
@@ -4507,6 +4785,7 @@
      "ground_clearance_mm": 205,
      "gc_source": "km77",
      "weight_kg": 1870,
+     "drive": null,
      "tires": {
       "raw": "265/40 R21 101Y / 295/35 R21 103Y Continental ContiSportContact 5P N0",
       "size": "265/40 R21 101Y / 295/35 R21 103Y",
@@ -4523,6 +4802,7 @@
      "ground_clearance_mm": 210,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2095,
+     "drive": null,
      "tires": {
       "raw": "275/45 ZR20 110Y / 305/40 ZR20 112Y Pirelli PZero",
       "size": "275/45 ZR20 110Y / 305/40 ZR20 112Y",
@@ -4533,28 +4813,13 @@
      "gc": 3
     },
     {
-     "name": "Jaguar F-PACE 3.0 TDV6 300 CV AWD Auto First Edition (2015-2017)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2874,
-     "ground_clearance_mm": 213,
-     "gc_source": "km77",
-     "weight_kg": 1884,
-     "tires": {
-      "raw": "265/40 R22 106Y / 265/40 R22 106Y Pirelli PZero",
-      "size": "265/40 R22 106Y / 265/40 R22 106Y",
-      "model": "Pirelli PZero"
-     },
-     "km77": "https://www.km77.com/coches/jaguar/f-pace/2016/mediciones-propias",
-     "wb": 3,
-     "gc": 3
-    },
-    {
      "name": "Ford Edge Sport 2.0 TDCi Bi-Turbo 210 CV 4x4 PowerShift (2016-2017)",
      "moose_kmh": 74,
      "wheelbase_mm": 2849,
      "ground_clearance_mm": 203,
      "gc_source": "km77",
      "weight_kg": 1949,
+     "drive": null,
      "tires": {
       "raw": "255/45 R20 105W / 255/45 R20 105W Pirelli Scorpion Verde",
       "size": "255/45 R20 105W / 255/45 R20 105W",
@@ -4565,12 +4830,30 @@
      "gc": 3
     },
     {
+     "name": "Jaguar F-PACE 3.0 TDV6 300 CV AWD Auto First Edition (2015-2017)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2874,
+     "ground_clearance_mm": 213,
+     "gc_source": "km77",
+     "weight_kg": 1884,
+     "drive": null,
+     "tires": {
+      "raw": "265/40 R22 106Y / 265/40 R22 106Y Pirelli PZero",
+      "size": "265/40 R22 106Y / 265/40 R22 106Y",
+      "model": "Pirelli PZero"
+     },
+     "km77": "https://www.km77.com/coches/jaguar/f-pace/2016/mediciones-propias",
+     "wb": 3,
+     "gc": 3
+    },
+    {
      "name": "Audi Q5 S line TDI quattro 150 kW (204 CV) S tronic (2024)",
      "moose_kmh": 73,
      "wheelbase_mm": 2823,
      "ground_clearance_mm": 200,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2030,
+     "drive": null,
      "tires": {
       "raw": "255/40 R21 102Y / 255/40 R21 102Y Pirelli PZero",
       "size": "255/40 R21 102Y / 255/40 R21 102Y",
@@ -4587,6 +4870,7 @@
      "ground_clearance_mm": 210,
      "gc_source": "km77",
      "weight_kg": 2085,
+     "drive": null,
      "tires": {
       "raw": "235/60 R18 103H / 235/60 R18 103H Yokohama Advan V61",
       "size": "235/60 R18 103H / 235/60 R18 103H",
@@ -4603,6 +4887,7 @@
      "ground_clearance_mm": 210,
      "gc_source": "km77",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "245/50 R20 102Y / 245/50 R20 102Y Michelin e·Primacy",
       "size": "245/50 R20 102Y / 245/50 R20 102Y",
@@ -4619,6 +4904,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1664,
+     "drive": null,
      "tires": {
       "raw": "225/55 R19 99V / 225/55 R19 99V Bridgestone Alenza 001RTF",
       "size": "225/55 R19 99V / 225/55 R19 99V",
@@ -4635,6 +4921,7 @@
      "ground_clearance_mm": 213,
      "gc_source": "km77",
      "weight_kg": 2189,
+     "drive": null,
      "tires": {
       "raw": "255/50 R20 109 W / 255/50 R20 109 W Pirelli PZero LR",
       "size": "255/50 R20 109 W / 255/50 R20 109 W",
@@ -4651,6 +4938,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "km77",
      "weight_kg": 1327,
+     "drive": null,
      "tires": {
       "raw": "205/60 R16 92H / 205/60 R16 92H Continental EcoContact 6",
       "size": "205/60 R16 92H / 205/60 R16 92H",
@@ -4667,6 +4955,7 @@
      "ground_clearance_mm": 216,
      "gc_source": "km77",
      "weight_kg": 1965,
+     "drive": null,
      "tires": {
       "raw": "255/40 R21 102Y / 285/35 R21 105Y GoodYear Eagle F1",
       "size": "255/40 R21 102Y / 285/35 R21 105Y",
@@ -4687,6 +4976,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "verified (Kia 호주 MY18 제원표 최저 지상고 130mm, cars-data · auto-data 130mm)",
      "weight_kg": 1909,
+     "drive": "R",
      "tires": {
       "raw": "225/40 R19 93Y / 255/35 R19 96Y Michelin Pilot Super Sport",
       "size": "225/40 R19 93Y / 255/35 R19 96Y",
@@ -4703,6 +4993,7 @@
      "ground_clearance_mm": 127,
      "gc_source": "estimate (Tesla 오너스 매뉴얼 표준 높이 127mm, Plaid 109–159mm 조절)",
      "weight_kg": 2265,
+     "drive": "R",
      "tires": {
       "raw": "265/30 R21 101Y XL / 295/30 R21 102Y XL Michelin Pilot Sport 4S",
       "size": "265/30 R21 101Y XL / 295/30 R21 102Y XL",
@@ -4719,6 +5010,7 @@
      "ground_clearance_mm": 144,
      "gc_source": "estimate (빈 차: CarsGuide 2021 GT63 S 4Matic+ 144mm / auto-data · cars-data 122mm는 기준 불명, MBUSA 최대 적재 값 미공개)",
      "weight_kg": 2120,
+     "drive": null,
      "tires": {
       "raw": "275/35 R21 103Y / 315/30 R21 105 Y Michelin PIlot Sport 4S",
       "size": "275/35 R21 103Y / 315/30 R21 105 Y",
@@ -4729,28 +5021,13 @@
      "gc": 0
     },
     {
-     "name": "BMW 520d Berlina Aut. (2016-2018)",
-     "moose_kmh": 79,
-     "wheelbase_mm": 2975,
-     "ground_clearance_mm": 144,
-     "gc_source": "estimate (G30 520d 2017: auto-data · automoli 144mm, motorspec 145mm)",
-     "weight_kg": 1635,
-     "tires": {
-      "raw": "245/40 R19 98Y / 275/35 R19 100Y Michelin Primacy 3",
-      "size": "245/40 R19 98Y / 275/35 R19 100Y",
-      "model": "Michelin Primacy 3"
-     },
-     "km77": "https://www.km77.com/coches/bmw/serie-5/2017/mediciones-propias",
-     "wb": 4,
-     "gc": 0
-    },
-    {
      "name": "Audi A6 50 TDI quattro tiptronic (2018-2021)",
      "moose_kmh": 79,
      "wheelbase_mm": 2924,
      "ground_clearance_mm": 130,
      "gc_source": "estimate (공식 값 없음, A6 C8 세단(allroad 아님) 일반 서스펜션 추정)",
      "weight_kg": 1900,
+     "drive": null,
      "tires": {
       "raw": "255/40 R20 101Y PNCS / 255/40 R20 101Y PNCS Pirelli PZero",
       "size": "255/40 R20 101Y PNCS / 255/40 R20 101Y PNCS",
@@ -4761,34 +5038,19 @@
      "gc": 0
     },
     {
-     "name": "Mercedes-Benz E 220 d Berlina 9G-TRONIC (2016-2018)",
-     "moose_kmh": 78,
-     "wheelbase_mm": 2939,
-     "ground_clearance_mm": 116,
-     "gc_source": "estimate (빈 차: CarsGuide 2017 E220 디젤 116mm, CarExpert 2017 E d 세단 111mm / autospot 125mm는 기준 불명)",
-     "weight_kg": 1680,
+     "name": "BMW 520d Berlina Aut. (2016-2018)",
+     "moose_kmh": 79,
+     "wheelbase_mm": 2975,
+     "ground_clearance_mm": 144,
+     "gc_source": "estimate (G30 520d 2017: auto-data · automoli 144mm, motorspec 145mm)",
+     "weight_kg": 1635,
+     "drive": null,
      "tires": {
-      "raw": "245/40 R19 98Y / 275/35 R19 100Y GoodYear Eagle F1 Asymmetric 3",
+      "raw": "245/40 R19 98Y / 275/35 R19 100Y Michelin Primacy 3",
       "size": "245/40 R19 98Y / 275/35 R19 100Y",
-      "model": "GoodYear Eagle F1 Asymmetric 3"
+      "model": "Michelin Primacy 3"
      },
-     "km77": "https://www.km77.com/coches/mercedes/clase-e/2016/berlina/estandar/e-220-d/mediciones-propias",
-     "wb": 4,
-     "gc": 0
-    },
-    {
-     "name": "Porsche Panamera 4S (2017-2019)",
-     "moose_kmh": 78,
-     "wheelbase_mm": 2950,
-     "ground_clearance_mm": 133,
-     "gc_source": "verified (Porsche 기술 제원 에어 서스펜션 보통 높이 133mm)",
-     "weight_kg": 1945,
-     "tires": {
-      "raw": "275/40 R20 / 315/35 R20 Michelin Pilot Sport 4 NO",
-      "size": "275/40 R20 / 315/35 R20",
-      "model": "Michelin Pilot Sport 4 NO"
-     },
-     "km77": "https://www.km77.com/coches/porsche/panamera/2017/mediciones-propias",
+     "km77": "https://www.km77.com/coches/bmw/serie-5/2017/mediciones-propias",
      "wb": 4,
      "gc": 0
     },
@@ -4799,6 +5061,7 @@
      "ground_clearance_mm": 128,
      "gc_source": "verified (Porsche 기술 제원 에어 서스펜션 보통 높이 128mm)",
      "weight_kg": 2370,
+     "drive": null,
      "tires": {
       "raw": "265/35 ZR21 101Y / 305/30 ZR21 104Y Pirelli PZero Elect NFO",
       "size": "265/35 ZR21 101Y / 305/30 ZR21 104Y",
@@ -4815,6 +5078,7 @@
      "ground_clearance_mm": 126,
      "gc_source": "verified (Porsche 구성기 보통 높이 126mm, CarsGuide 126mm)",
      "weight_kg": 2370,
+     "drive": null,
      "tires": {
       "raw": "265/35 ZR21 101Y / 305/30 ZR21 104Y Pirelli PZero NFO Elect",
       "size": "265/35 ZR21 101Y / 305/30 ZR21 104Y",
@@ -4825,12 +5089,47 @@
      "gc": 0
     },
     {
+     "name": "Mercedes-Benz E 220 d Berlina 9G-TRONIC (2016-2018)",
+     "moose_kmh": 78,
+     "wheelbase_mm": 2939,
+     "ground_clearance_mm": 116,
+     "gc_source": "estimate (빈 차: CarsGuide 2017 E220 디젤 116mm, CarExpert 2017 E d 세단 111mm / autospot 125mm는 기준 불명)",
+     "weight_kg": 1680,
+     "drive": null,
+     "tires": {
+      "raw": "245/40 R19 98Y / 275/35 R19 100Y GoodYear Eagle F1 Asymmetric 3",
+      "size": "245/40 R19 98Y / 275/35 R19 100Y",
+      "model": "GoodYear Eagle F1 Asymmetric 3"
+     },
+     "km77": "https://www.km77.com/coches/mercedes/clase-e/2016/berlina/estandar/e-220-d/mediciones-propias",
+     "wb": 4,
+     "gc": 0
+    },
+    {
+     "name": "Porsche Panamera 4S (2017-2019)",
+     "moose_kmh": 78,
+     "wheelbase_mm": 2950,
+     "ground_clearance_mm": 133,
+     "gc_source": "verified (Porsche 기술 제원 에어 서스펜션 보통 높이 133mm)",
+     "weight_kg": 1945,
+     "drive": null,
+     "tires": {
+      "raw": "275/40 R20 / 315/35 R20 Michelin Pilot Sport 4 NO",
+      "size": "275/40 R20 / 315/35 R20",
+      "model": "Michelin Pilot Sport 4 NO"
+     },
+     "km77": "https://www.km77.com/coches/porsche/panamera/2017/mediciones-propias",
+     "wb": 4,
+     "gc": 0
+    },
+    {
      "name": "Audi A6 Avant 50 TDI quattro tiptronic (2018-2021)",
      "moose_kmh": 77,
      "wheelbase_mm": 2924,
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1965,
+     "drive": null,
      "tires": {
       "raw": "255/40 R20 101Y / 255/40 R20 101Y Pirelli PZero",
       "size": "255/40 R20 101Y / 255/40 R20 101Y",
@@ -4847,6 +5146,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2260,
+     "drive": null,
      "tires": {
       "raw": "235/45 R19 V XL / 235/45 R19 V XL Continental EcoContact 6Q",
       "size": "235/45 R19 V XL / 235/45 R19 V XL",
@@ -4857,28 +5157,13 @@
      "gc": 0
     },
     {
-     "name": "Audi A7 Sportback 50 TDI 210 kW (286 CV) quattro tiptronic (2018-2021)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2926,
-     "ground_clearance_mm": 130,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1955,
-     "tires": {
-      "raw": "255/40 R20 101Y / 255/40 R20 101Y Pirelli PZero",
-      "size": "255/40 R20 101Y / 255/40 R20 101Y",
-      "model": "Pirelli PZero"
-     },
-     "km77": "https://www.km77.com/coches/audi/a7/2018/mediciones-propias",
-     "wb": 4,
-     "gc": 0
-    },
-    {
      "name": "Audi RS e-tron GT (2021-2024)",
      "moose_kmh": 75,
      "wheelbase_mm": 2900,
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2420,
+     "drive": null,
      "tires": {
       "raw": "265/35 R21 101Y / 305/30 R21 104Y Goodyear Eagle F1 Asymmetric 5",
       "size": "265/35 R21 101Y / 305/30 R21 104Y",
@@ -4889,18 +5174,19 @@
      "gc": 0
     },
     {
-     "name": "Volkswagen ID.7 Pro Más 210 kW (286 CV) 77 kWh (2024-2025)",
-     "moose_kmh": 74,
-     "wheelbase_mm": 2971,
-     "ground_clearance_mm": 149,
-     "gc_source": "verified (web search: EVspecs)",
-     "weight_kg": 2172,
+     "name": "Audi A7 Sportback 50 TDI 210 kW (286 CV) quattro tiptronic (2018-2021)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2926,
+     "ground_clearance_mm": 130,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1955,
+     "drive": null,
      "tires": {
-      "raw": "235/45 R20 100T / 255/40 R20 101T Pirelli Cinturato P7 Elect",
-      "size": "235/45 R20 100T / 255/40 R20 101T",
-      "model": "Pirelli Cinturato P7 Elect"
+      "raw": "255/40 R20 101Y / 255/40 R20 101Y Pirelli PZero",
+      "size": "255/40 R20 101Y / 255/40 R20 101Y",
+      "model": "Pirelli PZero"
      },
-     "km77": "https://www.km77.com/coches/volkswagen/id7/2024/mediciones-propias",
+     "km77": "https://www.km77.com/coches/audi/a7/2018/mediciones-propias",
      "wb": 4,
      "gc": 0
     },
@@ -4911,6 +5197,7 @@
      "ground_clearance_mm": 146,
      "gc_source": "km77",
      "weight_kg": 2395,
+     "drive": null,
      "tires": {
       "raw": "265/35 ZR21 101Y / 305/30 ZR21 104Y Goodyear Eagle F1 Asymmetric 3 XL NF0",
       "size": "265/35 ZR21 101Y / 305/30 ZR21 104Y",
@@ -4921,12 +5208,30 @@
      "gc": 0
     },
     {
+     "name": "Volkswagen ID.7 Pro Más 210 kW (286 CV) 77 kWh (2024-2025)",
+     "moose_kmh": 74,
+     "wheelbase_mm": 2971,
+     "ground_clearance_mm": 149,
+     "gc_source": "verified (web search: EVspecs)",
+     "weight_kg": 2172,
+     "drive": null,
+     "tires": {
+      "raw": "235/45 R20 100T / 255/40 R20 101T Pirelli Cinturato P7 Elect",
+      "size": "235/45 R20 100T / 255/40 R20 101T",
+      "model": "Pirelli Cinturato P7 Elect"
+     },
+     "km77": "https://www.km77.com/coches/volkswagen/id7/2024/mediciones-propias",
+     "wb": 4,
+     "gc": 0
+    },
+    {
      "name": "Mercedes-Benz CLS 350 d 4MATIC Coupé (2018-2018)",
      "moose_kmh": 73,
      "wheelbase_mm": 2939,
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1935,
+     "drive": null,
      "tires": {
       "raw": "245/35 R20 95Y / 275/30 R20 97Y Pirelli PZero",
       "size": "245/35 R20 95Y / 275/30 R20 97Y",
@@ -4943,6 +5248,7 @@
      "ground_clearance_mm": 142,
      "gc_source": "km77",
      "weight_kg": 2208,
+     "drive": null,
      "tires": {
       "raw": "245/50 R20 105V / 245/50 R20 105V Goodyear Eagle F1 Asymmetric 3 SUV",
       "size": "245/50 R20 105V / 245/50 R20 105V",
@@ -4959,6 +5265,7 @@
      "ground_clearance_mm": 147,
      "gc_source": "km77",
      "weight_kg": 2257,
+     "drive": null,
      "tires": {
       "raw": "225/55 R19 103V XL / 225/55 R19 103V XL Continental PremiumContact 6",
       "size": "225/55 R19 103V XL / 225/55 R19 103V XL",
@@ -4975,6 +5282,7 @@
      "ground_clearance_mm": 130,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2250,
+     "drive": null,
      "tires": {
       "raw": "245/45 R19 102W / 245/45 R19 102W Michelin Pilot Sport 4",
       "size": "245/45 R19 102W / 245/45 R19 102W",
@@ -4987,28 +5295,13 @@
    ],
    [
     {
-     "name": "BMW 320d Gran Turismo Aut. (2016-2018)",
-     "moose_kmh": 78,
-     "wheelbase_mm": 2920,
-     "ground_clearance_mm": 165,
-     "gc_source": "verified (BMW 보도자료 320d Gran Turismo 165mm)",
-     "weight_kg": 1670,
-     "tires": {
-      "raw": "225/45 R19 92W / 255/40 R19 96W Continental ContiSportContact 5 SSR",
-      "size": "225/45 R19 92W / 255/40 R19 96W",
-      "model": "Continental ContiSportContact 5 SSR"
-     },
-     "km77": "https://www.km77.com/coches/bmw/serie-3-gran-turismo/2016/mediciones-propias",
-     "wb": 4,
-     "gc": 1
-    },
-    {
      "name": "KIA EV6 GT-line 168 kW (229 CV) 77 kWh RWD (2021-2025)",
      "moose_kmh": 78,
      "wheelbase_mm": 2900,
      "ground_clearance_mm": 160,
      "gc_source": "km77",
      "weight_kg": 1995,
+     "drive": "R",
      "tires": {
       "raw": "225/45 R20 H XL / 225/45 R20 H XL Continental ContiPremiumContact 6",
       "size": "225/45 R20 H XL / 225/45 R20 H XL",
@@ -5019,12 +5312,30 @@
      "gc": 1
     },
     {
+     "name": "BMW 320d Gran Turismo Aut. (2016-2018)",
+     "moose_kmh": 78,
+     "wheelbase_mm": 2920,
+     "ground_clearance_mm": 165,
+     "gc_source": "verified (BMW 보도자료 320d Gran Turismo 165mm)",
+     "weight_kg": 1670,
+     "drive": "R",
+     "tires": {
+      "raw": "225/45 R19 92W / 255/40 R19 96W Continental ContiSportContact 5 SSR",
+      "size": "225/45 R19 92W / 255/40 R19 96W",
+      "model": "Continental ContiSportContact 5 SSR"
+     },
+     "km77": "https://www.km77.com/coches/bmw/serie-3-gran-turismo/2016/mediciones-propias",
+     "wb": 4,
+     "gc": 1
+    },
+    {
      "name": "Audi e-tron Sportback S line 50 quattro (2020-2022)",
      "moose_kmh": 75,
      "wheelbase_mm": 2928,
      "ground_clearance_mm": 172,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2445,
+     "drive": null,
      "tires": {
       "raw": "265/45 R21 108H XL / 265/45 R21 108H XL Continental ContiPremiumContact6",
       "size": "265/45 R21 108H XL / 265/45 R21 108H XL",
@@ -5041,6 +5352,7 @@
      "ground_clearance_mm": 156,
      "gc_source": "verified (air susp. 121-156, max used)",
      "weight_kg": 1920,
+     "drive": null,
      "tires": {
       "raw": "245/45 R19 102Y / 245/45 R19 102Y - -",
       "size": "245/45 R19 102Y / 245/45 R19 102Y",
@@ -5057,6 +5369,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1608,
+     "drive": null,
      "tires": {
       "raw": "215/55 R17 98H XL / 215/55 R17 98H XL Giti GitiSynergy H2",
       "size": "215/55 R17 98H XL / 215/55 R17 98H XL",
@@ -5073,6 +5386,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2505,
+     "drive": null,
      "tires": {
       "raw": "235/50 R20 104T XL / 265/45 R20 108T XL Continental EcoContact 6 Q",
       "size": "235/50 R20 104T XL / 265/45 R20 108T XL",
@@ -5089,6 +5403,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 1747,
+     "drive": null,
      "tires": {
       "raw": "225/55 R17 101 W / 225/55 R17 101 W Michelin Primacy 4",
       "size": "225/55 R17 101 W / 225/55 R17 101 W",
@@ -5108,6 +5423,7 @@
      "ground_clearance_mm": 220,
      "gc_source": "km77",
      "weight_kg": 2235,
+     "drive": null,
      "tires": {
       "raw": "285/45 R21 113Y / 285/45 R21 113Y Hankook Ventus S1 evo3 SUV",
       "size": "285/45 R21 113Y / 285/45 R21 113Y",
@@ -5118,28 +5434,13 @@
      "gc": 3
     },
     {
-     "name": "Volvo V90 Cross Country D5 AWD Aut. (2016-2018)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2941,
-     "ground_clearance_mm": 210,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1966,
-     "tires": {
-      "raw": "245/45 R20 103W / 245/45 R20 103W Pirelli PZero",
-      "size": "245/45 R20 103W / 245/45 R20 103W",
-      "model": "Pirelli PZero"
-     },
-     "km77": "https://www.km77.com/coches/volvo/v90/2017/mediciones-propias",
-     "wb": 4,
-     "gc": 3
-    },
-    {
      "name": "Audi e-tron Sport 55 quattro (2019-2020)",
      "moose_kmh": 77,
      "wheelbase_mm": 2928,
      "ground_clearance_mm": 222,
      "gc_source": "km77",
      "weight_kg": 2565,
+     "drive": null,
      "tires": {
       "raw": "255/50 R20 109H / 255/50 R20 109H Bridgestone Alenza 001 A0",
       "size": "255/50 R20 109H / 255/50 R20 109H",
@@ -5150,12 +5451,30 @@
      "gc": 3
     },
     {
+     "name": "Volvo V90 Cross Country D5 AWD Aut. (2016-2018)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2941,
+     "ground_clearance_mm": 210,
+     "gc_source": "manufacturer (estimate, unverified)",
+     "weight_kg": 1966,
+     "drive": null,
+     "tires": {
+      "raw": "245/45 R20 103W / 245/45 R20 103W Pirelli PZero",
+      "size": "245/45 R20 103W / 245/45 R20 103W",
+      "model": "Pirelli PZero"
+     },
+     "km77": "https://www.km77.com/coches/volvo/v90/2017/mediciones-propias",
+     "wb": 4,
+     "gc": 3
+    },
+    {
      "name": "BMW X5 xDrive30d (2018-2023)",
      "moose_kmh": 75,
      "wheelbase_mm": 2975,
      "ground_clearance_mm": 214,
      "gc_source": "km77",
      "weight_kg": 2185,
+     "drive": null,
      "tires": {
       "raw": "275/35 R22 104Y / 315/30 R22 107Y Pirelli PZero",
       "size": "275/35 R22 104Y / 315/30 R22 107Y",
@@ -5172,6 +5491,7 @@
      "ground_clearance_mm": 274,
      "gc_source": "km77",
      "weight_kg": 2810,
+     "drive": null,
      "tires": {
       "raw": "285/40 R23 111Y / 285/40 R23 111Y Pirelli Scorpion Zero All Season M+S (LR)",
       "size": "285/40 R23 111Y / 285/40 R23 111Y",
@@ -5188,6 +5508,7 @@
      "ground_clearance_mm": 283,
      "gc_source": "km77",
      "weight_kg": null,
+     "drive": null,
      "tires": {
       "raw": "275/55 R20 110W / 275/55 R20 110W Continental ContiCrossContac LX Sport",
       "size": "275/55 R20 110W / 275/55 R20 110W",
@@ -5204,6 +5525,7 @@
      "ground_clearance_mm": 284,
      "gc_source": "km77",
      "weight_kg": 2770,
+     "drive": null,
      "tires": {
       "raw": "285/45 R22 114Y / 285/45 R22 114Y Pirelli Scorpion Zero All Season M+S (LR)",
       "size": "285/45 R22 114Y / 285/45 R22 114Y",
@@ -5224,6 +5546,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2405,
+     "drive": null,
      "tires": {
       "raw": "255/40 R20 101Y XL / 255/40 R20 101Y XL Pirelli PZero MO-S",
       "size": "255/40 R20 101Y XL / 255/40 R20 101Y XL",
@@ -5240,6 +5563,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2620,
+     "drive": null,
      "tires": {
       "raw": "265/40 R21 105H / 265/40 R21 105H Goodyear Eagle F1 Asymmetric 5 MO",
       "size": "265/40 R21 105H / 265/40 R21 105H",
@@ -5258,6 +5582,7 @@
      "ground_clearance_mm": 160,
      "gc_source": "km77",
      "weight_kg": 1985,
+     "drive": null,
      "tires": {
       "raw": "235/55 R19 105W / 235/55 R19 105W Michelin Primacy 4",
       "size": "235/55 R19 105W / 235/55 R19 105W",
@@ -5274,6 +5599,7 @@
      "ground_clearance_mm": 170,
      "gc_source": "verified (Mazda NZ CX-80 브로셔 170mm, CarExpert 빈 차 170–175mm / KM77 165mm)",
      "weight_kg": 2240,
+     "drive": null,
      "tires": {
       "raw": "235/50 R20 104W / 235/50 R20 104W Toyo Proxes Sport",
       "size": "235/50 R20 104W / 235/50 R20 104W",
@@ -5290,6 +5616,7 @@
      "ground_clearance_mm": 165,
      "gc_source": "verified-ish (US spec 6.5 in; other sources 144-147)",
      "weight_kg": 2485,
+     "drive": null,
      "tires": {
       "raw": "245/45 R20 99Y / 245/45 R20 99Y Dunlop SP Sport Maxx 050 DST",
       "size": "245/45 R20 99Y / 245/45 R20 99Y",
@@ -5306,6 +5633,7 @@
      "ground_clearance_mm": 150,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2257,
+     "drive": null,
      "tires": {
       "raw": "235/50R18 101H / 235/50R18 101H Bridgestone Turanza T005",
       "size": "235/50R18 101H / 235/50R18 101H",
@@ -5324,6 +5652,7 @@
      "ground_clearance_mm": 177,
      "gc_source": "km77",
      "weight_kg": 2648,
+     "drive": null,
      "tires": {
       "raw": "285/45 R21 113V XL / 285/45 R21 113V XL Continental PremiumContact C",
       "size": "285/45 R21 113V XL / 285/45 R21 113V XL",
@@ -5342,6 +5671,7 @@
      "ground_clearance_mm": 220,
      "gc_source": "km77",
      "weight_kg": 2785,
+     "drive": null,
      "tires": {
       "raw": "HL 275/35 R23 108Y / HL 315/30 R23 111Y Pirelli PZero",
       "size": "HL 275/35 R23 108Y / HL 315/30 R23 111Y",
@@ -5358,6 +5688,7 @@
      "ground_clearance_mm": 205,
      "gc_source": "km77",
      "weight_kg": 2110,
+     "drive": null,
      "tires": {
       "raw": "265/60 R18 110H / 265/60 R18 110H Dunlop Grandtrek AT20",
       "size": "265/60 R18 110H / 265/60 R18 110H",
@@ -5374,6 +5705,7 @@
      "ground_clearance_mm": 220,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2234,
+     "drive": null,
      "tires": {
       "raw": "255/60R18 V XL / 255/60R18 V XL Continental ContiPremiumContact 6",
       "size": "255/60R18 V XL / 255/60R18 V XL",
@@ -5390,6 +5722,7 @@
      "ground_clearance_mm": 293,
      "gc_source": "km77",
      "weight_kg": 2170,
+     "drive": null,
      "tires": {
       "raw": "265/60 R18 110 H / 265/60 R18 110 H Bridgestone Dueler H/T",
       "size": "265/60 R18 110 H / 265/60 R18 110 H",
