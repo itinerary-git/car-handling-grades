@@ -99,29 +99,18 @@ const cells = grid.map((row, i) =>
         const best = Math.max(0, ...inCell.map((q) => q.kmh));
         return inCell.filter((q) => q.kmh === best).map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id }));
       })(),
-      // user rule 2026-11-29: auto motor und sport, no minimum speed, only the cell's top slalom car and top lane-change car (ties all);
-      // a car tested twice keeps its faster test only
-      am: (() => {
-        const inCell = amsData.filter((q) => wbBin(q.wb) === i && gcBin(q.gc) === j);
-        const sl = Math.max(0, ...inCell.map((q) => q.slalom_kmh || 0));
-        const ln = Math.max(0, ...inCell.map((q) => q.lane_kmh || 0));
-        const seen = new Set();
-        return inCell
-          .filter((q) => (q.slalom_kmh && q.slalom_kmh === sl) || (q.lane_kmh && q.lane_kmh === ln))
-          .sort((a, b) => (b.slalom_kmh || 0) - (a.slalom_kmh || 0) || (b.lane_kmh || 0) - (a.lane_kmh || 0))
-          .filter((q) => !seen.has(q.car.replace(/\s*\([^)]*\)$/, '')) && seen.add(q.car.replace(/\s*\([^)]*\)$/, '')))
-          .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' }));
-      })(),
-      // agility view (user rule 2026-11-29): auto motor und sport 18 m slalom (with ESP), the cell's fastest only (ties all, no minimum)
-      as: (() => {
-        const inCell = amsData.filter((q) => q.slalom_kmh && wbBin(q.wb) === i && gcBin(q.gc) === j);
-        const best = Math.max(0, ...inCell.map((q) => q.slalom_kmh));
-        const seen = new Set();
-        return inCell
-          .filter((q) => q.slalom_kmh === best)
-          .filter((q) => !seen.has(q.car.replace(/\s*\([^)]*\)$/, '')) && seen.add(q.car.replace(/\s*\([^)]*\)$/, '')))
-          .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' }));
-      })(),
+      // stability view (user rule 2026-12-10): auto motor und sport double lane change (ESP on), no minimum, the cell's top car only (1 car, tieOrder)
+      am: amsData
+        .filter((q) => q.lane_kmh && wbBin(q.wb) === i && gcBin(q.gc) === j)
+        .sort((a, b) => b.lane_kmh - a.lane_kmh || tieOrder(a, b))
+        .slice(0, 1)
+        .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' })),
+      // agility view (user rule 2026-12-10): auto motor und sport 18 m slalom (ESP on), no minimum, the cell's top car only (1 car, tieOrder)
+      as: amsData
+        .filter((q) => q.slalom_kmh && wbBin(q.wb) === i && gcBin(q.gc) === j)
+        .sort((a, b) => b.slalom_kmh - a.slalom_kmh || tieOrder(a, b))
+        .slice(0, 1)
+        .map((q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e' })),
       // agility view (user rule 2026-12-10): Quattroruote dry lane change in a curve, 102 km/h or more, the cell's top car only (1 car, tieOrder)
       qa: qrMeasured
         .filter((q) => q.dry_kmh >= QR_MIN.dry && wbBin(q.wb) === i && gcBin(q.gc) === j)
