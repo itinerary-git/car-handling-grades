@@ -41,13 +41,9 @@ jobs:
             grep 'no specs' build.log | sed 's/^/- NEEDS SPECS: /' || true
           } >> "$GITHUB_STEP_SUMMARY"
           rm build.log
+      # always deploy: the committed page can differ from the live one (a local commit that was not deployed)
       - name: Deploy
-        run: |
-          if [ -n "$(git status --porcelain -- public)" ]; then
-            npx --yes vercel deploy --prod --yes --token "${{ secrets.VERCEL_TOKEN }}"
-          else
-            echo 'public/ unchanged, no deploy'
-          fi
+        run: npx --yes vercel deploy --prod --yes --token "${{ secrets.VERCEL_TOKEN }}"
       - name: Commit
         run: |
           if [ -n "$(git status --porcelain)" ]; then
