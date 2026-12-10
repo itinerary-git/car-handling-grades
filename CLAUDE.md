@@ -40,7 +40,8 @@
 
 ## 주간 자동 갱신 (GitHub Actions, 사용자 지시 2026-12-10)
 - 사용자가 입력 페이지(`/quattroruote`, `/teknikens`, `/autoview`)에 넣은 값은 **매주 월요일 09:00(KST)** GitHub Actions `.github/workflows/weekly-sync.yml`이 반영한다. 사용자 PC에서 돌리지 않는다(사용자 지시). Actions 탭 "Run workflow"로 바로 돌릴 수도 있다.
-- 순서: `autoview_list.mjs`(실패해도 계속) → `autoview_sync.mjs` → `input_sync.mjs` → `build_all.mjs --batch` → `public/`이 바뀌었으면 `vercel deploy --prod` → main에 커밋·push(`weekly-sync[bot]`).
+- 순서: `autoview_list.mjs`(실패해도 계속) → `autoview_sync.mjs` → `input_sync.mjs` → `build_all.mjs --batch` → `vercel deploy --prod`(매번) → main에 커밋·push(`weekly-sync[bot]`).
+- `autoview_list.mjs`는 YouTube가 제목을 주지 않으면 저장된 제목을 그대로 쓴다(GitHub 서버에서 첫 실행 때 영상 40개가 빠졌던 일, 2026-12-10). 목록이 줄면 먼저 의심한다.
 - `--batch`는 변경 기록을 남기고 `state.lastSynced`만 오늘로 바꾼다. `lastUpdated`는 그대로 둔다(update.mjs가 그 날짜 이후 KM77 등을 모으므로). 페이지의 "마지막 갱신"은 둘 중 늦은 날짜.
 - GitHub에는 `data/raw/refs/`(GrabTxt, gitignore)가 없어서 배치는 `public/ams.html`을 다시 만들지 않는다(커밋된 페이지 유지).
 - 제원이 없는 새 차(`qr_cars.json`·`tv_cars.json`·`autoview_cars.json`)는 배치가 채우지 못하고 실행 요약에 "NEEDS SPECS"로 남긴다. 다음 "등급표 갱신해줘" 때 클아가 `gh run list --workflow weekly-sync` / `gh run view <id>`로 확인해 채운다.
