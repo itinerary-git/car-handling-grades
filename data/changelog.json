@@ -10,6 +10,24 @@
    "2026 BMW 120",
    "2026 아우디 Q3 TFSI 콰트로",
    "2025 렉서스 ES300h",
+   "2026 포르쉐 마칸4",
+   "2026 BMW iX3 50 xDrive"
+  ],
+  "qmAdded": [],
+  "tmAdded": [],
+  "amAdded": []
+ },
+ {
+  "date": "2026-12-10",
+  "initial": false,
+  "added": [],
+  "removed": [],
+  "qrAdded": [],
+  "peersAdded": [],
+  "avAdded": [
+   "2026 BMW 120",
+   "2026 아우디 Q3 TFSI 콰트로",
+   "2025 렉서스 ES300h",
    "2026 테슬라 모델Y RWD (주니퍼)",
    "2025 테슬라 모델 Y (주니퍼)",
    "2026 포르쉐 마칸4",

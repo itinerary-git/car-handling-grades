@@ -20,7 +20,7 @@ const maybeRoadTest = (t) => /리뷰/.test(t) && !/1분 ?리뷰|프리뷰|바이
 const keep = (v) => isRoadTest(v.title) || (maybeRoadTest(v.title) && (v.handling != null || v.stability != null));
 
 const old = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : [];
-const byId = new Map(old.map((v) => [v.id, { ...v, title: null }])); // titles are re-read each run (playlist, else watch page)
+const byId = new Map(old.map((v) => [v.id, { ...v, title: null, oldTitle: v.title }])); // titles are re-read each run (playlist, else watch page)
 for (const id of (process.env.EXTRA_IDS || '').split(',').filter(Boolean)) {
   if (!byId.has(id)) byId.set(id, { id, title: null, source: 'search' });
 }
@@ -44,6 +44,10 @@ for (const list of lists) {
   await sleep(400);
 }
 
+// keep the stored title when YouTube does not give one this run (GitHub Actions runners often get no titles):
+// a known video must never drop out of the list because a page failed to load
+for (const v of byId.values()) if (!v.title && v.oldTitle) v.title = v.oldTitle;
+
 const descRe = new RegExp('"shortDescription":"' + STR + '"');
 const titleRe = new RegExp('"title":"' + STR + '","lengthSeconds"');
 const dateRe = new RegExp('"publishDate":"' + STR + '"');
@@ -62,6 +66,7 @@ for (const v of byId.values()) {
   v.stability = chapter(desc, /기본 ?안정성|긴급 ?회피/);
   await sleep(350);
 }
+for (const v of byId.values()) delete v.oldTitle;
 const all = [...byId.values()].filter((v) => v.title && keep(v) && (v.date || '') >= MIN_DATE).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 fs.writeFileSync(OUT, JSON.stringify(all, null, 1));
 console.log('videos', all.length, 'with handling chapter', all.filter((v) => v.handling != null).length);
