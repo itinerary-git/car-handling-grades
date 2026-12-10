@@ -472,68 +472,12 @@
   "stability": 1624
  },
  {
-  "id": "piIa01tsoE4",
-  "title": "[리뷰] 2026 볼보 XC90 (페이스리프트) / 오토뷰 로드테스트 (Volvo XC90 Facelift Roadtest)",
-  "source": "search",
-  "date": "2026-02-12",
-  "handling": 1108,
-  "stability": 1033
- },
- {
-  "id": "ZL6L-sxtYkM",
-  "title": "[리뷰] 2026 랜드로버 레인지로버 P550e / 오토뷰 로드테스트 (Landrover Rangerover P550e Roadtest)",
-  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
-  "date": "2026-02-07",
-  "handling": 739,
-  "stability": 1425
- },
- {
-  "id": "tvVviqGb1Tw",
-  "title": "[리뷰] 2026 메르세데스-벤츠 GLE 450 4매틱 쿠페 / 오토뷰 로드테스트",
-  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
-  "date": "2026-02-04",
-  "handling": 502,
-  "stability": 1124
- },
- {
-  "id": "97LWXvZDF_k",
-  "title": "[리뷰] 2026 BMW X5 50e xDrive / 오토뷰 로드테스트 (BMW X5 50e Roadtest)",
-  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
-  "date": "2026-01-28",
-  "handling": 869,
-  "stability": 1342
- },
- {
-  "id": "80GI5Wuvw7g",
-  "title": "[리뷰] 2026 볼보 S90 / 오토뷰 로드테스트 (Volvo S90 Longwheel Version Roadtest)",
-  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
-  "date": "2026-01-24",
-  "handling": 1256,
-  "stability": null
- },
- {
   "id": "zVq7X06rxrQ",
   "title": "[리뷰] 2026 폴스타 4 듀얼모터 vs 퍼포먼스팩 비교 / 오토뷰 로드테스트",
   "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
   "date": "2026-01-21",
   "handling": 976,
   "stability": null
- },
- {
-  "id": "eV1y1CzxZ_E",
-  "title": "[리뷰] 2026 쉐보레 콜로라도 Z71 X에디션 / 오토뷰 로드테스트",
-  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
-  "date": "2026-01-17",
-  "handling": null,
-  "stability": 1150
- },
- {
-  "id": "Eg8VyspiAOo",
-  "title": "[리뷰] 2026 BMW 320i (MSP) / 오토뷰 로드테스트",
-  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
-  "date": "2026-01-14",
-  "handling": 836,
-  "stability": 1370
  },
  {
   "id": "up0Xr8kEPvw",
@@ -552,14 +496,6 @@
   "stability": 1217
  },
  {
-  "id": "ACn_tzrhXgI",
-  "title": "[리뷰] 2026년형 렉서스 ES300h / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-11-20",
-  "handling": null,
-  "stability": 1059
- },
- {
   "id": "Z3oDXk_gzA4",
   "title": "[리뷰] 한정판 2025 폴스타 2 BST / 오토뷰 로드테스트",
   "source": "PLwM2uSSObhmw4uQrmvQ_3hR8eoZlemL81",
@@ -568,52 +504,12 @@
   "stability": 1574
  },
  {
-  "id": "ZdBnv4Sy94Q",
-  "title": "[리뷰] 2026 토요타 프리우스 AWD / 오토뷰 로드테스트",
-  "source": "PLwM2uSSObhmwOgLt__rw3jh32mO6EygIb",
-  "date": "2025-11-12",
-  "handling": 700,
-  "stability": 1329
- },
- {
   "id": "gN7ENjSaKRI",
   "title": "[리뷰] 2026 람보르기니 우루스 SE / 오토뷰 로드테스트",
   "source": "PLwM2uSSObhmzuo4nO9_NzUwULQBiEqViV",
   "date": "2025-10-30",
   "handling": 1089,
   "stability": 1748
- },
- {
-  "id": "GxR7H9uXiVs",
-  "title": "[리뷰] 2026 기아 엑스씨드 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-10-22",
-  "handling": null,
-  "stability": null
- },
- {
-  "id": "fBySL9aSQzY",
-  "title": "[리뷰] 2026 BMW 120 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-10-15",
-  "handling": 921,
-  "stability": 1514
- },
- {
-  "id": "iDfEKeaTYS4",
-  "title": "[리뷰] 2025 아우디 Q5 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-09-20",
-  "handling": 727,
-  "stability": null
- },
- {
-  "id": "G4FI0slsSfY",
-  "title": "[리뷰] 2025 아우디 Q6 e-tron / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-09-10",
-  "handling": 739,
-  "stability": 1154
  },
  {
   "id": "PI7V2Aw8V-A",
@@ -630,14 +526,6 @@
   "date": "2025-08-02",
   "handling": 742,
   "stability": 1263
- },
- {
-  "id": "VqGk1kT_-NU",
-  "title": "[리뷰] 2025 BMW X3 20 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-07-12",
-  "handling": 947,
-  "stability": 1352
  },
  {
   "id": "ZwqxTcHYKUw",
@@ -672,30 +560,6 @@
   "stability": 1181
  },
  {
-  "id": "4Fav_Z8lPfA",
-  "title": "[리뷰] 2025 BMW M5 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-05-24",
-  "handling": 969,
-  "stability": 2081
- },
- {
-  "id": "Lgvgjzo76t4",
-  "title": "[리뷰] 2025 토요타 캠리 하이브리드 XLE / 오토뷰 로드테스트",
-  "source": "PLwM2uSSObhmwOgLt__rw3jh32mO6EygIb",
-  "date": "2025-05-22",
-  "handling": null,
-  "stability": null
- },
- {
-  "id": "I560N3VLDyg",
-  "title": "[리뷰] 2025 기아 EV4 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-05-17",
-  "handling": 827,
-  "stability": 1347
- },
- {
   "id": "XSX09L1hNYM",
   "title": "[리뷰] 2025 포르쉐 타이칸 GTS (페이스리프트) / 오토뷰 x 중앙일보 올해의 차 - 퍼포먼스 부문",
   "source": "search",
@@ -728,44 +592,12 @@
   "stability": 1335
  },
  {
-  "id": "t0oy-Db5cJQ",
-  "title": "[리뷰] 2025 렉서스 LX700h / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-04-26",
-  "handling": 1263,
-  "stability": 1668
- },
- {
   "id": "U5ny4sS_b00",
   "title": "[리뷰] 2025 테슬라 모델 Y (주니퍼) / 오토뷰 로드테스트",
   "source": "search",
   "date": "2025-04-19",
   "handling": 998,
   "stability": 1558
- },
- {
-  "id": "mTFMAY2vJ2Y",
-  "title": "[리뷰] 2025 BMW 320i (LCI2) 투어링 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-04-16",
-  "handling": 799,
-  "stability": 1265
- },
- {
-  "id": "U_OQurYTH4s",
-  "title": "[리뷰] 2025 르노 그랑 콜레오스 4WD / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-04-12",
-  "handling": 1079,
-  "stability": 1515
- },
- {
-  "id": "Rcw5x43PIvo",
-  "title": "[리뷰] 2025 폭스바겐 투아렉 / 오토뷰 로드테스트 (Volkswagen Touareg Roadtest)",
-  "source": "search",
-  "date": "2025-04-05",
-  "handling": 1030,
-  "stability": 1531
  },
  {
   "id": "fVmVN32wgRQ",
@@ -784,52 +616,12 @@
   "stability": null
  },
  {
-  "id": "zs9UDWEZ_EY",
-  "title": "[리뷰] 2025 BMW X3 M50 xDrive (G45) / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-03-12",
-  "handling": 1117,
-  "stability": 1721
- },
- {
   "id": "fQYbPfaKu3U",
   "title": "[리뷰] 2025 포르쉐 파나메라 터보 E-Hybrid  / 오토뷰 로드테스트",
   "source": "PLwM2uSSObhmw0nL7RBu9X8AlSusaLfITz",
   "date": "2025-03-08",
   "handling": 1104,
   "stability": 1444
- },
- {
-  "id": "nBczdHWBHQk",
-  "title": "[리뷰] 2025 아우디 Q7 55 TFSI 콰트로 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-03-01",
-  "handling": 1046,
-  "stability": 1462
- },
- {
-  "id": "OBdr1gDEgKU",
-  "title": "[리뷰] 2025 쏘렌토 하이브리드 & 팰리세이드 이야기 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-02-21",
-  "handling": 657,
-  "stability": 1085
- },
- {
-  "id": "9MhF9Pd71z0",
-  "title": "뒷바퀴 들리는게 정상? ... 현대 팰리세이드 / 오토뷰 로드테스트 (2026 Hyundai Palisade Roadtest)",
-  "source": "search",
-  "date": "2025-02-15",
-  "handling": 1262,
-  "stability": 1808
- },
- {
-  "id": "F5p4vL1-Km8",
-  "title": "[리뷰] 2025 BYD 아토 3 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-02-08",
-  "handling": 1065,
-  "stability": 1511
  },
  {
   "id": "4sZpz1EfZW0",
@@ -840,44 +632,12 @@
   "stability": 1666
  },
  {
-  "id": "8IRGuv26i1k",
-  "title": "[리뷰] 2025 BMW 550e / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-01-28",
-  "handling": 1020,
-  "stability": 1463
- },
- {
-  "id": "aFHhOkq509I",
-  "title": "[리뷰]  2025 폭스바겐 ID.5 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-01-23",
-  "handling": 615,
-  "stability": 817
- },
- {
   "id": "AOqKPjRcb-Y",
   "title": "[리뷰] 2025 포르쉐 카이엔 S E-하이브리드 쿠페 / 오토뷰 로드테스트",
   "source": "search",
   "date": "2025-01-18",
   "handling": 996,
   "stability": 1234
- },
- {
-  "id": "woP4x5ort4Y",
-  "title": "[리뷰] 2025 포드 익스플로러 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-01-15",
-  "handling": 1022,
-  "stability": 1289
- },
- {
-  "id": "TwP7POjUhqE",
-  "title": "[리뷰] 2025 기아 스포티지 (페이스리프트) / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2025-01-11",
-  "handling": 994,
-  "stability": 1581
  },
  {
   "id": "lX-pXIVhh-g",
@@ -888,28 +648,12 @@
   "stability": 1563
  },
  {
-  "id": "f-Ve4TSLXVQ",
-  "title": "[리뷰] 2025 BMW M340i (LCI2) / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2024-12-28",
-  "handling": 850,
-  "stability": 1437
- },
- {
   "id": "xMcvFuP2zFQ",
   "title": "[리뷰] 2024 페라리 푸로산게 / 오토뷰 로드테스트 - Ferrari Purosangue Roadtest",
   "source": "PLwM2uSSObhmwuEUsI-qUJ5E2ETTBPqKAv",
   "date": "2024-12-24",
   "handling": 1062,
   "stability": 1588
- },
- {
-  "id": "Q_3NMRwWuY0",
-  "title": "[리뷰] 2025 토요타 캠리 하이브리드 / 오토뷰 로드테스트",
-  "source": "PLwM2uSSObhmwOgLt__rw3jh32mO6EygIb",
-  "date": "2024-12-21",
-  "handling": 1001,
-  "stability": 1504
  },
  {
   "id": "OEdVmd7IWFQ",
@@ -944,30 +688,6 @@
   "stability": 1483
  },
  {
-  "id": "SjQ70NP5eCk",
-  "title": "[리뷰] 2025 기아 K8 페이스리프트 / 오토뷰 로드테스트 - 2025 KIA Cadenza Roadtest",
-  "source": "search",
-  "date": "2024-09-28",
-  "handling": 1052,
-  "stability": 1505
- },
- {
-  "id": "bEt_LkfMg98",
-  "title": "[리뷰] 2024 렉서스 RX350h / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2024-09-21",
-  "handling": 1083,
-  "stability": 1358
- },
- {
-  "id": "L_kiTVc32fQ",
-  "title": "[리뷰] 2025 르노 그랑 콜레오스 하이브리드 / 오토뷰 로드테스트 - 2025 Renault Grand Koleos Roadtest / #시승차제공:르노코리아",
-  "source": "search",
-  "date": "2024-09-14",
-  "handling": 1197,
-  "stability": 1615
- },
- {
   "id": "yfBSGjJo6Q4",
   "title": "[리뷰] 2024 로터스 엘레트라 R / 오토뷰 로드테스트",
   "source": "PLwM2uSSObhmx7-H0S2B-c6_zGIqlqATBB",
@@ -1000,51 +720,11 @@
   "stability": 1275
  },
  {
-  "id": "7zUwU8snQTc",
-  "title": "[리뷰] 2025 렉서스 ES300h / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2024-07-06",
-  "handling": 907,
-  "stability": 1256
- },
- {
   "id": "cHblZQGkdTM",
   "title": "[리뷰] 2024 포르쉐 파나메라 4 (Porsche Panamera 4) / 오토뷰 로드테스트",
   "source": "search",
   "date": "2024-06-29",
   "handling": 938,
   "stability": 1411
- },
- {
-  "id": "-3IwMhyj25E",
-  "title": "[4K 버전 - 재업로드] 동급 최저가격... 2024 르노 아르카나 하이브리드 리뷰 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2024-06-20",
-  "handling": null,
-  "stability": 956
- },
- {
-  "id": "Defo0UxqXnQ",
-  "title": "[리뷰] 2024 BMW 530e (PHEV) / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2024-06-15",
-  "handling": 779,
-  "stability": 1070
- },
- {
-  "id": "97GNcj4P2nw",
-  "title": "[리뷰] 2024 기아 K9 3.8 AWD / 오토뷰 로드테스트 - KIA K900 Roadtest",
-  "source": "search",
-  "date": "2024-05-29",
-  "handling": 1059,
-  "stability": 1484
- },
- {
-  "id": "uqoTmyavBP0",
-  "title": "[리뷰]  2024 혼다 어코드 하이브리드 / 오토뷰 로드테스트",
-  "source": "search",
-  "date": "2024-05-18",
-  "handling": 855,
-  "stability": 1265
  }
 ]
