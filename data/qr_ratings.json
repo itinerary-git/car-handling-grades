@@ -106,5 +106,353 @@
   "wet": 77,
   "by": "claude",
   "updatedAt": "2026-11-16T15:24:18.121Z"
+ },
+ "-6TFRJtut-M": {
+  "dry": 105,
+  "wet": 92,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:44:14.148Z"
+ },
+ "2pHtdiwuHl4": {
+  "dry": 108,
+  "wet": 86,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:30:21.326Z"
+ },
+ "2r07Lkizh5s": {
+  "dry": 103,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:08:56.136Z"
+ },
+ "4lLH_vZLi8M": {
+  "dry": 96,
+  "wet": 82,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:04:41.944Z"
+ },
+ "5DcON4WMkmQ": {
+  "dry": 102,
+  "wet": 84,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:16:14.082Z"
+ },
+ "6ZyIDDjaSVE": {
+  "dry": 92,
+  "wet": 90,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:09:50.976Z"
+ },
+ "6rIRGsj7xn4": {
+  "dry": 103,
+  "wet": 89,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:19:33.098Z"
+ },
+ "7OUi7btJH1s": {
+  "dry": 105,
+  "wet": 89,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:48:07.787Z"
+ },
+ "7SmYoD8ILDU": {
+  "dry": 102,
+  "wet": 76,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:35:01.230Z"
+ },
+ "972lmlLU-Uc": {
+  "dry": 101,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:43:45.403Z"
+ },
+ "9_aCziY-elA": {
+  "dry": 104,
+  "wet": 90,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:32:07.870Z"
+ },
+ "A_buruvXrdI": {
+  "dry": 104,
+  "wet": 84,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:26:50.117Z"
+ },
+ "AlFfTSwG0bo": {
+  "dry": 96,
+  "wet": 83,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:08:17.077Z"
+ },
+ "FNEhBxII-G8": {
+  "dry": 97,
+  "wet": 81,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:27:36.614Z"
+ },
+ "HvmwyDuMzIo": {
+  "dry": 104,
+  "wet": 89,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:37:43.433Z"
+ },
+ "IWjeiDXtMnU": {
+  "dry": 101,
+  "wet": 81,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:42:05.248Z"
+ },
+ "IdrOVeBilts": {
+  "dry": 102,
+  "wet": 83,
+  "by": "user",
+  "updatedAt": "2026-12-10T12:54:39.651Z"
+ },
+ "Ih6PUqDkW0A": {
+  "dry": 103,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:21:47.390Z"
+ },
+ "IxtG4stuLqg": {
+  "dry": 98,
+  "wet": 86,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:36:12.067Z"
+ },
+ "K1njWW3IbH0": {
+  "dry": 110,
+  "wet": 86,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:41:30.345Z"
+ },
+ "ML4M67KcqQU": {
+  "dry": 104,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:31:24.766Z"
+ },
+ "MfokZbBJd0o": {
+  "dry": 107,
+  "wet": 86,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:49:29.211Z"
+ },
+ "N4cL1Aayxxs": {
+  "dry": 95,
+  "wet": 77,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:23:23.618Z"
+ },
+ "O6aUCebJeQM": {
+  "dry": 99,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:44:41.157Z"
+ },
+ "ObzU-0rvQTY": {
+  "dry": 104,
+  "wet": 80,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:38:52.860Z"
+ },
+ "Q_oEkr4qICk": {
+  "dry": 101,
+  "wet": 83,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:12:03.767Z"
+ },
+ "STzojL9R0mY": {
+  "dry": 102,
+  "wet": 81,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:29:22.049Z"
+ },
+ "SmHk0zTPSX0": {
+  "dry": 102,
+  "wet": null,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:15:20.637Z"
+ },
+ "TM3NQUJVFiQ": {
+  "dry": 100,
+  "wet": 93,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:45:31.806Z"
+ },
+ "TxQVeHETXZo": {
+  "dry": 100,
+  "wet": 85,
+  "by": "user",
+  "updatedAt": "2026-12-10T12:56:48.922Z"
+ },
+ "UbscfOfK4MA": {
+  "dry": 96,
+  "wet": 78,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:22:39.726Z"
+ },
+ "UmoOXhayddk": {
+  "dry": 101,
+  "wet": 72,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:12:56.844Z"
+ },
+ "X11ZVRiRQAU": {
+  "dry": 102,
+  "wet": 90,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:40:40.948Z"
+ },
+ "XRSYGAlK7GU": {
+  "dry": 100,
+  "wet": 81,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:43:11.546Z"
+ },
+ "XmTHBkrLynA": {
+  "dry": 100,
+  "wet": 83,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:16:54.448Z"
+ },
+ "XpH2vLykdvI": {
+  "dry": 102,
+  "wet": null,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:10:44.421Z"
+ },
+ "YLd5681iTlw": {
+  "dry": 98,
+  "wet": 81,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:21:01.108Z"
+ },
+ "_wZiwhVMW8g": {
+  "dry": 102,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T12:59:05.733Z"
+ },
+ "a-VW8s-_g7g": {
+  "dry": 101,
+  "wet": 70,
+  "by": "user",
+  "updatedAt": "2026-12-10T12:58:12.965Z"
+ },
+ "b-QllxpJIJc": {
+  "dry": 103,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:24:15.892Z"
+ },
+ "c3Gqk7Ln_SY": {
+  "dry": 92,
+  "wet": 83,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:29:55.388Z"
+ },
+ "cyLrsmrf00E": {
+  "dry": 102,
+  "wet": 89,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:18:35.889Z"
+ },
+ "fqxeFJ07VBA": {
+  "dry": 104,
+  "wet": 90,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:30:49.484Z"
+ },
+ "gB00eVGZWAs": {
+  "dry": 102,
+  "wet": 81,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:28:32.242Z"
+ },
+ "iIjgqmMzAiM": {
+  "dry": 102,
+  "wet": 86,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:00:04.969Z"
+ },
+ "jkudNBBVrVY": {
+  "dry": 106,
+  "wet": 91,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:24:53.867Z"
+ },
+ "kKevCQ7onEs": {
+  "dry": 97,
+  "wet": 83,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:05:20.625Z"
+ },
+ "kkeAebcX9BM": {
+  "dry": 108,
+  "wet": 92,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:06:02.105Z"
+ },
+ "ks6Uli6ingY": {
+  "dry": 100,
+  "wet": 84,
+  "by": "user",
+  "updatedAt": "2026-12-10T12:55:32.054Z"
+ },
+ "lO-EQ1xAEHk": {
+  "dry": 103,
+  "wet": 85,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:26:00.585Z"
+ },
+ "lTFYD2R0mKY": {
+  "dry": 107,
+  "wet": 88,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:03:50.985Z"
+ },
+ "nJajqzYryTg": {
+  "dry": 99,
+  "wet": 85,
+  "by": "user",
+  "updatedAt": "2026-12-10T12:51:34.275Z"
+ },
+ "oC8M429DUyg": {
+  "dry": 96,
+  "wet": null,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:07:19.180Z"
+ },
+ "r35xciwoXYo": {
+  "dry": 107,
+  "wet": 93,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:17:45.535Z"
+ },
+ "sv0KgJkLLpQ": {
+  "dry": 99,
+  "wet": 95,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:02:11.797Z"
+ },
+ "uyUp_WTs4V8": {
+  "dry": 105,
+  "wet": 90,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:42:37.488Z"
+ },
+ "z7kcdm5kE7Y": {
+  "dry": 102,
+  "wet": 91,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:11:28.427Z"
+ },
+ "zXc4V9ygoZE": {
+  "dry": 88,
+  "wet": 73,
+  "by": "user",
+  "updatedAt": "2026-12-10T13:20:12.658Z"
  }
 }

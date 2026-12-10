@@ -46,7 +46,10 @@
   "drive": "F"
  },
  "2025 아우디 Q6 e-tron": {
-  "hint": "KM77 Q6 e-tron 78km/h"
+  "hint": "KM77 Q6 e-tron 78km/h",
+  "km77": "Audi Q6 e-tron quattro S line (2024-2025)",
+  "anchor": true,
+  "drive": "R"
  },
  "2025 포르쉐 911 (992.2 GTS)": {
   "hint": "KM77 911 Carrera 4S (992) 80km/h",
@@ -59,7 +62,10 @@
   "drive": "R"
  },
  "2025 기아 EV4": {
-  "hint": "KM77 EV4 77km/h (기준 미달)"
+  "hint": "KM77 EV4 77km/h (기준 미달)",
+  "km77": "KIA EV4 GT-Line 81 kWh 204 CV (2025)",
+  "anchor": true,
+  "drive": "F"
  },
  "2025 포르쉐 타이칸 GTS (페이스리프트)": {
   "wb": 2900,
@@ -74,7 +80,11 @@
   "drive": "R"
  },
  "2025 테슬라 모델 Y (주니퍼)": {
-  "hint": "KM77 Model Y (이전 세대) 83km/h"
+  "hint": "KM77 Model Y (이전 세대) 83km/h",
+  "wb": 2890,
+  "gc": 167,
+  "src": "verified (2025 Juniper: Tesla EU 사양 167mm)",
+  "drive": "R"
  },
  "2025 BMW 320i (LCI2) 투어링": {
   "hint": "KM77 330i Touring (G21) 78km/h",
@@ -96,7 +106,10 @@
   "drive": "A"
  },
  "2025 기아 스포티지 (페이스리프트)": {
-  "hint": "KM77 Sportage (NQ5) 80km/h"
+  "hint": "KM77 Sportage (NQ5) 80km/h",
+  "km77": "KIA Sportage GT-line 1.6 T-GDI MHEV 132 kW (180 CV) 7DCT 4x4 (2022-2024)",
+  "anchor": true,
+  "drive": "F"
  },
  "2025 BMW M340i (LCI2)": {
   "hint": "KM77 M340d xDrive Touring (G21) 71km/h (기준 미달, 지상고 없음)",
@@ -437,6 +450,265 @@
   "wb": 3102,
   "gc": 180,
   "src": "제조사·검색 결과 (WB 3102, GC CarExpert unladen 180 / carsales 싱글모터 178, 175~199 칸)",
+  "drive": "R"
+ },
+ "2027 지커 7X": {
+  "wb": 2900,
+  "gc": 172,
+  "src": "verified (CarExpert 빈 차 172mm, CarsGuide 170mm)",
+  "drive": "R"
+ },
+ "2027 렉서스 ES350e": {
+  "wb": 2950,
+  "gc": 150,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2027 현대 그랜저 2.5 (페이스리프트)": {
+  "wb": 2895,
+  "gc": 145,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2027 현대 아반떼 2.0": {
+  "wb": 2720,
+  "gc": 140,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 렉서스 RX350h": {
+  "wb": 2850,
+  "gc": 190,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2027 그랜저 하이브리드 (페이스리프트)": {
+  "wb": 2895,
+  "gc": 145,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 BMW 220 MSP": {
+  "wb": 2670,
+  "gc": 140,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 아우디 Q3 TFSI 콰트로": {
+  "wb": 2680,
+  "gc": 170,
+  "src": "estimate (3세대 FJ: 91wheels 170mm, 공식 값 못 찾음)",
+  "drive": "F"
+ },
+ "2027 마이바흐 S580 페이스리프트": {
+  "wb": 3396,
+  "gc": 130,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2026 BMW X1 xDrive 20i": {
+  "wb": 2692,
+  "gc": 205,
+  "src": "verified (U11 X1: auto-data · cars-data 205mm, BMW 캐나다 20.5cm / iX1 170mm와 다름)",
+  "drive": "F"
+ },
+ "2027 BYD 씨라이언 6 DM-i (PHEV)": {
+  "wb": 2765,
+  "gc": 173,
+  "src": "verified (CarExpert 빈 차 173mm, Rever 180mm)",
+  "drive": "F"
+ },
+ "2027 기아 K8 하이브리드": {
+  "wb": 2895,
+  "gc": 145,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 RAM 1500 리미티드": {
+  "wb": 3670,
+  "gc": 220,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2026 GMC 캐니언": {
+  "wb": 3337,
+  "gc": 220,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2026 메르세데스-AMG A 45S (페이스리프트)": {
+  "wb": 2729,
+  "gc": 120,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 현대 스타리아 하이브리드 (페이스리프트)": {
+  "wb": 3275,
+  "gc": 185,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 메르세데스-AMG G 63": {
+  "wb": 2890,
+  "gc": 241,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "A"
+ },
+ "2026 기아 셀토스 하이브리드": {
+  "wb": 2690,
+  "gc": 185,
+  "src": "estimate (2세대 Seltos: 미국 7.3–8.1in(185–206mm), 인도 200mm, 국내 공식 값 못 찾음)",
+  "drive": "F",
+  "gc_label": "185–206mm"
+ },
+ "2026 기아 셀토스 1.6 터보(T-GDI)": {
+  "wb": 2690,
+  "gc": 185,
+  "src": "estimate (2세대 Seltos: 미국 7.3–8.1in(185–206mm), 인도 200mm, 국내 공식 값 못 찾음)",
+  "drive": "F",
+  "gc_label": "185–206mm"
+ },
+ "2026 KGM 무쏘 2 0T 4WD": {
+  "wb": 3210,
+  "gc": 215,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2026 링컨 노틸러스 하이브리드": {
+  "wb": 2900,
+  "gc": 203,
+  "src": "estimate (Ford 제원 8.0in(203mm), J.D. Power 7.9in)",
+  "drive": "F"
+ },
+ "2026 GMC 아카디아 드날리 얼티밋": {
+  "wb": 3071,
+  "gc": 200,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 KGM 무쏘 EV": {
+  "wb": 3100,
+  "gc": 190,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2026 기아 PV5 패신저": {
+  "wb": 2995,
+  "gc": 143,
+  "src": "estimate (Kia AU 카탈로그 최저 143mm, EVKX 143mm, CarsGuide 카고 140mm)",
+  "drive": "F"
+ },
+ "2026 메르세데스-벤츠 GLS450 4매틱": {
+  "wb": 3135,
+  "gc": 216,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "A"
+ },
+ "2026 제네시스 G80 (페이스리프트)": {
+  "wb": 3010,
+  "gc": 135,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2026 랜드로버 레인지로버 P550e": {
+  "km77": "Land Rover Range Rover SWB P440e PHEV HSE (2022-2023)",
+  "anchor": true,
+  "drive": "A"
+ },
+ "2026 메르세데스-벤츠 GLE 450 4매틱 쿠페": {
+  "wb": 2935,
+  "gc": 214,
+  "src": "verified (CarsGuide · carsales 빈 차 214mm, CarExpert 206mm)",
+  "drive": "A"
+ },
+ "2026 테슬라 모델Y RWD (주니퍼)": {
+  "wb": 2890,
+  "gc": 167,
+  "src": "verified (2025 Juniper RWD: Tesla EU 사양 167mm)",
+  "drive": "R"
+ },
+ "2025 제네시스 GV60 페이스리프트": {
+  "wb": 2900,
+  "gc": 160,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2025 KGM 토레스 하이브리드": {
+  "wb": 2680,
+  "gc": 180,
+  "src": "verified (CarsGuide 빈 차 · auto-data · cars-data 180mm / CarExpert 195mm)",
+  "drive": "F"
+ },
+ "2025 렉서스 LX700h": {
+  "wb": 2850,
+  "gc": 205,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "A"
+ },
+ "2025 폭스바겐 투아렉": {
+  "wb": 2899,
+  "gc": 213,
+  "src": "estimate (CarsGuide 2025 빈 차 213mm, CarExpert 180–216mm)",
+  "drive": "A"
+ },
+ "2025 쏘렌토 하이브리드": {
+  "km77": "KIA Sorento 1.6 T-GDi HEV Emotion 4x4 7 plazas (2020-2024)",
+  "anchor": true,
+  "drive": "F"
+ },
+ "2025 팰리세이드": {
+  "wb": 2970,
+  "gc": 188,
+  "src": "estimate (2세대 LX3: auto-data 2.5T 하이브리드 AWD 188mm / V6 XRT Pro 213mm, ConceptCarz 201mm)",
+  "drive": "F",
+  "gc_label": "188–213mm"
+ },
+ "현대 팰리세이드": {
+  "wb": 2970,
+  "gc": 188,
+  "src": "estimate (2세대 LX3: auto-data 2.5T 하이브리드 AWD 188mm / V6 XRT Pro 213mm, ConceptCarz 201mm)",
+  "drive": "F",
+  "gc_label": "188–213mm"
+ },
+ "2025 링컨 에비에이터 (페이스리프트)": {
+  "wb": 3025,
+  "gc": 200,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2024 KGM 액티언": {
+  "wb": 2680,
+  "gc": 206,
+  "src": "verified (auto-data · vehiclesizes 206mm, CarExpert 빈 차 206mm)",
+  "drive": "F"
+ },
+ "2025 기아 K8 페이스리프트": {
+  "wb": 2895,
+  "gc": 145,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2024 렉서스 RX350h": {
+  "wb": 2850,
+  "gc": 190,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "F"
+ },
+ "2024 제네시스 GV70 AWD 페이스리프트": {
+  "wb": 2875,
+  "gc": 185,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
+  "drive": "R"
+ },
+ "2024 테슬라 모델 Y 롱레인지": {
+  "km77": "Tesla Model Y Gran autonomía Tracción integral (2019-2025)",
+  "anchor": true,
+  "drive": "R"
+ },
+ "2024 기아 K9 3.8 AWD": {
+  "wb": 3105,
+  "gc": 155,
+  "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
   "drive": "R"
  }
 }

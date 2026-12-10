@@ -102,7 +102,7 @@ const after = rd('data/km77_measurements.json', {});
 const cars = rd('data/km77_cars.json', {});
 const manual = rd('data/gc_manual.json', {});
 const addedKm77 = Object.keys(after).filter((k) => !before.has(k) && after[k].moose_kmh).map((k) => ({ path: k, ...cars[k] }));
-const needGc = addedKm77.filter((c) => c.moose_kmh >= 78 && (!c.ground_clearance_mm || !c.wheelbase_mm) && !manual[c.version]);
+const needGc = addedKm77.filter((c) => (!c.ground_clearance_mm || !c.wheelbase_mm) && !manual[c.version]);
 log('new km77 moose results', addedKm77.length, 'need clearance', needGc.length);
 
 // 5) Quattroruote stability tests: playlist + channel search (scripts/qr_list.mjs), only videos not seen before

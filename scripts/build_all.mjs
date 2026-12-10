@@ -1,6 +1,8 @@
 // Rebuild the site after an update: dedup -> grade -> page, record what changed, stamp the update date.
 //   node scripts/build_all.mjs            build + record changelog + move lastUpdated to today
 //   node scripts/build_all.mjs --dry      build only (no changelog / state change)
+//   node scripts/build_all.mjs --batch    weekly GitHub Actions run (.github/workflows/weekly-sync.yml): record changelog,
+//                                         stamp state.lastSynced but keep lastUpdated (update.mjs collects KM77 etc. since lastUpdated)
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { compareAutoview } from './autoview_compare.mjs';
@@ -12,6 +14,7 @@ const P = (p) => new URL(p, root);
 const rd = (p, d) => (fs.existsSync(P(p)) ? JSON.parse(fs.readFileSync(P(p), 'utf8')) : d);
 const wr = (p, v) => fs.writeFileSync(P(p), JSON.stringify(v, null, 1));
 const dry = process.argv.includes('--dry');
+const batch = process.argv.includes('--batch');
 const run = (s) => execFileSync('node', [s], { cwd: root, stdio: 'inherit' });
 
 run('scripts/dedup.mjs');
@@ -19,13 +22,13 @@ run('scripts/grade.mjs');
 
 // snapshot of what the page shows, to diff against the previous publish
 const { grid } = rd('data/grades.json');
-const shown = grid.flat(2).filter((r) => r.moose_kmh >= 78).map((r) => r.name);
+const shown = grid.flat(2).map((r) => r.name);
 const qr = rd('data/qr_expected.json', []).filter((q) => q.chip !== false).map((q) => q.car);
 const peers = rd('data/peer_mentions.json', []).map((m) => m.car);
 const qm = loadQr().measured.map((q) => q.car);
 const tm = loadTv().measured.map((q) => q.car);
 const am = rd('data/ams_tests.json', []).map((q) => q.car);
-const av = compareAutoview(grid, 78).cells.flat(2).filter((x) => x.status === 'blue').map((x) => x.car);
+const av = compareAutoview(grid, 0).cells.flat(2).filter((x) => x.status === 'blue').map((x) => x.car);
 const prev = rd('data/published.json', { cars: [], qr: [], peers: [] });
 const today = new Date().toISOString().slice(0, 10);
 const diff = {
@@ -48,10 +51,11 @@ if (!dry) {
   if (changed || !log.length) log.unshift(diff);
   wr('data/changelog.json', log);
   wr('data/published.json', { cars: shown, qr, peers, av, qm, tm, am });
-  state.lastUpdated = today;
-  delete state.pending;
+  if (batch) state.lastSynced = today;
+  else { state.lastUpdated = today; delete state.pending; }
   wr('data/state.json', state);
 }
-process.env.LAST_UPDATED = state.lastUpdated;
+// the page shows the later of the full update and the weekly input sync
+process.env.LAST_UPDATED = [state.lastUpdated, state.lastSynced].filter(Boolean).sort().pop() || '';
 run('scripts/build_page.mjs');
 console.log(changed ? `changes: +${diff.added.length} -${diff.removed.length} qr+${diff.qrAdded.length} peers+${diff.peersAdded.length} av+${diff.avAdded.length} qm+${diff.qmAdded.length} tv+${diff.tmAdded.length} ams+${diff.amAdded.length}` : 'no changes since last publish');

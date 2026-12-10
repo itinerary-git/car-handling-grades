@@ -3,9 +3,9 @@
 휠베이스 6단계 × 지상고 4단계, 24개 등급별로 KM77 무스 테스트(maniobra de esquiva) 1위 차량을 보여주는 정적 웹페이지. Vercel에 `public/`을 배포한다.
 
 ## 규칙 (사용자가 정한 것)
-- 순위 기준: KM77 무스 테스트 통과 속도. **77km/h 이하는 제외** (`scripts/build_page.mjs`의 `MIN_KMH = 78`). 칸 표와 칸 상세 모두 **칸 1위 1대만** 보여 준다(사용자 지시 2026-12-10). 같은 속도면 오토뷰 1위와 같은 순서: 구동 방식 후륜 > 전륜 > 4륜(`data/km77_drive.json`, 바디코드 규칙은 아래 오토뷰와 같음, 모르면 맨 뒤) → 짧은 휠베이스 → 가벼운 공차중량(KM77 `weight_kg`, 모르면 맨 뒤) (`grade.mjs` `byRank`). 갱신 때 칸 1위가 같은 속도로 여러 대면 그 차들의 `drive`를 `km77_drive.json`에 채운다.
+- 순위 기준: KM77 무스 테스트 통과 속도. **최저 속도 기준 없음**: 속도와 상관없이 칸마다 KM77 1위를 보여 준다(사용자 지시 2026-12-10, 그 전에는 77km/h 이하 제외 `MIN_KMH = 78`). 칸 표와 칸 상세 모두 **칸 1위 1대만** 보여 준다(사용자 지시 2026-12-10). 같은 속도면 오토뷰 1위와 같은 순서: 구동 방식 후륜 > 전륜 > 4륜(`data/km77_drive.json`, 바디코드 규칙은 아래 오토뷰와 같음, 모르면 맨 뒤) → 짧은 휠베이스 → 가벼운 공차중량(KM77 `weight_kg`, 모르면 맨 뒤) (`grade.mjs` `byRank`). 갱신 때 칸 1위가 같은 속도로 여러 대면 그 차들의 `drive`를 `km77_drive.json`에 채운다.
 - 칸 상세의 KM77 차에는 KM77이 그 시험에 쓴 타이어(모델·규격)와 공차중량을 표시한다. 타이어는 `scripts/fetch_tires.mjs`가 차량별 시험 페이지(`…/mediciones-propias`)의 "Neumáticos" 줄에서 읽어 `data/km77_tires.json`에 넣는다(읽은 페이지는 건너뜀, update.mjs가 호출, 나누는 규칙을 고치면 `--resplit`, 사용자 지시 2026-11-28).
-- 보기 전환(사용자 지시 2026-11-29): 표 위 버튼으로 **안정성**(KM77 무스, 기본)과 **민첩성**을 바꾼다(마지막 선택은 브라우저 `localStorage` `moose-view`). 민첩성 보기는 칸 대표 = 오토뷰 핸들링 1위 1대(핸들링 좋음 이상, `report/template.html` `bestAv`: 핸들링이 같으면 기본 안정성은 보지 않고 바로 구동 방식 → 휠베이스 → 공차중량 순, 사용자 지시 2026-12-10), 칸 색 = 핸들링 등급(좋음~훌륭함), 그 아래 칩 = Quattroruote 마른 노면 선회 중 차선 변경 102km/h 이상 중 칸 1위(동률 모두, `build_page.mjs` 칸의 `qa`). 오토뷰 등급과 4R 속도를 섞어 순위를 매기지 않는다. 상세에는 참고로 KM77 무스 1위를 적는다.
+- 보기 전환(사용자 지시 2026-11-29): 표 위 버튼으로 **안정성**(KM77 무스, 기본)과 **민첩성**을 바꾼다(마지막 선택은 브라우저 `localStorage` `moose-view`). 민첩성 보기는 칸 대표 = 오토뷰 핸들링 1위 1대(최저 등급 기준 없음 — 2026-12-10 사용자 지시로 '좋음 이상' 조건을 없앴고, 그래서 `autoview_compare.mjs`는 등급을 넣은 차를 모두 칸에 넣는다. `report/template.html` `bestAv`: 핸들링이 같으면 기본 안정성은 보지 않고 바로 구동 방식 → 휠베이스 → 공차중량 순, 사용자 지시 2026-12-10), 칸 색 = 핸들링 등급(나쁨~훌륭함), 그 아래 칩 = Quattroruote 마른 노면 선회 중 차선 변경 102km/h 이상 중 칸 1위(동률 모두, `build_page.mjs` 칸의 `qa`). 오토뷰 등급과 4R 속도를 섞어 순위를 매기지 않는다. 상세에는 참고로 KM77 무스 1위를 적는다.
 - 등급 경계: 아래 값 포함. 휠베이스 <2600 / 2600–2699 / … / ≥3000, 지상고 <150 / 150–174 / 175–199 / ≥200 (공식 자료가 적어 5단계에서 4단계로 줄였다: ~149와 200~은 유지하고 그 사이 3칸을 2칸으로 합침, 2026-11-01).
 - 보라색: Quattroruote · 오토뷰가 그 등급 1위와 비교해 "비슷하다 / 더 좋다"고 한 차 → `data/peer_mentions.json`. 직접 인용 금지, 검색 결과 요약만. 방향이 반대(1위가 더 좋음)거나 세대가 다르거나 출처가 두 사이트가 아니면 넣지 않는다. Consumer Reports는 객관적인 측정 기록이 없어서 표시 자료(보라색 포함)에는 쓰지 않고, 휠베이스·지상고 등 제원을 찾는 용도로만 쓴다(사용자 지시 2026-11-15).
 - 호박색: KM77 값은 없지만 Quattroruote 공개 YouTube 안정성 시험(재생목록 "Prove di stabilità")에서 평가가 좋아 비슷하거나 나을 것으로 예상한 차 → `data/qr_expected.json` (차 자신의 제원 등급 칸, `confidence` 필수). 같은 세대를 KM77이 77km/h 이하로 측정했으면 KM77 값을 우선해 넣지 않는다. 기준점: Opel Astra L = Quattroruote 젖은 노면 88km/h·4성 ↔ KM77 76km/h.
@@ -28,7 +28,7 @@
    `data/raw/refs/auto-motor-und-sport.de/`에 새 기사가 있으면 `node scripts/ams_extract.mjs`로 새 측정값을 확인해 `data/ams_tests.json`에 넣는다. 그리고 웹 검색으로 새 AMS 비교 시험을 찾아 `data/ams_wanted.json`에 넣고, 빌드 뒤 사용자에게 `/ams`에서 받을 기사 수를 알린다(아래 "auto motor und sport 받을 기사").
    그다음 `node scripts/autoview_list.mjs`(새 오토뷰 영상), `node scripts/autoview_sync.mjs`(사이트에 입력한 등급 ↔ `data/autoview_ratings.json`), `node scripts/input_sync.mjs`(사이트에 입력한 Quattroruote·Teknikens 속도 ↔ `data/qr_ratings.json`·`data/tv_ratings.json`)를 돌린다. 클아가 로컬 파일에 값을 넣었으면 빌드 전에 `input_sync.mjs`로 사이트에도 올린다.
 2. `data/pending_review.md`를 읽고 처리:
-   - 78km/h 이상 새 차 중 지상고가 없는 차 → `data/gc_manual.json`에 값 추가(경계값이면 검색으로 검증).
+   - 새 차 중 지상고가 없는 차(속도 기준 없음, 칸 1위가 될 수 있는 차부터) → `data/gc_manual.json`에 값 추가(경계값이면 검색으로 검증).
    - 새 Quattroruote 영상 → 사용자에게 알려 `/quattroruote`에서 속도 입력. 설명이 뚜렷하면 `data/qr_expected.json`(호박색 점선 예상) 후보로도 검토하되, 측정값이 들어오면 예상보다 측정값을 우선(같은 영상에 측정값이 있으면 예상 항목은 화면에 표시하지 않음, `build_page.mjs`, 사용자 지시 2026-11-15).
    - 빌드 출력 `quattroruote: no specs …`(또는 pending의 "제원이 없는 차")에 나온 영상은 `data/qr_cars.json`에 제원을 넣는다(KM77 제원 우선, 경계 ±10mm는 검색으로 검증).
    - 새 1위가 생긴 등급 → 오토뷰 / Quattroruote 비교 평가를 검색해 `data/peer_mentions.json` 갱신.
@@ -36,7 +36,16 @@
    - 새 차 이름이 칸에 길게 나오면 `scripts/build_page.mjs`의 `SHORT` 목록에 짧은 이름 추가.
 3. `node scripts/build_all.mjs` — 중복 제거 → 등급 계산 → `public/index.html` 생성, `data/changelog.json`에 변경 기록, `lastUpdated`를 오늘로. (`--dry`는 기록 없이 빌드만)
 4. 사용자에게 변경 내용(추가/제외 차량, 새 표시)을 보여주고 배포 확인을 받은 뒤 배포 (아래).
-5. `git add -A && git commit` (커밋 메시지 영어).
+5. `git add -A && git commit` (커밋 메시지 영어) 후 `git push` (주간 배치가 GitHub에서 돌므로 push까지 해야 한다).
+
+## 주간 자동 갱신 (GitHub Actions, 사용자 지시 2026-12-10)
+- 사용자가 입력 페이지(`/quattroruote`, `/teknikens`, `/autoview`)에 넣은 값은 **매주 월요일 09:00(KST)** GitHub Actions `.github/workflows/weekly-sync.yml`이 반영한다. 사용자 PC에서 돌리지 않는다(사용자 지시). Actions 탭 "Run workflow"로 바로 돌릴 수도 있다.
+- 순서: `autoview_list.mjs`(실패해도 계속) → `autoview_sync.mjs` → `input_sync.mjs` → `build_all.mjs --batch` → `public/`이 바뀌었으면 `vercel deploy --prod` → main에 커밋·push(`weekly-sync[bot]`).
+- `--batch`는 변경 기록을 남기고 `state.lastSynced`만 오늘로 바꾼다. `lastUpdated`는 그대로 둔다(update.mjs가 그 날짜 이후 KM77 등을 모으므로). 페이지의 "마지막 갱신"은 둘 중 늦은 날짜.
+- GitHub에는 `data/raw/refs/`(GrabTxt, gitignore)가 없어서 배치는 `public/ams.html`을 다시 만들지 않는다(커밋된 페이지 유지).
+- 제원이 없는 새 차(`qr_cars.json`·`tv_cars.json`·`autoview_cars.json`)는 배치가 채우지 못하고 실행 요약에 "NEEDS SPECS"로 남긴다. 다음 "등급표 갱신해줘" 때 클아가 `gh run list --workflow weekly-sync` / `gh run view <id>`로 확인해 채운다.
+- 저장소 Secrets: `BLOB_READ_WRITE_TOKEN`, `ADMIN_KEY`(`.env.local`과 같은 값), `VERCEL_TOKEN`(사용자가 Vercel에서 만든 토큰), `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`(`.vercel/project.json`).
+- **작업 시작 전 `git --git-dir=C:/Users/esmar/.gitdirs/car-handling-grades pull`** — 배치가 main에 커밋하므로 NAS 작업 폴더가 뒤처질 수 있다.
 
 ## 배포
 - **NAS 점검**: 세션 시작 때, 그리고 쓰기·git·배포가 이상하게 실패하면 먼저 `powershell -NoProfile -ExecutionPolicy Bypass -File W:\개발\tools\nas-check.ps1 -Path W:\개발\car-handling-grades`를 실행한다(0 = 정상, 1 = 쓰기 실패, 2 = NAS 연결 안 됨, 끊겼으면 다시 연결해 준다). `Z:`(ipDISK Drive)는 덮어쓰기를 잃어버리므로 쓰지 않는다(상위 `개발/CLAUDE.md` "NAS 작업 폴더").

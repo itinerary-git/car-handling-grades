@@ -144,5 +144,503 @@
   "gc": 205,
   "gc_source": "verified (auto-data·cars-data 205mm, BMW 캐나다 자료 인용 20.5cm)",
   "km77": "KM77: 같은 세대 iX1 xDrive30 72km/h"
+ },
+ "-6TFRJtut-M": {
+  "car": "Honda HR-V e:HEV (3세대, 2022)",
+  "short": "Honda HR-V",
+  "wb": 2610,
+  "gc": 188,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 1.5 i-MMD Advance Style 74km/h",
+  "drive": "F",
+  "kg": 1455
+ },
+ "2pHtdiwuHl4": {
+  "car": "Hyundai i30 1.0 T-GDI N Line (PD 부분변경, 2022)",
+  "short": "Hyundai i30",
+  "wb": 2650,
+  "gc": 140,
+  "gc_label": "135–140mm",
+  "gc_source": "verified (CarExpert 2021 i30 N Line 해치 빈 차 135–140mm)",
+  "km77": "KM77: 부분변경 전 i30 Fastback 1.4 T-GDi 75km/h",
+  "drive": "F"
+ },
+ "2r07Lkizh5s": {
+  "car": "BMW X2 (U10, 2024)",
+  "short": "BMW X2",
+  "wb": 2692,
+  "gc": 207,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 sDrive18d 73km/h",
+  "drive": "F",
+  "kg": 1675
+ },
+ "4lLH_vZLi8M": {
+  "car": "Škoda Elroq (2025)",
+  "short": "Škoda Elroq",
+  "wb": 2765,
+  "gc": 186,
+  "gc_label": "186–187mm",
+  "gc_source": "verified (Škoda 기술 제원 Elroq 60 186mm, Škoda NZ Sportline 85 187mm, CarExpert 186mm)",
+  "km77": "",
+  "drive": "R"
+ },
+ "5DcON4WMkmQ": {
+  "car": "Honda ZR-V e:HEV (2024)",
+  "short": "Honda ZR-V",
+  "wb": 2655,
+  "gc": 180,
+  "gc_source": "verified (Honda UK 제원 운전자 탑승 180mm, Honda Europe 데이터 180mm / 호주 186mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "6ZyIDDjaSVE": {
+  "car": "VW Tiguan (3세대, 2024)",
+  "short": "VW Tiguan",
+  "wb": 2681,
+  "gc": 182,
+  "gc_label": "168–193mm",
+  "gc_source": "estimate (3세대 Tiguan: CarExpert 빈 차 182mm / CarsGuide 171mm, carsized 168mm, iSeeCars 188–193mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "6rIRGsj7xn4": {
+  "car": "Renault Clio (5세대 부분변경, 2023)",
+  "short": "Renault Clio",
+  "wb": 2583,
+  "gc": 142,
+  "gc_source": "estimate (Clio V Phase II 2023: auto-data · vehiclesizes · carsized 142mm)",
+  "km77": "KM77: 부분변경 전 Blue dCi 85 75km/h",
+  "drive": "F"
+ },
+ "7OUi7btJH1s": {
+  "car": "CUPRA Born (2022)",
+  "short": "CUPRA Born",
+  "wb": 2766,
+  "gc": 131,
+  "gc_label": "131–140mm",
+  "gc_source": "estimate (CarExpert · CarsGuide · carsales 빈 차 131mm, CarExpert 비교 140mm)",
+  "km77": "KM77: 같은 차 150 kW 58 kWh 75km/h",
+  "drive": "R",
+  "kg": 1818
+ },
+ "7SmYoD8ILDU": {
+  "car": "VW T-Roc (1세대, 2022)",
+  "short": "VW T-Roc",
+  "wb": 2593,
+  "gc": 158,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 2.0 TSI 4MOTION 74km/h",
+  "drive": "F",
+  "kg": 1495
+ },
+ "972lmlLU-Uc": {
+  "car": "DS 4 (2세대, 2021)",
+  "short": "DS 4",
+  "wb": 2675,
+  "gc": 189,
+  "gc_source": "estimate (DS 4 2021–: cars-data · auto-data · carsized 189mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "9_aCziY-elA": {
+  "car": "BMW 218d Active Tourer (U06, 2022)",
+  "short": "BMW 2 Active Tourer",
+  "wb": 2670,
+  "gc": 171,
+  "gc_source": "verified (BMW 보도자료 218i · 220i 171mm, auto-data 218d 171mm / BMW UK 일부 158mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "A_buruvXrdI": {
+  "car": "Honda Civic e:HEV (11세대, 2022)",
+  "short": "Honda Civic",
+  "wb": 2734,
+  "gc": 130,
+  "gc_source": "estimate (KM77 같은 차 지상고 없음, gc_manual 130mm)",
+  "km77": "KM77: 같은 차 e:HEV Advance 77km/h",
+  "drive": "F",
+  "kg": 1574
+ },
+ "AlFfTSwG0bo": {
+  "car": "MG HS (2세대, 2024)",
+  "short": "MG HS",
+  "wb": 2765,
+  "gc": 182,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 Hybrid+ Luxury 74km/h",
+  "drive": "F",
+  "kg": 1765
+ },
+ "FNEhBxII-G8": {
+  "car": "Mazda CX-60 (2022)",
+  "short": "Mazda CX-60",
+  "wb": 2870,
+  "gc": 175,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 e-SKYACTIV D 254 AWD 77km/h",
+  "drive": "R",
+  "kg": 1959
+ },
+ "HvmwyDuMzIo": {
+  "car": "Dacia Jogger (2022)",
+  "short": "Dacia Jogger",
+  "wb": 2898,
+  "gc": 200,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 ECO-G 100 70km/h",
+  "drive": "F",
+  "kg": 1327
+ },
+ "IWjeiDXtMnU": {
+  "car": "Lexus NX 350h (2세대, 2022)",
+  "short": "Lexus NX",
+  "wb": 2690,
+  "gc": 195,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 NX 350h 4x4 F Sport 75km/h",
+  "drive": "F",
+  "kg": 1865
+ },
+ "IdrOVeBilts": {
+  "car": "Fiat Grande Panda (2025)",
+  "short": "Fiat Grande Panda",
+  "wb": 2540,
+  "gc": 160,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 전기 44 kWh 76km/h",
+  "drive": "F",
+  "kg": 1629
+ },
+ "Ih6PUqDkW0A": {
+  "car": "Lancia Ypsilon Hybrid (3세대 부분변경, 2023)",
+  "short": "Lancia Ypsilon",
+  "wb": 2390,
+  "gc": 145,
+  "gc_label": "145–152mm",
+  "gc_source": "estimate (Ypsilon 846: auto.ru 145–152mm, 경계값이지만 공식 값 못 찾음)",
+  "km77": "",
+  "drive": "F"
+ },
+ "IxtG4stuLqg": {
+  "car": "Citroën C5 X Hybrid (2022)",
+  "short": "Citroën C5 X",
+  "wb": 2785,
+  "gc": 194,
+  "gc_source": "verified (CarExpert · CarsGuide 빈 차 194mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "K1njWW3IbH0": {
+  "car": "Toyota GR Yaris (2021)",
+  "short": "Toyota GR Yaris",
+  "wb": 2560,
+  "gc": 124,
+  "gc_source": "verified (Toyota 제원표 124mm, Autotijd · CarsGuide · CarExpert 124mm)",
+  "km77": "",
+  "drive": "A",
+  "kg": 1280
+ },
+ "ML4M67KcqQU": {
+  "car": "Opel Astra 1.2 130 GS Line (L, 2022)",
+  "short": "Opel Astra",
+  "wb": 2675,
+  "gc": 145,
+  "gc_label": "140–170mm",
+  "gc_source": "estimate (Astra L 1.2 130 GS: cars-data 145mm / carsized 170mm, 공식 값 못 찾음)",
+  "km77": "KM77: 같은 세대 1.2 Turbo 130 Elegance 76km/h",
+  "drive": "F",
+  "kg": 1341
+ },
+ "MfokZbBJd0o": {
+  "car": "Porsche Macan GTS (95B 2차 부분변경, 2021)",
+  "short": "Porsche Macan GTS",
+  "wb": 2807,
+  "gc": 177,
+  "gc_label": "177–190mm",
+  "gc_source": "verified (CarExpert NZ · carsales 빈 차 177mm, CarExpert AU 190mm)",
+  "km77": "KM77: 같은 세대 Macan (2018-2021) 76km/h",
+  "drive": "A"
+ },
+ "O6aUCebJeQM": {
+  "car": "VW Multivan (T7, 2022)",
+  "short": "VW Multivan",
+  "wb": 3124,
+  "gc": 152,
+  "gc_source": "verified (auto-data · CarsGuide 빈 차 · ADAC 152mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "ObzU-0rvQTY": {
+  "car": "Toyota Aygo X 1.0 (2022)",
+  "short": "Toyota Aygo X",
+  "wb": 2430,
+  "gc": 146,
+  "gc_source": "verified (Toyota UK 제원 최저 지상고 146mm / carsized 132mm)",
+  "km77": "KM77: 같은 차 Cross Play 70km/h",
+  "drive": "F",
+  "kg": 1015
+ },
+ "Q_oEkr4qICk": {
+  "car": "MINI Countryman (U25, 2024)",
+  "short": "MINI Countryman",
+  "wb": 2692,
+  "gc": 202,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 Countryman C 72km/h",
+  "drive": "F",
+  "kg": 1620
+ },
+ "STzojL9R0mY": {
+  "car": "Hyundai Kona Electric (1세대, 2022)",
+  "short": "Hyundai Kona Electric",
+  "wb": 2600,
+  "gc": 158,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 Kona Eléctrico 64 kWh 74km/h",
+  "drive": "F",
+  "kg": 1760
+ },
+ "TM3NQUJVFiQ": {
+  "car": "Lynk & Co 01 PHEV (2021)",
+  "short": "Lynk & Co 01",
+  "wb": 2734,
+  "gc": 213,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 Híbrido enchufable 74km/h",
+  "drive": "F",
+  "kg": 2350
+ },
+ "TxQVeHETXZo": {
+  "car": "BYD Seal U DM-i (2025)",
+  "short": "BYD Seal U DM-i",
+  "wb": 2765,
+  "gc": 173,
+  "gc_label": "173–180mm",
+  "gc_source": "verified (같은 차 Sealion 6 DM-i: CarExpert 빈 차 173mm / Rever 180mm)",
+  "km77": "KM77: 전기 Seal U Design 74km/h",
+  "drive": "F"
+ },
+ "UbscfOfK4MA": {
+  "car": "DR 6.0 GPL (2023)",
+  "short": "DR 6.0",
+  "wb": 2670,
+  "gc": 175,
+  "gc_label": "175–180mm",
+  "gc_source": "estimate (DR 6.0 = Chery Tiggo 7 Pro 기반: CarExpert 빈 차 175mm, CarsGuide 180mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "X11ZVRiRQAU": {
+  "car": "Opel Mokka (B, 2022)",
+  "short": "Opel Mokka",
+  "wb": 2557,
+  "gc": 190,
+  "gc_label": "189–195mm",
+  "gc_source": "estimate (Mokka B 가솔린: auto-data 189mm, auto.ru 190mm, carsized 190mm / Opel ZA 최대 적재 160mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "XRSYGAlK7GU": {
+  "car": "Fiat 500e (2022)",
+  "short": "Fiat 500e",
+  "wb": 2322,
+  "gc": 130,
+  "gc_source": "estimate (KM77 같은 차 지상고 없음, gc_manual 130mm)",
+  "km77": "KM77: 같은 차 500e Icon 75km/h",
+  "drive": "F",
+  "kg": 1440
+ },
+ "XmTHBkrLynA": {
+  "car": "Polestar 2 Long Range Single Motor (RWD, 2024)",
+  "short": "Polestar 2",
+  "wb": 2735,
+  "gc": 151,
+  "gc_source": "verified (Polestar 공식 제원 앞 151mm, 퍼포먼스 팩 146mm)",
+  "km77": "KM77: 부분변경 전 Dual motor Performance Pack 74km/h",
+  "drive": "R"
+ },
+ "YLd5681iTlw": {
+  "car": "VW T-Cross (부분변경, 2023)",
+  "short": "VW T-Cross",
+  "wb": 2551,
+  "gc": 184,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 1.0 TSI 115 DSG 79km/h",
+  "drive": "F",
+  "kg": 1270
+ },
+ "_wZiwhVMW8g": {
+  "car": "Jaecoo 7 Super Hybrid (2025)",
+  "short": "Jaecoo 7 SHS",
+  "wb": 2672,
+  "gc": 200,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 가솔린 4x4 79km/h",
+  "drive": "F"
+ },
+ "b-QllxpJIJc": {
+  "car": "Hyundai Bayon (2023)",
+  "short": "Hyundai Bayon",
+  "wb": 2580,
+  "gc": 165,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 1.2 MPi 75km/h",
+  "drive": "F",
+  "kg": 1120
+ },
+ "c3Gqk7Ln_SY": {
+  "car": "Aiways U5 (2022)",
+  "short": "Aiways U5",
+  "wb": 2800,
+  "gc": 150,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 U5 Prime 78km/h",
+  "drive": "F",
+  "kg": 1770
+ },
+ "cyLrsmrf00E": {
+  "car": "Audi SQ8 e-tron (2023)",
+  "short": "Audi SQ8 e-tron",
+  "wb": 2928,
+  "gc": 176,
+  "gc_source": "verified (Audi 보도자료: SQ8 e-tron 에어 서스펜션 기본 지상고 176mm)",
+  "km77": "KM77: 부분변경 전 e-tron 55 quattro 77km/h",
+  "drive": "A"
+ },
+ "fqxeFJ07VBA": {
+  "car": "Alfa Romeo Tonale Hybrid (2022)",
+  "short": "Alfa Romeo Tonale",
+  "wb": 2636,
+  "gc": 156,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 Hybrid 130 74km/h",
+  "drive": "F",
+  "kg": 1600
+ },
+ "gB00eVGZWAs": {
+  "car": "Fiat 500X (부분변경)",
+  "short": "Fiat 500X",
+  "wb": 2570,
+  "gc": 180,
+  "gc_source": "estimate (KM77 같은 차 지상고 없음, gc_manual 180mm)",
+  "km77": "KM77: 같은 세대 1.0 Firefly Cross 71km/h",
+  "drive": "F"
+ },
+ "iIjgqmMzAiM": {
+  "car": "Leapmotor C10 REEV (2025)",
+  "short": "Leapmotor C10",
+  "wb": 2825,
+  "gc": 180,
+  "gc_source": "km77",
+  "km77": "KM77: 전기 C10 Design 75km/h",
+  "drive": "R"
+ },
+ "jkudNBBVrVY": {
+  "car": "Jeep Avenger 1.2 (2023)",
+  "short": "Jeep Avenger",
+  "wb": 2562,
+  "gc": 200,
+  "gc_source": "km77",
+  "km77": "KM77: 전기 Avenger Summit 76km/h",
+  "drive": "F"
+ },
+ "kKevCQ7onEs": {
+  "car": "MG3 Hybrid+ (2024)",
+  "short": "MG3 Hybrid+",
+  "wb": 2570,
+  "gc": 148,
+  "gc_source": "verified (CarExpert 2024–2025 Hybrid+ 빈 차 148mm)",
+  "km77": "KM77: 같은 차 Hybrid+ Luxury 77km/h",
+  "drive": "F",
+  "kg": 1383
+ },
+ "kkeAebcX9BM": {
+  "car": "Lamborghini Revuelto (2024)",
+  "short": "Lamborghini Revuelto",
+  "wb": 2779,
+  "gc": 107,
+  "gc_source": "estimate (91wheels · CarDekho 빈 차 107mm)",
+  "km77": "",
+  "drive": "A",
+  "kg": 1772
+ },
+ "ks6Uli6ingY": {
+  "car": "Leapmotor T03 (2024)",
+  "short": "Leapmotor T03",
+  "wb": 2400,
+  "gc": 130,
+  "gc_source": "estimate (KM77 같은 차 지상고 없음, gc_manual 130mm)",
+  "km77": "KM77: 같은 차 BEV 37 kWh 75km/h",
+  "drive": "F",
+  "kg": 1175
+ },
+ "lO-EQ1xAEHk": {
+  "car": "smart #1 (2023)",
+  "short": "smart #1",
+  "wb": 2750,
+  "gc": 182,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 BRABUS 65km/h",
+  "drive": "R"
+ },
+ "lTFYD2R0mKY": {
+  "car": "SEAT Ibiza (부분변경, 2025)",
+  "short": "SEAT Ibiza",
+  "wb": 2564,
+  "gc": 138,
+  "gc_source": "estimate (Ibiza V 2025 부분변경: auto-data · vehiclesizes 138mm)",
+  "km77": "KM77: 부분변경 전 1.0 TSI 110 76km/h",
+  "drive": "F"
+ },
+ "nJajqzYryTg": {
+  "car": "Mazda CX-5 (3세대, 2026)",
+  "short": "Mazda CX-5",
+  "wb": 2815,
+  "gc": 205,
+  "gc_source": "verified (Mazda NZ 카탈로그 빈 차 205mm · 적재 200mm, auto-data 204–209mm)",
+  "km77": "KM77: 같은 세대 2.5 e-SKYACTIV G 141 71km/h",
+  "drive": "F",
+  "kg": 1664
+ },
+ "r35xciwoXYo": {
+  "car": "BMW i5 eDrive40 (G60, 2023)",
+  "short": "BMW i5",
+  "wb": 2995,
+  "gc": 130,
+  "gc_source": "estimate (G60 5시리즈 세단 약 130mm)",
+  "km77": "KM77: 같은 세대 i5 M60 xDrive Touring 74km/h",
+  "drive": "R"
+ },
+ "sv0KgJkLLpQ": {
+  "car": "Mazda CX-60 (2025 서스펜션 개선)",
+  "short": "Mazda CX-60 2025",
+  "wb": 2870,
+  "gc": 175,
+  "gc_source": "km77",
+  "km77": "KM77: 개선 전 e-SKYACTIV D 254 AWD 77km/h",
+  "drive": "R",
+  "extra": "2025년 개선형(뒤 안티롤바 제거 등 서스펜션 변경)"
+ },
+ "uyUp_WTs4V8": {
+  "car": "Hyundai Tucson HEV (NX4, 2022)",
+  "short": "Hyundai Tucson",
+  "wb": 2680,
+  "gc": 170,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 1.6 T-GDI HEV 4x4 71km/h · PHEV 74km/h",
+  "drive": "F",
+  "kg": 1709
+ },
+ "z7kcdm5kE7Y": {
+  "car": "CUPRA Formentor (부분변경, 2024)",
+  "short": "CUPRA Formentor",
+  "wb": 2680,
+  "gc": 161,
+  "gc_label": "158–170mm",
+  "gc_source": "estimate (CarExpert 빈 차 158–170mm, CarsGuide · carsales 161mm)",
+  "km77": "KM77: 부분변경 전 VZ 310 4Drive 77km/h",
+  "drive": "F",
+  "kg": 1644
  }
 }

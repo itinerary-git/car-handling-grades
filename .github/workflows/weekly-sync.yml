@@ -1,0 +1,59 @@
+# Weekly batch (user rule 2026-12-10): apply the values typed on the site's input pages
+# (/quattroruote, /teknikens, /autoview) to the grade table, deploy, and commit back to main.
+# Runs on GitHub, not on the user's PC. Every Monday 00:00 UTC = 09:00 KST, or by hand (Actions > Run workflow).
+# Secrets: BLOB_READ_WRITE_TOKEN, ADMIN_KEY (same as .env.local), VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID.
+# Cars still missing specs are listed in the run summary; Claude fills them at the next "등급표 갱신해줘".
+name: weekly-sync
+on:
+  schedule:
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: weekly-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+      ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: New Autoview videos
+        run: node scripts/autoview_list.mjs
+        continue-on-error: true # YouTube may refuse a datacenter IP now and then; the sync still runs
+      - run: node scripts/autoview_sync.mjs
+      - run: node scripts/input_sync.mjs
+      - name: Build
+        run: node scripts/build_all.mjs --batch | tee build.log
+      - name: Summary
+        run: |
+          {
+            echo '### weekly sync'
+            grep -E '^changes:|no changes' build.log || true
+            grep 'no specs' build.log | sed 's/^/- NEEDS SPECS: /' || true
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm build.log
+      - name: Deploy
+        run: |
+          if [ -n "$(git status --porcelain -- public)" ]; then
+            npx --yes vercel deploy --prod --yes --token "${{ secrets.VERCEL_TOKEN }}"
+          else
+            echo 'public/ unchanged, no deploy'
+          fi
+      - name: Commit
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name 'weekly-sync[bot]'
+            git config user.email 'weekly-sync@users.noreply.github.com'
+            git add -A
+            git commit -m 'Weekly sync: apply input-page values'
+            git push
+          fi

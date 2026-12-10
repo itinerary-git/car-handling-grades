@@ -37,12 +37,10 @@ export function compareAutoview(grid, minKmh) {
     if (k && k.wheelbase_mm && k.ground_clearance_mm) anchors.push({ car, i: wbBin(k.wheelbase_mm), j: gcBin(k.ground_clearance_mm), kmh: k.moose_kmh, km77: k.name, h: level(r.handling), a: level(r.avoidance), r });
   }
 
-  // only cars Autoview rated 좋음 or better on handling or stability are shown
-  const GOOD = level('좋음');
+  // every rated car goes to its cell (user rule 2026-12-10: no 좋음 minimum for handling; the page applies 좋음 only to basic stability)
   const cells = grid.map((row) => row.map(() => []));
   const unmapped = [];
   for (const [car, r] of byCar) {
-    if (level(r.handling) < GOOD && level(r.avoidance) < GOOD) continue;
     const m = map[car];
     const k = m?.km77 && km77.get(m.km77);
     const wb = k ? k.wheelbase_mm : m?.wb, gc = k ? k.ground_clearance_mm : m?.gc;

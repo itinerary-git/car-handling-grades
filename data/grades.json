@@ -1321,7 +1321,7 @@
      "ground_clearance_mm": 200,
      "gc_source": "km77",
      "weight_kg": 1520,
-     "drive": null,
+     "drive": "F",
      "tires": {
       "raw": "215/55 R18 99V / 215/55 R18 99V Goodyear EfficientGrip Performance 2",
       "size": "215/55 R18 99V / 215/55 R18 99V",
@@ -5546,7 +5546,7 @@
      "ground_clearance_mm": 120,
      "gc_source": "manufacturer (estimate, unverified)",
      "weight_kg": 2405,
-     "drive": null,
+     "drive": "R",
      "tires": {
       "raw": "255/40 R20 101Y XL / 255/40 R20 101Y XL Pirelli PZero MO-S",
       "size": "255/40 R20 101Y XL / 255/40 R20 101Y XL",
@@ -5652,7 +5652,7 @@
      "ground_clearance_mm": 177,
      "gc_source": "km77",
      "weight_kg": 2648,
-     "drive": null,
+     "drive": "R",
      "tires": {
       "raw": "285/45 R21 113V XL / 285/45 R21 113V XL Continental PremiumContact C",
       "size": "285/45 R21 113V XL / 285/45 R21 113V XL",
@@ -5671,7 +5671,7 @@
      "ground_clearance_mm": 220,
      "gc_source": "km77",
      "weight_kg": 2785,
-     "drive": null,
+     "drive": "A",
      "tires": {
       "raw": "HL 275/35 R23 108Y / HL 315/30 R23 111Y Pirelli PZero",
       "size": "HL 275/35 R23 108Y / HL 315/30 R23 111Y",

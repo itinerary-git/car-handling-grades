@@ -8,13 +8,13 @@ import { loadTv, tvInputRows } from './tv_lib.mjs';
 import { amsWantedRows } from './ams_lib.mjs';
 
 const root = new URL('../', import.meta.url);
-const MIN_KMH = 78; // user rule: drop cars at or below 77 km/h
 const src = JSON.parse(fs.readFileSync(new URL('data/grades.json', root), 'utf8'));
 const { WB, GC } = src;
-const grid = src.grid.map((row) => row.map((c) => c.filter((r) => r.moose_kmh >= MIN_KMH)));
+// user rule 2026-12-10: no KM77 speed minimum (was 78 km/h); every cell shows its top car (grade.mjs byRank)
+const grid = src.grid;
 const mentions = JSON.parse(fs.readFileSync(new URL('data/peer_mentions.json', root), 'utf8'));
 const qrExpected = JSON.parse(fs.readFileSync(new URL('data/qr_expected.json', root), 'utf8'));
-const av = compareAutoview(src.grid, MIN_KMH);
+const av = compareAutoview(src.grid, 0);
 // Quattroruote stability-test speeds read from the video screens (owner-picked cars), placed by the car's own specs
 const qrData = loadQr();
 const qrMeasured = qrData.measured;
@@ -146,8 +146,8 @@ const rdj = (p, d) => (fs.existsSync(new URL(p, root)) ? JSON.parse(fs.readFileS
 const updated = process.env.LAST_UPDATED || rdj('data/state.json', {}).lastUpdated || '';
 const escH = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const changelog = rdj('data/changelog.json', []).slice(0, 12).map((e) => {
-  if (e.initial) return `<li><span class="cl-date">${e.date}</span> 첫 공개 · 78km/h 이상 ${e.added.length}대, Quattroruote 예상 ${e.qrAdded.length}대, 비교 평가 ${e.peersAdded.length}건</li>`;
-  const parts = [];
+  if (e.initial) return `<li><span class="cl-date">${e.date}</span> 첫 공개 · KM77 ${e.added.length}대, Quattroruote 예상 ${e.qrAdded.length}대, 비교 평가 ${e.peersAdded.length}건</li>`;
+  const parts = e.note ? [escH(e.note)] : [];
   if (e.added.length) parts.push(`추가 ${e.added.length}대: ${e.added.slice(0, 6).map(escH).join(', ')}${e.added.length > 6 ? ' 외' : ''}`);
   if (e.removed.length) parts.push(`제외 ${e.removed.length}대`);
   if (e.qrAdded.length) parts.push(`Quattroruote 예상 추가: ${e.qrAdded.map(escH).join(', ')}`);
@@ -201,7 +201,9 @@ fs.writeFileSync(new URL('public/autoview.html', root), avTpl
 
 // owner-only Quattroruote / Teknikens Värld input pages (site store api/qr.js, api/tv.js; local store via serve.mjs)
 const inline = (o) => JSON.stringify(o).replace(/</g, String.fromCharCode(92) + 'u003c'); // no '</script>' inside the inline JSON
-for (const [tpl, out, rows] of [['report/qr_input_template.html', 'public/quattroruote.html', qrInputRows()], ['report/tv_input_template.html', 'public/teknikens.html', tvInputRows()], ['report/ams_input_template.html', 'public/ams.html', amsWantedRows()]]) {
+// /ams needs the GrabTxt files in data/raw/refs (gitignored): without them (GitHub Actions) keep the committed page
+const hasRefs = fs.existsSync(new URL('data/raw/refs/', root));
+for (const [tpl, out, rows] of [['report/qr_input_template.html', 'public/quattroruote.html', qrInputRows()], ['report/tv_input_template.html', 'public/teknikens.html', tvInputRows()], ...(hasRefs ? [['report/ams_input_template.html', 'public/ams.html', amsWantedRows()]] : [])]) {
   fs.writeFileSync(new URL(out, root), fs.readFileSync(new URL(tpl, root), 'utf8').replace('/*DATA*/[]', () => inline(rows)));
 }
 
@@ -210,7 +212,7 @@ console.log('cars', total, 'filled cells', filled, '| autoview rated', av.rated,
 if (av.unmapped.length) console.log('autoview: no specs in data/autoview_cars.json for', av.unmapped.join(', '));
 console.log('quattroruote speeds shown', cells.flat().reduce((n, c) => n + c.qm.length, 0), 'of', qrMeasured.length);
 console.log('teknikens speeds shown', cells.flat().reduce((n, c) => n + c.tv.length, 0), 'of', tvData.measured.length);
-{ const w = amsWantedRows(); console.log('ams articles to grab', w.filter((r) => r.status === 'todo').length, 'retry', w.filter((r) => r.status === 'retry').length, 'got', w.filter((r) => r.status === 'got').length); }
+if (hasRefs) { const w = amsWantedRows(); console.log('ams articles to grab', w.filter((r) => r.status === 'todo').length, 'retry', w.filter((r) => r.status === 'retry').length, 'got', w.filter((r) => r.status === 'got').length); }
 console.log('ams speeds shown', cells.flat().reduce((n, c) => n + c.am.length, 0), 'of', amsData.length);
 if (tvData.unmapped.length) console.log('teknikens: no specs in data/tv_cars.json for', tvData.unmapped.join(', '));
 if (qrData.unmapped.length) console.log('quattroruote: no specs in data/qr_cars.json for', qrData.unmapped.join(', '));
