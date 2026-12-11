@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-11",
+  "initial": false,
+  "added": [],
+  "removed": [],
+  "qrAdded": [],
+  "peersAdded": [],
+  "avAdded": [],
+  "qmAdded": [
+   "Ford Puma 1.0 EcoBoost Hybrid 155 (2020)",
+   "Renault Kangoo (3세대, 2021)",
+   "Volkswagen Golf (8세대, 2020)",
+   "BMW iX xDrive40 (I20, 2021)",
+   "Skoda Fabia (4세대, 2021)",
+   "Audi RS 3 Sportback (8Y, 2021)",
+   "Dacia Spring Electric (2021)",
+   "Audi Q4 Sportback 40 e-tron (2021)",
+   "Volkswagen ID.3 (2020)",
+   "Kia XCeed 1.5 T-GDi Evolution (2021)",
+   "Citroën C3 Aircross (부분변경, 2021)",
+   "Hyundai i20 (BC3, 2021)",
+   "Nissan Qashqai 1.3 DIG-T MHEV (J12, 2021)",
+   "Volkswagen Golf GTI (8세대, 2020)"
+  ],
+  "tmAdded": [],
+  "amAdded": []
+ },
+ {
   "date": "2026-12-10",
   "initial": false,
   "added": [],

@@ -710,5 +710,19 @@
   "gc": 155,
   "src": "estimate (제조사 제원 기준 추정, 칸 1위에 영향 없음)",
   "drive": "R"
+ },
+ "2027 포르쉐 카이엔 터보 쿠페": {
+  "hint": "전기 카이엔(2026–) 쿠페 · KM77 측정 없음",
+  "wb": 3023,
+  "gc": 190,
+  "src": "verified (Porsche 공식: Cayenne Turbo Electric 기본 높이 190mm · 낮춤 175mm, 쿠페도 오프로드 210mm로 SUV와 같은 높이 체계 · 휠베이스 3023mm)",
+  "drive": "A"
+ },
+ "MINI JCW 컨트리맨 ALL4": {
+  "hint": "KM77 Countryman (U25) C Classic 72km/h (지상고가 달라 다른 칸)",
+  "wb": 2692,
+  "gc": 188,
+  "src": "verified (BMW 보도자료 2024 JCW Countryman ALL4 공차 중량 188mm, CarExpert 빈 차 188mm)",
+  "drive": "F"
  }
 }

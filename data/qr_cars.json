@@ -642,5 +642,149 @@
   "km77": "KM77: 부분변경 전 VZ 310 4Drive 77km/h",
   "drive": "F",
   "kg": 1644
+ },
+ "FEZQzkDulKs": {
+  "car": "Ford Puma 1.0 EcoBoost Hybrid 155 (2020)",
+  "short": "Ford Puma",
+  "wb": 2588,
+  "gc": 152,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 ST-Line X MHEV 155 78km/h · ST 81km/h",
+  "drive": "F",
+  "kg": 1358
+ },
+ "HyobUABB67k": {
+  "car": "Renault Kangoo (3세대, 2021)",
+  "short": "Renault Kangoo",
+  "wb": 2716,
+  "gc": 169,
+  "gc_label": "164–169mm",
+  "gc_source": "verified (L'argus 169mm · Intens 164mm, auto-data 164–169mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "OeFdkJAESv4": {
+  "car": "Volkswagen Golf (8세대, 2020)",
+  "short": "VW Golf",
+  "wb": 2619,
+  "gc": 133,
+  "gc_source": "estimate (Golf 8: CarExpert NZ Life 133mm)",
+  "km77": "KM77: 같은 세대 Style 1.5 eTSI 69km/h · 1.5 eTSI 115 77km/h",
+  "drive": "F",
+  "kg": 1380
+ },
+ "RYrBs2GEsCg": {
+  "car": "BMW iX xDrive40 (I20, 2021)",
+  "short": "BMW iX",
+  "wb": 3000,
+  "gc": 202,
+  "gc_source": "verified (BMW 보도 자료 빈 차 202mm)",
+  "km77": "",
+  "drive": "A"
+ },
+ "VMbLGZJz5CY": {
+  "car": "Skoda Fabia (4세대, 2021)",
+  "short": "Skoda Fabia",
+  "wb": 2564,
+  "gc": 138,
+  "gc_label": "131–142mm",
+  "gc_source": "verified (CarsGuide · auto-data 빈 차 138mm, Skoda NZ 131–142mm)",
+  "km77": "KM77: 같은 세대 1.0 MPI 80 Ambition 75km/h",
+  "drive": "F",
+  "kg": 1124
+ },
+ "VPWM-0BJMqQ": {
+  "car": "Audi RS 3 Sportback (8Y, 2021)",
+  "short": "Audi RS3",
+  "wb": 2631,
+  "gc": 121,
+  "gc_source": "estimate (CarsGuide · carsales 빈 차 121mm)",
+  "km77": "KM77: 같은 차 RS 3 Sportback 75km/h",
+  "drive": "F",
+  "kg": 1645
+ },
+ "WWQpAU3bz6o": {
+  "car": "Dacia Spring Electric (2021)",
+  "short": "Dacia Spring",
+  "wb": 2423,
+  "gc": 151,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 세대 Electric 45 77km/h",
+  "drive": "F",
+  "kg": 1045
+ },
+ "Ww0qRSnMOuA": {
+  "car": "Audi Q4 Sportback 40 e-tron (2021)",
+  "short": "Audi Q4 Sportback",
+  "wb": 2764,
+  "gc": 180,
+  "gc_label": "165–180mm",
+  "gc_source": "verified (KM77 Q4 40 e-tron 180mm, evkx 기본 180 · 스포츠 서스펜션 165mm)",
+  "km77": "",
+  "drive": "R",
+  "kg": 2138
+ },
+ "XEBKQCvj9PM": {
+  "car": "Volkswagen ID.3 (2020)",
+  "short": "VW ID.3",
+  "wb": 2771,
+  "gc": 150,
+  "gc_label": "135–150mm",
+  "gc_source": "verified (Automoli · EVSpecs · VehicleSizes 150mm, evkx 149mm, cars-data 135mm)",
+  "km77": "",
+  "drive": "R",
+  "kg": 1794
+ },
+ "hXNQ3BRhQgM": {
+  "car": "Kia XCeed 1.5 T-GDi Evolution (2021)",
+  "short": "Kia XCeed",
+  "wb": 2650,
+  "gc": 184,
+  "gc_source": "verified (Kia 보도자료: 18인치 184mm, Evolution은 18인치 기본)",
+  "km77": "KM77: 1.4 T-GDi DCT 79km/h · 1.0 T-GDi 76km/h",
+  "drive": "F",
+  "kg": 1405
+ },
+ "iP8eA0Vu2BY": {
+  "car": "Citroën C3 Aircross (부분변경, 2021)",
+  "short": "C3 Aircross",
+  "wb": 2604,
+  "gc": 175,
+  "gc_label": "약 170–180mm",
+  "gc_source": "estimate (Carsized 175mm, vehiclesizes 170–180mm, 공식 빈 차 값 못 찾음)",
+  "km77": "KM77: 부분변경 전 PureTech 110 77km/h",
+  "drive": "F",
+  "kg": 1234
+ },
+ "kq-ngdKajII": {
+  "car": "Hyundai i20 (BC3, 2021)",
+  "short": "Hyundai i20",
+  "wb": 2580,
+  "gc": 140,
+  "gc_label": "101–140mm",
+  "gc_source": "verified (autoevolution 140mm, CarExpert · CarsGuide 빈 차 101mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "ohhHuKiULVo": {
+  "car": "Nissan Qashqai 1.3 DIG-T MHEV (J12, 2021)",
+  "short": "Nissan Qashqai",
+  "wb": 2665,
+  "gc": 180,
+  "gc_label": "175–180mm",
+  "gc_source": "verified (CarExpert 빈 차 180mm(2024) · 175mm(2026))",
+  "km77": "KM77: 같은 세대 e-POWER 190 77km/h",
+  "drive": "F"
+ },
+ "wMvgYsfIA1Q": {
+  "car": "Volkswagen Golf GTI (8세대, 2020)",
+  "short": "VW Golf GTI",
+  "wb": 2627,
+  "gc": 120,
+  "gc_label": "약 120mm",
+  "gc_source": "estimate (Golf 8 133mm보다 낮춘 GTI 서스펜션)",
+  "km77": "KM77: 같은 세대 Golf 1.5 eTSI 69 · 77km/h",
+  "drive": "F",
+  "kg": 1463
  }
 }
