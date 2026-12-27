@@ -77,7 +77,7 @@ const short = (n) => (SHORT.find(([re]) => re.test(n)) || [null, n.replace(/\s*\
 // drivetrain RWD > FWD > AWD (unknown last), then the shorter wheelbase, then the lighter car
 const DRV = { R: 0, F: 1, A: 2 };
 const tieOrder = (x, y) => (DRV[x.drive] ?? 3) - (DRV[y.drive] ?? 3) || (x.wb ?? 1e9) - (y.wb ?? 1e9) || (x.kg ?? 1e9) - (y.kg ?? 1e9);
-const qrOut = (q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: 'https://www.youtube.com/watch?v=' + q.id });
+const qrOut = (q) => ({ ...q, est: q.gc_source === 'km77' ? '' : q.gc_source.startsWith('verified') ? 'v' : 'e', url: q.url || 'https://www.youtube.com/watch?v=' + q.id });
 const cells = grid.map((row, i) =>
   row.map((c, j) => {
     const top = c[0]?.moose_kmh;

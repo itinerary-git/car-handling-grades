@@ -40,12 +40,13 @@
 
 ## 주간 자동 갱신 (GitHub Actions, 사용자 지시 2026-12-10)
 - 사용자가 입력 페이지(`/quattroruote`, `/teknikens`, `/autoview`)에 넣은 값은 **매주 월요일 09:00(KST)** GitHub Actions `.github/workflows/weekly-sync.yml`이 반영한다. 사용자 PC에서 돌리지 않는다(사용자 지시). Actions 탭 "Run workflow"로 바로 돌릴 수도 있다.
-- 순서: `autoview_list.mjs`(실패해도 계속) → `autoview_sync.mjs` → `input_sync.mjs` → `build_all.mjs --batch` → `vercel deploy --prod`(매번) → main에 커밋·push(`weekly-sync[bot]`).
+- 새 영상 목록(2026-12-28 고침): `list_new.mjs`가 오토뷰·Quattroruote·Teknikens Värld 새 영상을 찾아 입력 페이지에 넣고, 입력할 자료 목록을 실행 요약에 적는다. GitHub 서버에서는 YouTube 웹 페이지가 불완전하게 와서 새 영상을 놓쳤기 때문에 YouTube Data API(`yt_api.mjs`, Secret `YOUTUBE_API_KEY`)를 쓴다. 키가 없거나 목록을 못 읽으면 반영·배포는 그대로 하고 마지막에 실행을 실패로 표시한다. 로컬은 키 없이 예전 방식. AMS 받을 기사는 배치가 찾지 않는다(자동 수집 금지, 클아가 갱신 때 검색).
+- 순서: `list_new.mjs`(실패해도 계속) → `autoview_sync.mjs` → `input_sync.mjs` → `build_all.mjs --batch` → `vercel deploy --prod`(매번) → main에 커밋·push(`weekly-sync[bot]`).
 - `autoview_list.mjs`는 YouTube가 제목을 주지 않으면 저장된 제목을 그대로 쓴다(GitHub 서버에서 첫 실행 때 영상 40개가 빠졌던 일, 2026-12-10). 목록이 줄면 먼저 의심한다.
 - `--batch`는 변경 기록을 남기고 `state.lastSynced`만 오늘로 바꾼다. `lastUpdated`는 그대로 둔다(update.mjs가 그 날짜 이후 KM77 등을 모으므로). 페이지의 "마지막 갱신"은 둘 중 늦은 날짜.
 - GitHub에는 `data/raw/refs/`(GrabTxt, gitignore)가 없어서 배치는 `public/ams.html`을 다시 만들지 않는다(커밋된 페이지 유지).
 - 제원이 없는 새 차(`qr_cars.json`·`tv_cars.json`·`autoview_cars.json`)는 배치가 채우지 못하고 실행 요약에 "NEEDS SPECS"로 남긴다. 다음 "등급표 갱신해줘" 때 클아가 `gh run list --workflow weekly-sync` / `gh run view <id>`로 확인해 채운다.
-- 저장소 Secrets: `BLOB_READ_WRITE_TOKEN`, `ADMIN_KEY`(`.env.local`과 같은 값), `VERCEL_TOKEN`(사용자가 Vercel에서 만든 토큰), `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`(`.vercel/project.json`).
+- 저장소 Secrets: `BLOB_READ_WRITE_TOKEN`, `ADMIN_KEY`(`.env.local`과 같은 값), `VERCEL_TOKEN`(사용자가 Vercel에서 만든 토큰), `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`(`.vercel/project.json`), `YOUTUBE_API_KEY`(사용자가 Google Cloud에서 만든 YouTube Data API v3 키).
 - **작업 시작 전 `git --git-dir=C:/Users/esmar/.gitdirs/car-handling-grades pull`** — 배치가 main에 커밋하므로 NAS 작업 폴더가 뒤처질 수 있다.
 
 ## 배포
@@ -66,6 +67,7 @@
 - 출처: 공개 YouTube 재생목록 `PLubnNYiL3c4A-eHxarmLZHfszMp7lXaxC`("Moose test videos", `state.tv.playlist`). 기록은 **콘을 쓰러뜨리지 않은 최고 속도** 하나(km/h). 2023년 이후 "Moose test of the week" 영상은 설명의 `Achieved max speed`를 그대로 쓰고(`by: claude`), 그 전 비교 영상은 속도가 말로만 나와 화면 프레임으로 읽을 수 없어서 사용자가 넣는다. Chrome으로 영상을 볼 때 광고가 나오면 건너뛰기 버튼이 뜰 때 누른다(사용자 지시).
 - 입력 페이지 https://moose-grade.vercel.app/teknikens (오토뷰와 같은 방식, 사용자 지시 2026-11-15): `report/tv_input_template.html` → 빌드 때 `public/teknikens.html`. 관리자 키(오토뷰와 같은 `moose-admin-key`)가 저장된 브라우저에서만 열리고, 메인 페이지 하단 버튼도 그때만 보인다. 사이트 저장은 `api/tv.js`(Vercel Blob `tv/<key>/<ms>_<kmh>_<u|c>_<차 이름 base64url>.json`, 삭제는 `_del`), 로컬(`node scripts/serve.mjs` → http://localhost:5177/teknikens)은 `/api/tv` → `data/tv_ratings.json`. 두 저장소는 `node scripts/input_sync.mjs`로 맞춘다(나중 값이 이김). 로컬 파일 형식 `{ "<videoId>[.<n>]": { kmh, car?, by, updatedAt } }`. 비교 영상은 "차 추가"로 `<videoId>.2` 같은 키를 만든다.
 - 제원 `data/tv_cars.json`(Claude가 채움, 형식은 `qr_cars.json`과 같고 키는 위 키) → `scripts/tv_lib.mjs` → `build_page.mjs`가 차 자신의 제원 칸에 넣고 **74km/h 이상인 차 중 칸마다 1위 1대만**(74km/h 기준은 사용자 지시 2026-11-22, 이전 73km/h; 2026-12-10부터 동률이면 오토뷰 1위와 같은 순서 구동 방식 → 휠베이스 → 무게, `tv_cars.json`의 `drive`·`kg`, 그 전에는 동률 모두) 분홍색 칩 `TV 이름 속도`와 칸 상세로 보여 준다(사용자 지시 2026-11-15: 한 등급에서 속도가 낮은 차는 무시). 순위·색에는 쓰지 않는다.
+- 기록표(사용자 지시 2026-12-28): 사용자가 teknikensvarld.expressen.se의 무스 테스트 표를 받아 `data/raw/refs/teknikensvarld.expressen.se/lists/*.csv`에 두면, 그중 74km/h 이상이고 칸 1위가 될 수 있는 차만 제원을 찾아 `data/tv_list.json`에 넣는다(`row`·`year`·`kmh`는 표 그대로, 나머지는 `tv_cars.json`과 같음). `tv_lib.mjs`가 영상 값과 합쳐 같은 규칙으로 칸 1위를 고른다. 아직 안 넣은 줄은 `node scripts/tv_table.mjs`. 같은 시험이 영상에도 있으면 영상 쪽(`tv_cars.json`)만 쓴다. 표 전체는 커밋하지 않는다. 클아가 그 사이트를 직접 수집하지는 않는다.
 - 새 영상: `scripts/tv_list.mjs`(update.mjs가 호출)가 재생목록에서 `state.tv.seenVideoIds`에 없는 영상을 `data/tv_meta.jsonl`에 넣고 pending_review.md에 적는다. 갱신 때 Claude가 설명의 속도를 넣고 제원을 채운다.
 
 ## auto motor und sport 받을 기사 (사용자 전용, 사용자 지시 2026-11-29)
@@ -88,7 +90,7 @@
 - `data/km77_measurements.json` 수집 원본, `data/km77_cars.json` 제원 추가, `data/km77_dedup.json` 버전별 1건, `data/grades.json` 등급 계산 결과
 - `data/km77_tires.json` KM77 시험 타이어(시험 페이지별 `raw`·`size`·`model`)
 - `data/state.json` 증분 갱신 상태, `data/changelog.json` 갱신 기록, `data/published.json` 직전 공개 스냅샷
-- `data/tv_meta.jsonl` Teknikens Värld 영상 메타, `data/tv_ratings.json` 속도, `data/tv_cars.json` 제원, `scripts/tv_lib.mjs` 합치기, `scripts/tv_list.mjs` 새 영상 찾기
+- `data/tv_meta.jsonl` Teknikens Värld 영상 메타, `data/tv_ratings.json` 속도, `data/tv_cars.json` 제원, `data/tv_list.json` 사용자가 받은 기록표에서 고른 값·제원, `scripts/tv_table.mjs` 기록표의 안 넣은 줄 보기, `scripts/tv_lib.mjs` 합치기, `scripts/tv_list.mjs` 새 영상 찾기
 - `data/qr_stab_meta.jsonl` Quattroruote 시험 영상 메타, `data/qr_ratings.json` 입력한 속도, `data/qr_cars.json` 그 차 제원, `scripts/qr_lib.mjs` 합치기, `scripts/qr_list.mjs` 새 영상 찾기
 - `data/ams_tests.json` auto motor und sport 측정값·제원, `scripts/ams_extract.mjs` refs 폴더 기사에서 새 값 찾기, `data/ams_wanted.json` 사용자가 받을 기사 주소, `scripts/ams_lib.mjs` 받을 기사 목록(`/ams`)
 - `report/template.html` 페이지 템플릿 → `public/index.html`(Vercel), `report/index.html`(claude.ai Artifact용)

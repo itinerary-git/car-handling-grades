@@ -408,6 +408,23 @@
      "gc": 0
     },
     {
+     "name": "MINI Cooper SE 3 puertas Acabado L (2019-2021)",
+     "moose_kmh": 77,
+     "wheelbase_mm": 2495,
+     "ground_clearance_mm": 128,
+     "gc_source": "verified (BMW 2020-03 보도자료 F56 Cooper SE 빈 차 128mm)",
+     "weight_kg": 1440,
+     "drive": null,
+     "tires": {
+      "raw": "205/45 R17 88W / 205/45 R17 88W Goodyear Eagle F1 Asymmetric 3 (espec.BMW)",
+      "size": "205/45 R17 88W / 205/45 R17 88W",
+      "model": "Goodyear Eagle F1 Asymmetric 3 (espec.BMW)"
+     },
+     "km77": "https://www.km77.com/coches/mini/mini/2018/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
      "name": "Volkswagen Polo Advance 1.0 TSI 70 kW (95 CV) (2017-2018)",
      "moose_kmh": 77,
      "wheelbase_mm": 2551,
@@ -523,6 +540,23 @@
       "model": "Michelin Pilot Sport 3"
      },
      "km77": "https://www.km77.com/coches/citroen/c3/2013/mediciones-propias",
+     "wb": 0,
+     "gc": 0
+    },
+    {
+     "name": "MINI Cooper SE Classic (2023)",
+     "moose_kmh": 75,
+     "wheelbase_mm": 2526,
+     "ground_clearance_mm": 124,
+     "gc_source": "verified (BMW 2023-11 보도자료 J01 Cooper SE 공차 기준 124mm)",
+     "weight_kg": 1680,
+     "drive": null,
+     "tires": {
+      "raw": "205/50 R17 93H / 205/50 R17 93H Hankook Ventus S1 EVO3 EV",
+      "size": "205/50 R17 93H / 205/50 R17 93H",
+      "model": "Hankook Ventus S1 EVO3 EV"
+     },
+     "km77": "https://www.km77.com/coches/mini/mini/2024/mediciones-propias",
      "wb": 0,
      "gc": 0
     },
@@ -920,23 +954,6 @@
      "gc": 1
     },
     {
-     "name": "MINI Cooper SE 3 puertas Acabado L (2019-2021)",
-     "moose_kmh": 77,
-     "wheelbase_mm": 2495,
-     "ground_clearance_mm": 155,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1440,
-     "drive": null,
-     "tires": {
-      "raw": "205/45 R17 88W / 205/45 R17 88W Goodyear Eagle F1 Asymmetric 3 (espec.BMW)",
-      "size": "205/45 R17 88W / 205/45 R17 88W",
-      "model": "Goodyear Eagle F1 Asymmetric 3 (espec.BMW)"
-     },
-     "km77": "https://www.km77.com/coches/mini/mini/2018/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
      "name": "Toyota Yaris Cross Hybrid 120H Style (2021-2024)",
      "moose_kmh": 77,
      "wheelbase_mm": 2560,
@@ -1018,23 +1035,6 @@
       "model": "Goodyear EfficientGrip Performance 2"
      },
      "km77": "https://www.km77.com/coches/fiat/grande-panda/2025/mediciones-propias",
-     "wb": 0,
-     "gc": 1
-    },
-    {
-     "name": "MINI Cooper SE Classic (2023)",
-     "moose_kmh": 75,
-     "wheelbase_mm": 2526,
-     "ground_clearance_mm": 150,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 1680,
-     "drive": null,
-     "tires": {
-      "raw": "205/50 R17 93H / 205/50 R17 93H Hankook Ventus S1 EVO3 EV",
-      "size": "205/50 R17 93H / 205/50 R17 93H",
-      "model": "Hankook Ventus S1 EVO3 EV"
-     },
-     "km77": "https://www.km77.com/coches/mini/mini/2024/mediciones-propias",
      "wb": 0,
      "gc": 1
     },
@@ -4520,6 +4520,23 @@
      "gc": 1
     },
     {
+     "name": "Lexus RZ 450e Luxury (2022-2025)",
+     "moose_kmh": 72,
+     "wheelbase_mm": 2850,
+     "ground_clearance_mm": 156,
+     "gc_source": "verified (CarExpert · CarsGuide 빈 차 156mm / Lexus UK 최저 지상고 200mm는 측정 기준이 다름)",
+     "weight_kg": 2215,
+     "drive": null,
+     "tires": {
+      "raw": "235/50 R20 104V XL / 255/45 R20 105W XL Dunlop SP Sport Maxx 060",
+      "size": "235/50 R20 104V XL / 255/45 R20 105W XL",
+      "model": "Dunlop SP Sport Maxx 060"
+     },
+     "km77": "https://www.km77.com/coches/lexus/rz/2022/mediciones-propias",
+     "wb": 3,
+     "gc": 1
+    },
+    {
      "name": "Mercedes-Benz GLC 350 e 4MATIC Coupé (2016-2017)",
      "moose_kmh": 72,
      "wheelbase_mm": 2873,
@@ -4637,23 +4654,6 @@
       "model": "Pirelli PZero"
      },
      "km77": "https://www.km77.com/coches/mercedes/glb/2020/mediciones-propias",
-     "wb": 3,
-     "gc": 2
-    },
-    {
-     "name": "Lexus RZ 450e Luxury (2022-2025)",
-     "moose_kmh": 72,
-     "wheelbase_mm": 2850,
-     "ground_clearance_mm": 175,
-     "gc_source": "manufacturer (estimate, unverified)",
-     "weight_kg": 2215,
-     "drive": null,
-     "tires": {
-      "raw": "235/50 R20 104V XL / 255/45 R20 105W XL Dunlop SP Sport Maxx 060",
-      "size": "235/50 R20 104V XL / 255/45 R20 105W XL",
-      "model": "Dunlop SP Sport Maxx 060"
-     },
-     "km77": "https://www.km77.com/coches/lexus/rz/2022/mediciones-propias",
      "wb": 3,
      "gc": 2
     },

@@ -3,6 +3,7 @@
 // video ids passed in EXTRA_IDS (comma separated, e.g. found by web search).
 // Output: data/autoview_videos.json  (id, title, date, chapter seconds for 핸들링 and 기본 안정성)
 import fs from 'node:fs';
+import { hasApi, apiPlaylist, apiVideos } from './yt_api.mjs';
 
 const H = { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'ko' };
 const CH = 'UCfcgDLazgMa1L92Kl3r9ZAA';
@@ -25,8 +26,16 @@ for (const id of (process.env.EXTRA_IDS || '').split(',').filter(Boolean)) {
   if (!byId.has(id)) byId.set(id, { id, title: null, source: 'search' });
 }
 
-const plPage = await get(`https://www.youtube.com/channel/${CH}/playlists`);
-const lists = ['UU' + CH.slice(2), ...new Set([...plPage.matchAll(/list=(PLwM2uSSObhm[\w-]+)/g)].map((m) => m[1]))];
+let listed = 0; // videos seen in the channel lists this run (0 = YouTube gave nothing)
+if (hasApi()) {
+  for (const { id, title } of await apiPlaylist('UU' + CH.slice(2))) {
+    listed++;
+    if (byId.has(id)) byId.get(id).title = title;
+    else if (isRoadTest(title) || maybeRoadTest(title)) byId.set(id, { id, title, source: 'UU' + CH.slice(2) });
+  }
+}
+const plPage = hasApi() ? '' : await get(`https://www.youtube.com/channel/${CH}/playlists`);
+const lists = hasApi() ? [] : ['UU' + CH.slice(2), ...new Set([...plPage.matchAll(/list=(PLwM2uSSObhm[\w-]+)/g)].map((m) => m[1]))];
 // In the playlist JSON each item's title comes BEFORE its contentId, so pair every id with the nearest preceding title.
 const idRe = /"contentId":"([\w-]{11})"/g;
 const titleItemRe = new RegExp('"lockupMetadataViewModel":\\{"title":\\{"content":"' + STR + '"', 'g');
@@ -36,6 +45,7 @@ for (const list of lists) {
   for (const m of h.matchAll(idRe)) {
     const prev = titles.filter(([i]) => i < m.index).pop();
     if (!prev) continue;
+    listed++;
     const [, title] = prev;
     const id = m[1];
     if (byId.has(id)) byId.get(id).title = title; // overwrite titles stored by the old, mis-paired parser
@@ -43,6 +53,8 @@ for (const list of lists) {
   }
   await sleep(400);
 }
+
+if (!listed) throw new Error('Autoview channel lists could not be read (0 videos)');
 
 // keep the stored title when YouTube does not give one this run (GitHub Actions runners often get no titles):
 // a known video must never drop out of the list because a page failed to load
@@ -55,8 +67,20 @@ const chapter = (desc, re) => {
   const line = desc.split('\n').find((l) => re.test(l) && /^\s*\d{1,2}:\d{2}/.test(l));
   return line ? line.trim().split(/\s+/)[0].split(':').reduce((a, b) => a * 60 + Number(b), 0) : null;
 };
+if (hasApi()) {
+  const todo = [...byId.values()].filter((v) => !v.date || !v.title);
+  const meta = new Map((await apiVideos(todo.map((v) => v.id))).map((m) => [m.id, m]));
+  for (const v of todo) {
+    const m = meta.get(v.id);
+    if (!m) continue;
+    v.title = v.title || m.title;
+    v.date = m.date.slice(0, 10);
+    v.handling = chapter(m.desc, /핸들링/);
+    v.stability = chapter(m.desc, /기본 ?안정성|긴급 ?회피/);
+  }
+}
 for (const v of byId.values()) {
-  if (v.date && v.title) continue;
+  if ((v.date && v.title) || hasApi()) continue;
   const h = await get(`https://www.youtube.com/watch?v=${v.id}`);
   const pick = (re) => { const m = h.match(re); return m ? unq(m[1]) : ''; };
   const desc = pick(descRe);

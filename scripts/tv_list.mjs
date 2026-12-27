@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { hasApi, apiPlaylist, apiVideos } from './yt_api.mjs';
 
 const root = new URL('../', import.meta.url);
 const P = (p) => new URL(p, root);
@@ -12,13 +13,20 @@ const H = { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en' };
 
 export async function collectTvVideos(state) {
   state.tv ||= { playlist: 'PLubnNYiL3c4A-eHxarmLZHfszMp7lXaxC', seenVideoIds: [] };
-  const pl = await (await fetch(`https://www.youtube.com/playlist?list=${state.tv.playlist}`, { headers: H })).text();
-  const ids = [...new Set([...pl.matchAll(/"videoId":"([\w-]{11})"/g)].map((m) => m[1]))];
+  let ids;
+  if (hasApi()) ids = (await apiPlaylist(state.tv.playlist)).map((v) => v.id);
+  else {
+    const pl = await (await fetch(`https://www.youtube.com/playlist?list=${state.tv.playlist}`, { headers: H })).text();
+    ids = [...new Set([...pl.matchAll(/"videoId":"([\w-]{11})"/g)].map((m) => m[1]))];
+  }
+  if (!ids.length) throw new Error('Teknikens Värld playlist could not be read (0 videos)');
   const newIds = ids.filter((id) => !state.tv.seenVideoIds.includes(id));
   let newVideos = [];
   if (newIds.length) {
-    const out = execFileSync('node', ['scripts/yt_meta.mjs', ...newIds], { cwd: root }).toString().trim();
-    newVideos = out ? out.split('\n').map(JSON.parse).filter((v) => v.channel === 'Teknikens Värld') : [];
+    const out = hasApi() ? '' : execFileSync('node', ['scripts/yt_meta.mjs', ...newIds], { cwd: root }).toString().trim();
+    const meta = hasApi() ? await apiVideos(newIds) : out ? out.split('\n').map(JSON.parse) : [];
+    if (!meta.some((v) => v.title)) throw new Error('video pages could not be read');
+    newVideos = meta.filter((v) => v.channel === 'Teknikens Värld');
     if (newVideos.length) fs.appendFileSync(P('data/tv_meta.jsonl'), newVideos.map((v) => JSON.stringify(v)).join('\n') + '\n');
   }
   state.tv.seenVideoIds.push(...newIds);

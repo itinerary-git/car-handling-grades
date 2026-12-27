@@ -3,6 +3,8 @@
 //   data/tv_ratings.json  { <videoId>[.<n>]: { kmh, car?, by: 'user'|'claude', updatedAt } }  (local input page /teknikens)
 //                         a comparison video with several cars uses extra keys "<videoId>.2", "<videoId>.3"
 //   data/tv_cars.json     { <key>: { car, short?, wb, gc, gc_label?, gc_source, km77 } }  (Claude fills on update)
+//   data/tv_list.json     [ { row, year, kmh, car, short, wb, gc, gc_source, drive } ]  facts from the owner-downloaded moose-test table
+//                         (data/raw/refs/teknikensvarld.expressen.se/lists, find new rows with scripts/tv_table.mjs)
 // A car shows on the grade table when it has a speed and specs; build_page.mjs keeps only the top speed per cell.
 import fs from 'node:fs';
 
@@ -10,6 +12,7 @@ const root = new URL('../', import.meta.url);
 const rd = (p, d) => (fs.existsSync(new URL(p, root)) ? JSON.parse(fs.readFileSync(new URL(p, root), 'utf8')) : d);
 
 export const TV_RATINGS_FILE = new URL('data/tv_ratings.json', root);
+export const TV_LIST_URL = 'https://teknikensvarld.expressen.se/algtest/';
 export const TV_KEY_RE = /^[\w-]{11}(\.[2-9])?$/;
 
 export function loadTvVideos() {
@@ -48,6 +51,7 @@ export function loadTv() {
     if (!spec?.wb || !spec?.gc) { unmapped.push(`${key} ${name}`); continue; }
     measured.push({ ...spec, key, id: key.slice(0, 11), car: spec.car || name, kmh: r.kmh, by: r.by || 'user' });
   }
+  for (const x of rd('data/tv_list.json', [])) measured.push({ ...x, by: 'list', url: TV_LIST_URL });
   return { videos, ratings, cars, measured, unmapped };
 }
 

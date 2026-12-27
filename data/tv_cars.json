@@ -174,5 +174,25 @@
   "gc_source": "estimate (GT4 RS 2022–: Porsche 미국 4.0in(102mm), cars-data 103mm, Porsche UK 79mm, CarExpert 82mm)",
   "km77": "",
   "gc_label": "79–102mm"
+ },
+ "VtQ24W_lamY.3": {
+  "car": "Nissan Qashqai DIG-T 160 (J11, 2019)",
+  "short": "Nissan Qashqai",
+  "wb": 2646,
+  "gc": 186,
+  "gc_label": "180–188mm",
+  "gc_source": "verified (J11: CarExpert 빈 차 186–188mm, automoli 180mm)",
+  "km77": "",
+  "drive": "F"
+ },
+ "VtQ24W_lamY.2": {
+  "car": "Kia Sorento 2.2 CRDi AWD (3세대, 2019)",
+  "short": "Kia Sorento",
+  "wb": 2780,
+  "gc": 185,
+  "gc_source": "km77",
+  "km77": "KM77: 같은 차 70km/h",
+  "drive": "F",
+  "kg": 1957
  }
 }

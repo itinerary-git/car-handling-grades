@@ -1,7 +1,8 @@
 # Weekly batch (user rule 2026-12-10): apply the values typed on the site's input pages
 # (/quattroruote, /teknikens, /autoview) to the grade table, deploy, and commit back to main.
 # Runs on GitHub, not on the user's PC. Every Monday 00:00 UTC = 09:00 KST, or by hand (Actions > Run workflow).
-# Secrets: BLOB_READ_WRITE_TOKEN, ADMIN_KEY (same as .env.local), VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID.
+# Secrets: BLOB_READ_WRITE_TOKEN, ADMIN_KEY (same as .env.local), VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID,
+# YOUTUBE_API_KEY (YouTube Data API v3; finds the new videos for the input pages).
 # Cars still missing specs are listed in the run summary; Claude fills them at the next "등급표 갱신해줘".
 name: weekly-sync
 on:
@@ -26,9 +27,13 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
-      - name: New Autoview videos
-        run: node scripts/autoview_list.mjs
-        continue-on-error: true # YouTube may refuse a datacenter IP now and then; the sync still runs
+      # the sync and deploy still run when a list cannot be read; the last step then marks the run failed (GitHub mails the owner)
+      - name: New videos for the input pages
+        id: lists
+        run: node scripts/list_new.mjs "$GITHUB_STEP_SUMMARY"
+        continue-on-error: true
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - run: node scripts/autoview_sync.mjs
       - run: node scripts/input_sync.mjs
       - name: Build
@@ -53,3 +58,8 @@ jobs:
             git commit -m 'Weekly sync: apply input-page values'
             git push
           fi
+      - name: Fail when a video list could not be read
+        if: steps.lists.outcome == 'failure'
+        run: |
+          echo '::error::New videos could not be listed (see the step "New videos for the input pages"). Input values were still applied and deployed.'
+          exit 1

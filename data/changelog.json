@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-27",
+  "initial": false,
+  "added": [],
+  "removed": [],
+  "qrAdded": [],
+  "peersAdded": [],
+  "avAdded": [],
+  "qmAdded": [],
+  "tmAdded": [
+   "Kia Sorento 2.2 CRDi AWD (3세대, 2019)",
+   "Nissan Qashqai DIG-T 160 (J11, 2019)",
+   "Suzuki Vitara S 1.4 AllGrip (LY, 2017)",
+   "Jeep Avenger Summit 전기 (2024)",
+   "Audi R8 V10 plus (4S, 2017)",
+   "Hyundai Kona Electric 64kWh (1세대, 2022)",
+   "Volkswagen Tiguan 2.0 TDI 190 4Motion (2세대, 2017)",
+   "Opel Omega 2.2 스포츠 섀시 (B, 2000)",
+   "Citroën Xantia Activa V6 (1999)",
+   "Polestar 2 Long Range Single Motor (RWD, 2024)",
+   "Nissan X-Trail dCi 130 4x4 (T32, 2017)",
+   "BMW M4 Coupé (F82, 2014)",
+   "Audi A4 allroad 2.0 TDI 190 quattro (B9, 2018)",
+   "BMW iX3 (G08, 2022)",
+   "Ford Edge 2.0 TDCi 210 AWD (2017)",
+   "Audi A6 Avant 2.0 TDI (C7, 2013)",
+   "Volvo V90 D4 (2019)",
+   "Mercedes GLE 300 d 4MATIC (V167, 2019)",
+   "Mercedes S 400 d 4MATIC 롱 · 4륜 조향 (V223, 2022)"
+  ],
+  "amAdded": []
+ },
+ {
   "date": "2026-12-11",
   "initial": false,
   "added": [],
