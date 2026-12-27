@@ -24,7 +24,7 @@ export function splitTitle(title) {
     .replace(/\[[^\]]*\]/g, '')
     .replace(/\(feat[^)]*\)|\(\s*[A-Za-z][\x20-\x7e]*\s[\x20-\x7e]*\)/g, '') // "(feat. …)", "(Porsche Panamera 4)", "(… roadtest)"
     .replace(/\s+/g, ' ');
-  core = core.split(/\.\.\.|…|\?|,/).pop().trim(); // drop teaser text ("387마력, …", "진실... 2027 …")
+  core = core.split(/\.\.\.|…|\?|,(?![^(]*\))/).pop().trim(); // drop teaser text ("387마력, …", "진실... 2027 …")
   const y = core.match(/(?:^|\s)((?:19|20)\d\d)(?:년형)?\s/);
   if (y) core = (y[1] + core.slice(y.index + y[0].length - 1)).trim(); // start at the model year, "2027년형" -> "2027"
   else {
