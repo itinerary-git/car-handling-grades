@@ -273,7 +273,7 @@
  },
  {
   "id": "Q6CwN7EAC7c",
-  "title": "[리뷰] 2026 포르쉐 911 터보 S (페이스리프트) / 오토뷰 로드테스트 ",
+  "title": "[리뷰] 2026 포르쉐 911 터보 S (페이스리프트) / 오토뷰 로드테스트",
   "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
   "date": "2026-06-20",
   "handling": 803,
@@ -560,6 +560,22 @@
   "stability": 1370
  },
  {
+  "id": "hkrzqh4917w",
+  "title": "[리뷰] 2026 렉서스 NX350h / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2026-01-10",
+  "handling": 971,
+  "stability": 1619
+ },
+ {
+  "id": "X3sH6BUwjK8",
+  "title": "[리뷰] 2026 BMW M5 투어링 (G99) / 오토뷰 로드테스트 - BMW M5 Touring Roadtest",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2026-01-03",
+  "handling": 887,
+  "stability": 1581
+ },
+ {
   "id": "up0Xr8kEPvw",
   "title": "[리뷰] 2026 포르쉐 파나메라 터보 S (콘티넨탈 타이어 - 포르쉐팀 인터뷰) / 오토뷰 로드테스트 - Panamera Turbo S Roadtest",
   "source": "PLwM2uSSObhmyPCc9qoKOqAQhxPwzmgR_5",
@@ -568,12 +584,60 @@
   "stability": 1999
  },
  {
+  "id": "r_Rcsjs3KC8",
+  "title": "[리뷰] 2026 혼다 오딧세이 3.5 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-12-27",
+  "handling": 819,
+  "stability": 1367
+ },
+ {
+  "id": "-5m96YeRwdA",
+  "title": "[리뷰] 2026 기아 카니발 (X-Line) 하이브리드 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-12-25",
+  "handling": 848,
+  "stability": 1455
+ },
+ {
+  "id": "qAyHV6aVjDk",
+  "title": "[리뷰] 2026 제네시스 GV80 (페이스리프트) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-12-20",
+  "handling": 815,
+  "stability": 1315
+ },
+ {
+  "id": "ij7kKnoLTu0",
+  "title": "[리뷰] 2026 현대 투싼 1.6T 하이브리드 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-12-09",
+  "handling": 1088,
+  "stability": 1163
+ },
+ {
+  "id": "p-BVss9g-T8",
+  "title": "[리뷰] 2026 메르세데스-AMG CLE 53 4매틱+ / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-12-06",
+  "handling": 931,
+  "stability": 1446
+ },
+ {
   "id": "BBFjxNdxVOY",
   "title": "[리뷰] 2026 포르쉐 마칸4 & 마세라티 그레칼레 폴고레 / 오토뷰 로드테스트",
   "source": "PLwM2uSSObhmz0IoXpllq79v0Kn_Q_8-wP",
   "date": "2025-11-29",
   "handling": 1348,
   "stability": 1217
+ },
+ {
+  "id": "CkRMFiYgaec",
+  "title": "[리뷰] 2026 메르세데스-벤츠 S450 4매틱 SWB(스탠다스 휠베이스, 숏휠) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-11-24",
+  "handling": 989,
+  "stability": 1482
  },
  {
   "id": "ACn_tzrhXgI",
@@ -592,12 +656,28 @@
   "stability": 1574
  },
  {
+  "id": "FiRFrcDE0go",
+  "title": "[리뷰] 2026 현대 팰리세이드 하이브리드 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-11-15",
+  "handling": 1205,
+  "stability": 1363
+ },
+ {
   "id": "ZdBnv4Sy94Q",
   "title": "[리뷰] 2026 토요타 프리우스 AWD / 오토뷰 로드테스트",
   "source": "PLwM2uSSObhmwOgLt__rw3jh32mO6EygIb",
   "date": "2025-11-12",
   "handling": 700,
   "stability": 1329
+ },
+ {
+  "id": "c7rL4IMLzqA",
+  "title": "[리뷰] 2026 BMW 520i / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-11-06",
+  "handling": 642,
+  "stability": 1273
  },
  {
   "id": "gN7ENjSaKRI",
@@ -608,10 +688,26 @@
   "stability": 1748
  },
  {
+  "id": "krrgNBnEsko",
+  "title": "[리뷰] 2026 메르세데스-AMG GT 55 4Matic+ / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-10-25",
+  "handling": 829,
+  "stability": null
+ },
+ {
   "id": "GxR7H9uXiVs",
   "title": "[리뷰] 2026 기아 엑스씨드 / 오토뷰 로드테스트",
   "source": "search",
   "date": "2025-10-22",
+  "handling": null,
+  "stability": null
+ },
+ {
+  "id": "M10o6x91gBU",
+  "title": "[리뷰] 2026 기아 쏘렌토 하이브리드 (EU Spec) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-10-18",
   "handling": null,
   "stability": null
  },
@@ -622,6 +718,38 @@
   "date": "2025-10-15",
   "handling": 921,
   "stability": 1514
+ },
+ {
+  "id": "-y0MF7AsRw0",
+  "title": "[리뷰] 2026 아우디 RS3 페이스리프트 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-10-09",
+  "handling": 730,
+  "stability": 1485
+ },
+ {
+  "id": "Flpwlg53E98",
+  "title": "[리뷰] 2026년형 르노 그랑 콜레오스 하이브리드 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-10-07",
+  "handling": 1015,
+  "stability": 1610
+ },
+ {
+  "id": "8tb21vIrdEo",
+  "title": "[리뷰] 2025 아우디 A3 (페이스리프트) 40 TFSI / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-09-27",
+  "handling": 756,
+  "stability": null
+ },
+ {
+  "id": "BiLhGnH3A3g",
+  "title": "[리뷰 - 재테스트] 2025 메르세데스-AMG E53 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-09-24",
+  "handling": 679,
+  "stability": null
  },
  {
   "id": "iDfEKeaTYS4",
@@ -648,12 +776,76 @@
   "stability": 759
  },
  {
+  "id": "1tUFuEC5yKE",
+  "title": "[리뷰] 2025 BMW iX M70 xDrive 페이스리프트 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-09-03",
+  "handling": 784,
+  "stability": 1226
+ },
+ {
+  "id": "tcH89YX6Gy4",
+  "title": "[리뷰] 2025 볼보 XC60 B5 (페이스리프트) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-08-30",
+  "handling": 1009,
+  "stability": 913
+ },
+ {
+  "id": "RG5ZCJ-zU9M",
+  "title": "[리뷰] 2025 캐딜락 에스컬레이드 ESV (페이스리프트) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-08-27",
+  "handling": 861,
+  "stability": 1270
+ },
+ {
+  "id": "OWueKORlQzA",
+  "title": "[리뷰]  2025 아우디 A5 40 TFSI 콰트로 / 오토뷰 로드테스트 - Audi A5 Roadtest",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-08-23",
+  "handling": 1145,
+  "stability": null
+ },
+ {
+  "id": "5m90Tl7u2h4",
+  "title": "[리뷰] 2025 볼보 XC90 B6 AWD / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-08-16",
+  "handling": null,
+  "stability": null
+ },
+ {
+  "id": "ZH6ZMCSDc0A",
+  "title": "[재리뷰 예정] 2025 메르세데스-AMG E53 Hybrid 4Matic 리뷰 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-08-09",
+  "handling": 617,
+  "stability": 1107
+ },
+ {
+  "id": "ljbDHdT0XZ4",
+  "title": "[리뷰] 2025 렉서스 LM500h / 오토뷰 라이프",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-08-06",
+  "handling": null,
+  "stability": null
+ },
+ {
   "id": "iLG_BV7GICY",
   "title": "[리뷰] 2025 포르쉐 911 (992.2 GTS) / 오토뷰 로드테스트",
   "source": "search",
   "date": "2025-08-02",
   "handling": 742,
   "stability": 1263
+ },
+ {
+  "id": "6EqeAxVH-pk",
+  "title": "[리뷰] 2025 BYD 씰(Seal) AWD / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-07-19",
+  "handling": 762,
+  "stability": 1018
  },
  {
   "id": "VqGk1kT_-NU",
@@ -664,12 +856,60 @@
   "stability": 1352
  },
  {
+  "id": "wab4yu6PhNE",
+  "title": "[리뷰] 2025 르노 세닉 (Renault Scenic Roadtest) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-07-09",
+  "handling": 1042,
+  "stability": 1542
+ },
+ {
+  "id": "EhH5YIdZLmY",
+  "title": "[리뷰] 2025 폭스바겐 골프 GTI (MK 8.5) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-07-05",
+  "handling": 797,
+  "stability": 1675
+ },
+ {
   "id": "ZwqxTcHYKUw",
   "title": "[2025 올웨더 타이어 비교] 미쉐린 CC & 콘티넨탈 올시즌콘택트2 & 브레데스타인 콰트락 프로 & 굿이어 벡터4 / 오토뷰 로드테스트",
   "source": "PLwM2uSSObhmxqdpZrsl1KnU-E1-uX8nZc",
   "date": "2025-07-02",
   "handling": null,
   "stability": null
+ },
+ {
+  "id": "vvMix9SIZ5U",
+  "title": "[리뷰] 2025 볼보 XC40 B4 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-06-28",
+  "handling": 642,
+  "stability": 1084
+ },
+ {
+  "id": "v5tl8JRPnVk",
+  "title": "[리뷰] 2025 폭스바겐 아틀라스 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-06-18",
+  "handling": 821,
+  "stability": 1306
+ },
+ {
+  "id": "Cu2gPXTrXBo",
+  "title": "[리뷰] 2025 현대 아이오닉 9 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-06-14",
+  "handling": 776,
+  "stability": 1468
+ },
+ {
+  "id": "iB3OWSqVKh0",
+  "title": "[리뷰] 2025 BMW X6 M 컴페티션 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-06-11",
+  "handling": 710,
+  "stability": 1048
  },
  {
   "id": "RkxtePkXGME",
@@ -686,6 +926,14 @@
   "date": "2025-06-04",
   "handling": 771,
   "stability": 1260
+ },
+ {
+  "id": "d_XFzILleIk",
+  "title": "[리뷰] 2025 벤츠 E200 아방가르드 / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-05-31",
+  "handling": 795,
+  "stability": 1178
  },
  {
   "id": "U67yDWsOyF4",
@@ -718,6 +966,14 @@
   "date": "2025-05-17",
   "handling": 827,
   "stability": 1347
+ },
+ {
+  "id": "JV7BfLBlGeY",
+  "title": "[리뷰] 2025 폭스바겐 골프 2.0 TDI 페이스리프트(8.5) / 오토뷰 로드테스트",
+  "source": "UUfcgDLazgMa1L92Kl3r9ZAA",
+  "date": "2025-05-14",
+  "handling": 1051,
+  "stability": 1311
  },
  {
   "id": "XSX09L1hNYM",
